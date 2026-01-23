@@ -33,19 +33,17 @@ const DifferentialsSection = () => {
     <section id="diferenciais" className="py-20 md:py-28 bg-card relative overflow-hidden">
       {/* Background Decoration */}
       <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/5 to-transparent" />
-      
+
       <div className="container mx-auto relative z-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-primary font-semibold text-sm uppercase tracking-wider">
-            Por que nos escolher
-          </span>
+          <span className="text-primary font-semibold text-sm uppercase tracking-wider">Por que nos escolher</span>
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mt-4 mb-6">
-            Diferenciais que fazem a diferença
+            Particularidades que entregam resultado
           </h2>
           <p className="text-muted-foreground text-lg">
-            Nossa missão é ser o parceiro ideal para profissionais da saúde, 
-            oferecendo produtos de qualidade com atendimento de excelência.
+            Nossa missão é ser o parceiro ideal para profissionais da saúde, oferecendo produtos de qualidade com
+            atendimento de excelência.
           </p>
         </div>
 
