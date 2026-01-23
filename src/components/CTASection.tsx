@@ -39,8 +39,7 @@ const CTASection = () => {
             <a href={emailLink}>
               <Button 
                 size="lg" 
-                variant="outline"
-                className="w-full sm:w-auto border-white/30 text-primary-foreground hover:bg-white/10 gap-2 text-base px-8 py-6"
+                className="w-full sm:w-auto bg-white text-primary hover:bg-white/90 gap-2 text-base px-8 py-6 shadow-lg"
               >
                 <Mail className="w-5 h-5" />
                 Enviar E-mail
