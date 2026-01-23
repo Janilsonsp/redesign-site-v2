@@ -24,7 +24,7 @@ const Header = () => {
             <img 
               src={logo} 
               alt="C3 Surgical Market" 
-              className="h-14 md:h-16 w-auto"
+              className="h-[72px] md:h-[92px] w-auto"
             />
           </a>
 
