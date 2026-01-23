@@ -1,4 +1,5 @@
 import { Phone, Mail, MapPin } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -9,15 +10,13 @@ const Footer = () => {
         <div className="grid md:grid-cols-3 gap-12">
           {/* Company Info */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2">
-              <div className="w-10 h-10 bg-gradient-hero rounded-lg flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-lg">C3</span>
-              </div>
-              <div>
-                <span className="font-bold text-lg">C3 Surgical</span>
-                <span className="text-primary-foreground/70 text-sm block -mt-1">Market</span>
-              </div>
-            </div>
+            <a href="#" className="inline-block">
+              <img 
+                src={logo} 
+                alt="C3 Surgical Market" 
+                className="h-16 md:h-20 w-auto brightness-0 invert"
+              />
+            </a>
             <p className="text-primary-foreground/70 text-sm leading-relaxed max-w-xs">
               Especializada na comercialização de equipamentos médicos e cirúrgicos 
               de alta tecnologia para hospitais, clínicas e profissionais da saúde.
