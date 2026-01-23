@@ -18,27 +18,37 @@ const Header = () => {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-[hsl(210,70%,25%)] overflow-hidden">
       {/* Honeycomb Pattern Background */}
-      <div className="absolute inset-0 opacity-30">
-        <svg className="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+      <div className="absolute inset-0 opacity-40">
+        <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
           <defs>
-            <pattern id="honeycomb" x="0" y="0" width="28" height="48.5" patternUnits="userSpaceOnUse">
-              <polygon 
-                points="14,2 26,10 26,26 14,34 2,26 2,10" 
+            <pattern id="honeycomb" width="56" height="100" patternUnits="userSpaceOnUse" patternTransform="scale(0.5)">
+              {/* First hexagon */}
+              <path 
+                d="M28,2 L50,16 L50,44 L28,58 L6,44 L6,16 Z" 
                 fill="none" 
                 stroke="hsl(45, 85%, 55%)" 
-                strokeWidth="1.5"
+                strokeWidth="2"
               />
-              <polygon 
-                points="14,34 26,42 26,58 14,66 2,58 2,42" 
+              {/* Second hexagon (offset) */}
+              <path 
+                d="M28,58 L50,72 L50,100 L28,114 L6,100 L6,72 Z" 
                 fill="none" 
                 stroke="hsl(45, 85%, 55%)" 
-                strokeWidth="1.5"
+                strokeWidth="2"
               />
-              <polygon 
-                points="28,18 40,26 40,42 28,50 16,42 16,26" 
+              {/* Third hexagon (right side offset) */}
+              <path 
+                d="M56,30 L78,44 L78,72 L56,86 L34,72 L34,44 Z" 
                 fill="none" 
                 stroke="hsl(45, 85%, 55%)" 
-                strokeWidth="1.5"
+                strokeWidth="2"
+              />
+              {/* Fourth hexagon (connects pattern) */}
+              <path 
+                d="M0,30 L22,44 L22,72 L0,86 L-22,72 L-22,44 Z" 
+                fill="none" 
+                stroke="hsl(45, 85%, 55%)" 
+                strokeWidth="2"
               />
             </pattern>
           </defs>
