@@ -5,7 +5,7 @@ const HeroSection = () => {
   const whatsappLink = "https://wa.me/5511996420960?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
 
   return (
-    <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
+    <section className="relative min-h-screen flex items-center pt-32 md:pt-28 overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 bg-gradient-to-br from-medical-light via-background to-background" />
       <div className="absolute top-20 right-0 w-1/2 h-1/2 bg-gradient-hero opacity-5 blur-3xl rounded-full" />
