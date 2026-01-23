@@ -18,37 +18,37 @@ const Header = () => {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-[hsl(210,70%,25%)] overflow-hidden">
       {/* Honeycomb Pattern Background */}
-      <div className="absolute inset-0 opacity-40">
+      <div className="absolute inset-0 opacity-35">
         <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
           <defs>
-            <pattern id="honeycomb" width="56" height="100" patternUnits="userSpaceOnUse" patternTransform="scale(0.5)">
-              {/* First hexagon */}
+            <pattern id="honeycomb" width="60" height="104" patternUnits="userSpaceOnUse">
+              {/* Row 1 - First hexagon */}
               <path 
-                d="M28,2 L50,16 L50,44 L28,58 L6,44 L6,16 Z" 
+                d="M30,2 L55,16 L55,44 L30,58 L5,44 L5,16 Z" 
                 fill="none" 
                 stroke="hsl(45, 85%, 55%)" 
-                strokeWidth="2"
+                strokeWidth="2.5"
               />
-              {/* Second hexagon (offset) */}
+              {/* Row 2 - Offset hexagon */}
               <path 
-                d="M28,58 L50,72 L50,100 L28,114 L6,100 L6,72 Z" 
+                d="M60,30 L85,44 L85,72 L60,86 L35,72 L35,44 Z" 
                 fill="none" 
                 stroke="hsl(45, 85%, 55%)" 
-                strokeWidth="2"
+                strokeWidth="2.5"
               />
-              {/* Third hexagon (right side offset) */}
+              {/* Row 2 - Left offset hexagon */}
               <path 
-                d="M56,30 L78,44 L78,72 L56,86 L34,72 L34,44 Z" 
+                d="M0,30 L25,44 L25,72 L0,86 L-25,72 L-25,44 Z" 
                 fill="none" 
                 stroke="hsl(45, 85%, 55%)" 
-                strokeWidth="2"
+                strokeWidth="2.5"
               />
-              {/* Fourth hexagon (connects pattern) */}
+              {/* Row 3 - Bottom hexagon */}
               <path 
-                d="M0,30 L22,44 L22,72 L0,86 L-22,72 L-22,44 Z" 
+                d="M30,58 L55,72 L55,100 L30,114 L5,100 L5,72 Z" 
                 fill="none" 
                 stroke="hsl(45, 85%, 55%)" 
-                strokeWidth="2"
+                strokeWidth="2.5"
               />
             </pattern>
           </defs>
