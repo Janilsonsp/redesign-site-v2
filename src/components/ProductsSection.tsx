@@ -6,7 +6,7 @@ import { products, categories } from "@/data/products";
 const ProductsSection = () => {
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
   const whatsappLink =
-    "https://wa.me/5511996420960?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
+    "https://wa.me/551138734623?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
 
   const getCategoryIcon = (iconName: string) => {
     switch (iconName) {

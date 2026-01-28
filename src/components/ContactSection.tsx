@@ -17,8 +17,8 @@ const ContactSection = () => {
     {
       icon: Phone,
       title: "WhatsApp",
-      content: "(11) 99642-0960",
-      link: "https://wa.me/5511996420960",
+      content: "(11) 3873-4623",
+      link: "https://wa.me/551138734623",
     },
     {
       icon: Clock,

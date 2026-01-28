@@ -47,13 +47,13 @@ const Footer = () => {
             <h4 className="font-semibold text-lg">Contato</h4>
             <div className="space-y-3">
               <a 
-                href="https://wa.me/5511996420960" 
+                href="https://wa.me/551138734623" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm"
               >
                 <Phone className="w-4 h-4" />
-                (11) 99642-0960
+                (11) 3873-4623
               </a>
               <a 
                 href="mailto:comercial@c3surgicalmarket.com.br"
