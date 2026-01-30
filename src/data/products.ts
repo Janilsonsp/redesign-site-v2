@@ -24,8 +24,8 @@ export const products: Product[] = [
     id: "easyus-tesoura",
     name: "easyUS™ Tesoura Multifunções",
     description:
-      "Sistema cirúrgico ultrassônico que previne o superaquecimento e proporciona uma velocidade de transecção mais rápida. Indicado para dissecção e hemostasia precisa, reduzindo sangramento e trauma tecidual.",
-    indication: "Dissecção e hemostasia",
+      "Previne o superaquecimento e proporciona velocidade de transecção mais rápida. Tecnologia LMT que reduz danos térmicos, mantém temperatura controlada da lâmina e reduz adesão dos tecidos.",
+    indication: "Cirurgias bariátricas, torácicas e colorretais",
     category: "cirurgia-geral",
     images: [easyusTesoura],
   },
@@ -33,7 +33,7 @@ export const products: Product[] = [
     id: "easyendo-grampeador",
     name: "easyEndo™ Grampeador Universal de Corte Linear",
     description:
-      "Grampeador universal de corte linear com unidades de carga para uso único. Sistema avançado para cirurgias gerais e bariátricas com alta precisão na formação do grampo.",
+      "Grampeador universal com mecanismo de preensão com uma mão. Design de segurança que facilita a liberação e garante segurança operacional. Tensão mínima nos tecidos-alvo e menor estresse nos tecidos circundantes.",
     indication: "Cirurgias gerais e bariátricas",
     category: "cirurgia-geral",
     images: [easyendoGrampeador],
@@ -44,8 +44,8 @@ export const products: Product[] = [
     id: "broca-retrograda",
     name: "Broca Retrógrada",
     description:
-      "A broca retrógrada, em conjunto com os instrumentais, permite ao cirurgião a realização de túneis transósseos na tíbia e no fêmur em procedimentos cirúrgicos artroscópicos. A perfuração anatômica do túnel femoral é realizada facilmente, sem necessidade de hiperflexão do joelho.",
-    indication: "Reconstrução ligamentar artroscópica",
+      "Permite ao cirurgião a realização de túneis transósseos na tíbia e no fêmur em procedimentos artroscópicos. Perfuração anatômica do túnel femoral sem necessidade de hiperflexão do joelho.",
+    indication: "Reconstrução ligamentar LCA/LCP",
     category: "artroscopia",
     images: [brocaRetrograda],
   },
@@ -53,7 +53,7 @@ export const products: Product[] = [
     id: "canula-silicone-tracport",
     name: "Cânula de Silicone TracPort",
     description:
-      "Design bilateral de baixo perfil que maximiza o espaço de trabalho na artroscopia. Projetada com material flexível para evitar traumas nos tecidos. Estrutura fechada com textura especial que reduz significativamente o vazamento de fluidos.",
+      "Design bilateral de baixo perfil que maximiza espaço de trabalho. Material flexível que evita traumas nos tecidos. Estrutura fechada com textura especial que reduz vazamento de fluidos.",
     indication: "Artroscopia de joelho e ombro",
     category: "artroscopia",
     images: [canulaSilicone],
@@ -62,7 +62,7 @@ export const products: Product[] = [
     id: "canula-rosqueada-tracport",
     name: "Cânula Rosqueada TracPort",
     description:
-      "Design de estrutura fechada que reduz significativamente o vazamento de fluidos. Material flexível que diminui lesões nos tecidos moles. Corpo transparente para fácil visualização. Design original da rosca oferece excelente retenção na articulação com ergonomia para facilitar o manuseio.",
+      "Estrutura fechada que reduz vazamento de fluidos. Corpo transparente para fácil visualização. Design original da rosca com excelente retenção na articulação e ergonomia para fácil manuseio.",
     indication: "Acesso artroscópico",
     category: "artroscopia",
     images: [canulaRosqueada],
@@ -71,7 +71,7 @@ export const products: Product[] = [
     id: "easypass-dupla-sutura",
     name: "Passador de Dupla-Sutura EasyPass",
     description:
-      "Alta eficiência: passe duas suturas em uma única etapa. Design conciso e ergonômico permite operação com uma só mão. Agulha de nitinol projetada para manter a forma enquanto flexionada, para controle preciso. Design da mandíbula agarra tecidos com até 12 mm de espessura. Perfil discreto compatível com cânulas de 5 mm.",
+      "Alta eficiência: passe duas suturas em uma única etapa. Design ergonômico para operação com uma mão. Agulha de nitinol para controle preciso. Mandíbula agarra tecidos com até 12mm. Compatível com cânulas de 5mm.",
     indication: "Procedimentos artroscópicos gerais",
     category: "artroscopia",
     images: [easypassDuplaSutura],
@@ -80,7 +80,7 @@ export const products: Product[] = [
     id: "easypass-joelho-menisco",
     name: "Passador de Sutura para Joelho EasyPass",
     description:
-      "Permite passar e capturar sutura facilmente em espaços reduzidos, em um único passo, através de um único portal. Compatível com fios de sutura 0# e 2-0#. Alta eficiência e versatilidade para procedimentos de sutura de menisco.",
+      "Permite passar e capturar sutura em espaços reduzidos, em um único passo, através de um único portal. Compatível com fios de sutura 0# e 2-0#. Alta eficiência e versatilidade.",
     indication: "Sutura do corno posterior e raiz do menisco",
     category: "artroscopia",
     images: [easypassJoelhoMenisco],
@@ -91,7 +91,7 @@ export const products: Product[] = [
     id: "cimentos-subiton",
     name: "Cimentos Ortopédicos Subiton",
     description:
-      "Cimentos ortopédicos de alta performance indicados para procedimentos de artroplastia de joelho e quadril, oferecendo excelente fixação, resistência mecânica e segurança clínica. Disponíveis nas versões RO e G.",
+      "Cimentos acrílicos para fixações ósseas com excelente resistência ao desgaste. Versão RO (alta viscosidade) para joelho e GUN (baixa viscosidade) para quadril. Disponíveis com antibiótico gentamicina.",
     indication: "Artroplastia de joelho e quadril",
     category: "ortopedia",
     images: [cimentosSubiton],
@@ -100,8 +100,8 @@ export const products: Product[] = [
     id: "espacadores-subiton",
     name: "Espaçadores Subiton",
     description:
-      "Produzidos para substituir provisoriamente os componentes protéticos infectados e auxiliar no tratamento. Possuem vantagens relacionadas à qualidade de vida do paciente durante a cura da infecção e simplificação da cirurgia de revisão. Liberação eficaz do antibiótico 'in loco'.",
-    indication: "Revisão de artroplastia (joelho e quadril)",
+      "Substituem provisoriamente componentes protéticos infectados. Melhoram qualidade de vida durante cura da infecção e simplificam cirurgia de revisão. Liberação eficaz de antibiótico 'in loco'.",
+    indication: "Revisão de artroplastia de joelho e quadril",
     category: "ortopedia",
     images: [espacadoresSubiton],
   },
