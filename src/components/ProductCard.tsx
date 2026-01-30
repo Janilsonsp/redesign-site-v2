@@ -34,19 +34,21 @@ const ProductCard = ({
 
   return (
     <>
-      <div className="group bg-card rounded-2xl border border-border overflow-hidden hover:shadow-hover transition-all duration-500">
+      <div className="group bg-card rounded-2xl border border-border overflow-hidden hover:shadow-hover transition-all duration-500 h-full flex flex-col">
         {/* Image Gallery */}
         <div
-          className="relative aspect-square bg-muted/30 overflow-hidden cursor-pointer"
+          className="relative h-56 sm:h-64 bg-muted/30 overflow-hidden cursor-pointer flex-shrink-0"
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}
           onClick={() => setIsLightboxOpen(true)}
         >
-          <img
-            src={images[currentImageIndex]}
-            alt={name}
-            className="w-full h-full object-contain p-4 transition-transform duration-500 group-hover:scale-105"
-          />
+          <div className="absolute inset-0 flex items-center justify-center p-4">
+            <img
+              src={images[currentImageIndex]}
+              alt={name}
+              className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+            />
+          </div>
 
           {/* Zoom overlay */}
           <div
@@ -99,22 +101,22 @@ const ProductCard = ({
         </div>
 
         {/* Content */}
-        <div className="p-5 space-y-4">
-          <div>
-            <h3 className="font-bold text-foreground text-lg mb-2 line-clamp-2 group-hover:text-primary transition-colors">
+        <div className="p-5 flex flex-col flex-grow">
+          <div className="flex-grow">
+            <h3 className="font-bold text-foreground text-lg mb-2 line-clamp-2 group-hover:text-primary transition-colors min-h-[3.5rem]">
               {name}
             </h3>
-            <p className="text-muted-foreground text-sm leading-relaxed line-clamp-3">
+            <p className="text-muted-foreground text-sm leading-relaxed line-clamp-3 min-h-[4rem]">
               {description}
             </p>
           </div>
 
           {/* Indication */}
-          <div className="bg-primary/5 border border-primary/10 rounded-xl p-3">
+          <div className="bg-primary/5 border border-primary/10 rounded-xl p-3 mt-4">
             <span className="text-xs font-semibold text-primary uppercase tracking-wide">
               Indicação
             </span>
-            <p className="text-sm text-foreground mt-1">{indication}</p>
+            <p className="text-sm text-foreground mt-1 line-clamp-2">{indication}</p>
           </div>
 
           {/* CTA */}
@@ -122,7 +124,7 @@ const ProductCard = ({
             href={`${whatsappLink} Produto: ${name}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="block"
+            className="block mt-4"
           >
             <Button className="w-full bg-gradient-hero hover:opacity-90 transition-opacity gap-2 group/btn">
               Solicitar orçamento
