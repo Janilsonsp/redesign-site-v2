@@ -1,16 +1,13 @@
 // Product image imports
-import cimentoJoelho from "@/assets/products/cimento-joelho.jpg";
-import cimentoQuadril from "@/assets/products/cimento-quadril.jpg";
-import espacadorJoelho from "@/assets/products/espacador-joelho.jpg";
-import espacadorQuadril from "@/assets/products/espacador-quadril.jpg";
-import easypassMultifire from "@/assets/products/easypass-multifire.jpg";
-import easypassJoelho from "@/assets/products/easypass-joelho.jpg";
-import easypassFrog from "@/assets/products/easypass-frog.jpg";
-import canulasTracport from "@/assets/products/canulas-tracport.jpg";
-import brocaRetrograda from "@/assets/products/broca-retrograda.jpg";
-import easyusUltrassonico from "@/assets/products/easyus-ultrassonico.jpg";
-import easylcLinearCutter from "@/assets/products/easylc-linear-cutter.jpg";
-import easycsGrampeador from "@/assets/products/easycs-grampeador-circular.jpg";
+import easyusTesoura from "@/assets/products/easyus-tesoura.png";
+import easyendoGrampeador from "@/assets/products/easyendo-grampeador.png";
+import brocaRetrograda from "@/assets/products/broca-retrograda.png";
+import canulaSilicone from "@/assets/products/canula-silicone-tracport.png";
+import canulaRosqueada from "@/assets/products/canula-rosqueada-tracport.png";
+import cimentosSubiton from "@/assets/products/cimentos-subiton.png";
+import espacadoresSubiton from "@/assets/products/espacadores-subiton.png";
+import easypassDuplaSutura from "@/assets/products/easypass-dupla-sutura.png";
+import easypassJoelhoMenisco from "@/assets/products/easypass-joelho-menisco.png";
 
 export interface Product {
   id: string;
@@ -22,118 +19,91 @@ export interface Product {
 }
 
 export const products: Product[] = [
-  // ORTOPEDIA
+  // CIRURGIA GERAL / BARIÁTRICA
   {
-    id: "cimento-joelho",
-    name: "Cimento Ortopédico Subiton – Joelho",
+    id: "easyus-tesoura",
+    name: "easyUS™ Tesoura Multifunções",
     description:
-      "Cimento ortopédico indicado para procedimentos de artroplastia de joelho, oferecendo excelente fixação, resistência mecânica e segurança clínica.",
-    indication: "Artroplastia de joelho",
-    category: "ortopedia",
-    images: [cimentoJoelho],
+      "Sistema cirúrgico ultrassônico que previne o superaquecimento e proporciona uma velocidade de transecção mais rápida. Indicado para dissecção e hemostasia precisa, reduzindo sangramento e trauma tecidual.",
+    indication: "Dissecção e hemostasia",
+    category: "cirurgia-geral",
+    images: [easyusTesoura],
   },
   {
-    id: "cimento-quadril",
-    name: "Cimento Ortopédico Subiton – Quadril",
+    id: "easyendo-grampeador",
+    name: "easyEndo™ Grampeador Universal de Corte Linear",
     description:
-      "Indicado para artroplastia de quadril, proporcionando estabilidade, uniformidade na aplicação e alto desempenho cirúrgico.",
-    indication: "Artroplastia de quadril",
-    category: "ortopedia",
-    images: [cimentoQuadril],
-  },
-  {
-    id: "espacador-joelho",
-    name: "Espaçador Subiton – Joelho",
-    description:
-      "Espaçador ortopédico utilizado em revisões de joelho, auxiliando no controle de infecções e manutenção do espaço articular.",
-    indication: "Revisão de artroplastia de joelho",
-    category: "ortopedia",
-    images: [espacadorJoelho],
-  },
-  {
-    id: "espacador-quadril",
-    name: "Espaçador Subiton – Quadril",
-    description:
-      "Dispositivo temporário para cirurgias de revisão de quadril, promovendo estabilidade e liberação controlada de antibióticos.",
-    indication: "Revisão de artroplastia de quadril",
-    category: "ortopedia",
-    images: [espacadorQuadril],
+      "Grampeador universal de corte linear com unidades de carga para uso único. Sistema avançado para cirurgias gerais e bariátricas com alta precisão na formação do grampo.",
+    indication: "Cirurgias gerais e bariátricas",
+    category: "cirurgia-geral",
+    images: [easyendoGrampeador],
   },
 
   // ARTROSCOPIA
   {
-    id: "easypass-multifire",
-    name: "Passador de Sutura EasyPass – Multi-fire",
-    description:
-      "Passador de sutura reutilizável com sistema multi-disparo, indicado para procedimentos artroscópicos com alta precisão e eficiência.",
-    indication: "Procedimentos artroscópicos gerais",
-    category: "artroscopia",
-    images: [easypassMultifire],
-  },
-  {
-    id: "easypass-joelho",
-    name: "Passador de Sutura EasyPass – Joelho / Menisco",
-    description:
-      "Instrumento desenvolvido para sutura de menisco e joelho, oferecendo controle e segurança durante o procedimento.",
-    indication: "Sutura de menisco e joelho",
-    category: "artroscopia",
-    images: [easypassJoelho],
-  },
-  {
-    id: "easypass-frog",
-    name: "Passador de Sutura EasyPass – Frog",
-    description:
-      "Modelo específico com design ergonômico para acesso facilitado e precisão em procedimentos artroscópicos complexos.",
-    indication: "Procedimentos artroscópicos complexos",
-    category: "artroscopia",
-    images: [easypassFrog],
-  },
-  {
-    id: "canulas-tracport",
-    name: "Cânulas TracPort (Silicone e Rosqueadas)",
-    description:
-      "Cânulas artroscópicas que garantem acesso seguro ao campo cirúrgico, disponíveis em versões de silicone e rosqueadas.",
-    indication: "Acesso artroscópico",
-    category: "artroscopia",
-    images: [canulasTracport],
-  },
-  {
     id: "broca-retrograda",
     name: "Broca Retrógrada",
     description:
-      "Instrumento ortopédico utilizado para perfuração controlada em reconstruções ligamentares e procedimentos artroscópicos.",
-    indication: "Reconstrução ligamentar",
+      "A broca retrógrada, em conjunto com os instrumentais, permite ao cirurgião a realização de túneis transósseos na tíbia e no fêmur em procedimentos cirúrgicos artroscópicos. A perfuração anatômica do túnel femoral é realizada facilmente, sem necessidade de hiperflexão do joelho.",
+    indication: "Reconstrução ligamentar artroscópica",
     category: "artroscopia",
     images: [brocaRetrograda],
   },
+  {
+    id: "canula-silicone-tracport",
+    name: "Cânula de Silicone TracPort",
+    description:
+      "Design bilateral de baixo perfil que maximiza o espaço de trabalho na artroscopia. Projetada com material flexível para evitar traumas nos tecidos. Estrutura fechada com textura especial que reduz significativamente o vazamento de fluidos.",
+    indication: "Artroscopia de joelho e ombro",
+    category: "artroscopia",
+    images: [canulaSilicone],
+  },
+  {
+    id: "canula-rosqueada-tracport",
+    name: "Cânula Rosqueada TracPort",
+    description:
+      "Design de estrutura fechada que reduz significativamente o vazamento de fluidos. Material flexível que diminui lesões nos tecidos moles. Corpo transparente para fácil visualização. Design original da rosca oferece excelente retenção na articulação com ergonomia para facilitar o manuseio.",
+    indication: "Acesso artroscópico",
+    category: "artroscopia",
+    images: [canulaRosqueada],
+  },
+  {
+    id: "easypass-dupla-sutura",
+    name: "Passador de Dupla-Sutura EasyPass",
+    description:
+      "Alta eficiência: passe duas suturas em uma única etapa. Design conciso e ergonômico permite operação com uma só mão. Agulha de nitinol projetada para manter a forma enquanto flexionada, para controle preciso. Design da mandíbula agarra tecidos com até 12 mm de espessura. Perfil discreto compatível com cânulas de 5 mm.",
+    indication: "Procedimentos artroscópicos gerais",
+    category: "artroscopia",
+    images: [easypassDuplaSutura],
+  },
+  {
+    id: "easypass-joelho-menisco",
+    name: "Passador de Sutura para Joelho EasyPass",
+    description:
+      "Permite passar e capturar sutura facilmente em espaços reduzidos, em um único passo, através de um único portal. Compatível com fios de sutura 0# e 2-0#. Alta eficiência e versatilidade para procedimentos de sutura de menisco.",
+    indication: "Sutura do corno posterior e raiz do menisco",
+    category: "artroscopia",
+    images: [easypassJoelhoMenisco],
+  },
 
-  // CIRURGIA GERAL / BARIÁTRICA
+  // ORTOPEDIA
   {
-    id: "easyus-ultrassonico",
-    name: "Sistema Cirúrgico Ultrassônico easyUS™",
+    id: "cimentos-subiton",
+    name: "Cimentos Ortopédicos Subiton",
     description:
-      "Sistema de energia ultrassônica indicado para dissecção e hemostasia precisa, reduzindo sangramento e trauma tecidual.",
-    indication: "Dissecção e hemostasia",
-    category: "cirurgia-geral",
-    images: [easyusUltrassonico],
+      "Cimentos ortopédicos de alta performance indicados para procedimentos de artroplastia de joelho e quadril, oferecendo excelente fixação, resistência mecânica e segurança clínica. Disponíveis nas versões RO e G.",
+    indication: "Artroplastia de joelho e quadril",
+    category: "ortopedia",
+    images: [cimentosSubiton],
   },
   {
-    id: "easylc-linear-cutter",
-    name: "easyLC™ – Linear Cutter Stapler (Uso Único)",
+    id: "espacadores-subiton",
+    name: "Espaçadores Subiton",
     description:
-      "Grampeador linear cortante descartável, com sistema de ajuste de altura do grampo, indicado para tecidos de diferentes espessuras em cirurgias gerais e bariátricas.",
-    indication: "Cirurgias gerais e bariátricas",
-    category: "cirurgia-geral",
-    images: [easylcLinearCutter],
-  },
-  {
-    id: "easycs-grampeador",
-    name: "easyCS™ – Grampeador Circular",
-    description:
-      "Grampeador circular indicado para cirurgias abertas e endoscópicas, permitindo anastomoses seguras do tipo end-to-end, end-to-side e side-to-side, com alta precisão na formação do grampo.",
-    indication: "Anastomoses cirúrgicas",
-    category: "cirurgia-geral",
-    images: [easycsGrampeador],
+      "Produzidos para substituir provisoriamente os componentes protéticos infectados e auxiliar no tratamento. Possuem vantagens relacionadas à qualidade de vida do paciente durante a cura da infecção e simplificação da cirurgia de revisão. Liberação eficaz do antibiótico 'in loco'.",
+    indication: "Revisão de artroplastia (joelho e quadril)",
+    category: "ortopedia",
+    images: [espacadoresSubiton],
   },
 ];
 
