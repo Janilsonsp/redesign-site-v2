@@ -1,6 +1,12 @@
 import { useState } from "react";
 import { ArrowRight, ZoomIn, ChevronLeft, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipProvider,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
 import ProductLightbox from "./ProductLightbox";
 
 interface ProductCardProps {
@@ -103,21 +109,49 @@ const ProductCard = ({
         {/* Content */}
         <div className="p-5 flex flex-col flex-grow">
           <div className="flex-grow">
-            <h3 className="font-bold text-foreground text-lg mb-2 line-clamp-2 group-hover:text-primary transition-colors min-h-[3.5rem]">
-              {name}
-            </h3>
-            <p className="text-muted-foreground text-sm leading-relaxed line-clamp-3 min-h-[4rem]">
-              {description}
-            </p>
+            <TooltipProvider>
+              <Tooltip delayDuration={300}>
+                <TooltipTrigger asChild>
+                  <h3 className="font-bold text-foreground text-lg mb-2 line-clamp-2 group-hover:text-primary transition-colors min-h-[3.5rem] cursor-default">
+                    {name}
+                  </h3>
+                </TooltipTrigger>
+                <TooltipContent side="top" className="max-w-xs">
+                  <p className="text-sm">{name}</p>
+                </TooltipContent>
+              </Tooltip>
+            </TooltipProvider>
+            
+            <TooltipProvider>
+              <Tooltip delayDuration={300}>
+                <TooltipTrigger asChild>
+                  <p className="text-muted-foreground text-sm leading-relaxed line-clamp-3 min-h-[4rem] cursor-default">
+                    {description}
+                  </p>
+                </TooltipTrigger>
+                <TooltipContent side="top" className="max-w-sm">
+                  <p className="text-sm">{description}</p>
+                </TooltipContent>
+              </Tooltip>
+            </TooltipProvider>
           </div>
 
           {/* Indication */}
-          <div className="bg-primary/5 border border-primary/10 rounded-xl p-3 mt-4">
-            <span className="text-xs font-semibold text-primary uppercase tracking-wide">
-              Indicação
-            </span>
-            <p className="text-sm text-foreground mt-1 line-clamp-2">{indication}</p>
-          </div>
+          <TooltipProvider>
+            <Tooltip delayDuration={300}>
+              <TooltipTrigger asChild>
+                <div className="bg-primary/5 border border-primary/10 rounded-xl p-3 mt-4 cursor-default">
+                  <span className="text-xs font-semibold text-primary uppercase tracking-wide">
+                    Indicação
+                  </span>
+                  <p className="text-sm text-foreground mt-1 line-clamp-2">{indication}</p>
+                </div>
+              </TooltipTrigger>
+              <TooltipContent side="top" className="max-w-xs">
+                <p className="text-sm">{indication}</p>
+              </TooltipContent>
+            </Tooltip>
+          </TooltipProvider>
 
           {/* CTA */}
           <a
