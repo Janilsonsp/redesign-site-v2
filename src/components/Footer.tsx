@@ -47,9 +47,7 @@ const Footer = () => {
             <h4 className="font-semibold text-lg">Contato</h4>
             <div className="space-y-3">
               <a 
-                href="https://wa.me/551138734623" 
-                target="_blank" 
-                rel="noopener noreferrer"
+                href="tel:+551138734623" 
                 className="flex items-center gap-3 text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm"
               >
                 <Phone className="w-4 h-4" />
