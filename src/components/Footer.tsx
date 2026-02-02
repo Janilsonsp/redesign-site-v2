@@ -74,8 +74,15 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-primary-foreground/10 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/60">
-            <p>© {currentYear} C3 Surgical Market. Todos os direitos reservados.</p>
-            <p>CNPJ: 00.000.000/0001-00</p>
+            <p>© 2026 C3 Surgical Market. Todos os direitos reservados.</p>
+            <a 
+              href="https://wa.me/5511966420960" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="hover:text-primary-foreground transition-colors"
+            >
+              Desenvolvido por JDWebStudio | WhatsApp: (11) 96642-0960
+            </a>
           </div>
         </div>
       </div>
