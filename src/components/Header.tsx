@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/logo-c3-oficial.jpeg";
+import logo from "@/assets/logo-c3-transparent.png";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -63,7 +63,7 @@ const Header = () => {
             <img 
               src={logo} 
               alt="C3 Surgical Market" 
-              className="h-20 md:h-24 w-auto rounded-md shadow-lg"
+              className="h-16 md:h-20 w-auto drop-shadow-lg"
             />
           </a>
 
