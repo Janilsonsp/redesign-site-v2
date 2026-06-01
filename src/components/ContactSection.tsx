@@ -1,4 +1,4 @@
-import { MapPin, Mail, Phone, Clock } from "lucide-react";
+import { MapPin, Mail, Phone, MessageCircle, Clock, Instagram, Linkedin } from "lucide-react";
 
 const ContactSection = () => {
   const contactInfo = [
@@ -6,7 +6,7 @@ const ContactSection = () => {
       icon: MapPin,
       title: "Endereço",
       content: "Av. Prof. Alfonso Bovero, 1057 – Conj. 78",
-      subContent: "Vila Pompeia – CEP 05019-011 – São Paulo/SP",
+      subContent: "Pompeia – CEP 05019-011 – São Paulo/SP",
     },
     {
       icon: Mail,
@@ -16,15 +16,35 @@ const ContactSection = () => {
     },
     {
       icon: Phone,
-      title: "Telefone",
+      title: "Telefone Fixo",
       content: "(11) 3873-4623",
+      subContent: "Também WhatsApp Business",
       link: "tel:+551138734623",
+    },
+    {
+      icon: MessageCircle,
+      title: "Comercial / WhatsApp",
+      content: "(11) 98510-9056",
+      subContent: "Atendimento principal",
+      link: "https://wa.me/5511985109056",
     },
     {
       icon: Clock,
       title: "Horário de Atendimento",
       content: "Segunda a Sexta",
       subContent: "9h às 18h",
+    },
+    {
+      icon: Instagram,
+      title: "Instagram",
+      content: "@c3surgicalmarket",
+      link: "https://www.instagram.com/c3surgicalmarket",
+    },
+    {
+      icon: Linkedin,
+      title: "LinkedIn",
+      content: "C3 Surgical Market",
+      link: "https://www.linkedin.com/company/c3-surgical-market/",
     },
   ];
 
@@ -46,7 +66,7 @@ const ContactSection = () => {
         </div>
 
         {/* Contact Cards */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 max-w-6xl mx-auto">
           {contactInfo.map((item, index) => (
             <div
               key={index}
@@ -75,11 +95,11 @@ const ContactSection = () => {
           ))}
         </div>
 
-        {/* Map Placeholder */}
+        {/* Map */}
         <div className="mt-12 max-w-5xl mx-auto">
           <div className="bg-card rounded-2xl border border-border overflow-hidden">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.9084893548437!2d-46.68621372374431!3d-23.53082196084066!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce57f13a94cf41%3A0x4c8a0b1c44c54c62!2sAv.%20Prof.%20Alfonso%20Bovero%2C%201057%20-%20Perdizes%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005019-011!5e0!3m2!1spt-BR!2sbr!4v1704067200000!5m2!1spt-BR!2sbr"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.9084893548437!2d-46.68621372374431!3d-23.53082196084066!2m3!1f0!2f0!3f0!3m2!1f0!2i0!4f13.1!3m3!1m2!1s0x94ce57f13a94cf41%3A0x4c8a0b1c44c54c62!2sAv.%20Prof.%20Alfonso%20Bovero%2C%201057%20-%20Perdizes%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005019-011!5e0!3m2!1spt-BR!2sbr!4v1704067200000!5m2!1spt-BR!2sbr"
               width="100%"
               height="300"
               style={{ border: 0 }}
