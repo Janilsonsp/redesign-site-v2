@@ -8,13 +8,16 @@ import cimentosSubiton from "@/assets/products/cimentos-subiton.png";
 import espacadoresSubiton from "@/assets/products/espacadores-subiton.png";
 import easypassDuplaSutura from "@/assets/products/easypass-dupla-sutura.png";
 import easypassJoelhoMenisco from "@/assets/products/easypass-joelho-menisco.png";
+import aktibone from "@/assets/products/aktibone.png";
+import nanogel from "@/assets/products/nanogel.png";
+import betamix from "@/assets/products/betamix.png";
 
 export interface Product {
   id: string;
   name: string;
   description: string;
   indication: string;
-  category: "ortopedia" | "artroscopia" | "cirurgia-geral";
+  category: "ortopedia" | "artroscopia" | "cirurgia-geral" | "regeneracao-ossea";
   images: string[];
 }
 
@@ -105,6 +108,35 @@ export const products: Product[] = [
     category: "ortopedia",
     images: [espacadoresSubiton],
   },
+
+  // REGENERAÇÃO ÓSSEA
+  {
+    id: "aktibone",
+    name: "AktiBone™ Substituto Ósseo Bioativo",
+    description:
+      "Dispositivo sintético, bioativo e reabsorvível à base de vidro bioativo 45S5 destinado ao preenchimento de defeitos ósseos em adultos e crianças. Disponível em grânulos e putty injetável. Estimula a regeneração óssea a nível genético e apresenta efeito bactericida comprovado.",
+    indication: "Cirurgia ortopédica, coluna, buco-maxilo facial, preenchimento de defeitos ósseos e cavidades tumorais",
+    category: "regeneracao-ossea",
+    images: [aktibone],
+  },
+  {
+    id: "nanogel",
+    name: "NANOGEL® Substituto Ósseo Injetável",
+    description:
+      "Material de substituição óssea em gel de nanohidroxiapatita, osteocondutor, projetado para preencher defeitos ósseos não intrínsecos à estabilidade óssea. Biocompatível, com regeneração rápida e completa eliminação em menos de 1 ano.",
+    indication: "Preenchimento de defeitos ósseos, fusão de coluna vertebral, gaiola intercorporal e cistos ósseos",
+    category: "regeneracao-ossea",
+    images: [nanogel],
+  },
+  {
+    id: "betamix",
+    name: "Betamix® Gel Barreira de Adesão",
+    description:
+      "Gel transparente viscoso, estéril, biocompatível e reabsorvível com Ácido Hialurônico altamente reticulado, indicado para prevenir ou reduzir a formação de aderências pós-cirúrgicas. Aplicador de precisão, 100% absorvível em 2 semanas, não pirogênico e compatível com Ressonância Magnética.",
+    indication: "Cirurgias de nervos periféricos, tendões e abdomino-pélvicas",
+    category: "regeneracao-ossea",
+    images: [betamix],
+  },
 ];
 
 export const categories = [
@@ -128,5 +160,12 @@ export const categories = [
     icon: "Stethoscope",
     color: "trust",
     description: "Sistemas avançados para cirurgias gerais e bariátricas",
+  },
+  {
+    id: "regeneracao-ossea",
+    name: "Regeneração Óssea",
+    icon: "Activity",
+    color: "primary",
+    description: "Biomateriais e géis para regeneração tecidual e óssea",
   },
 ];

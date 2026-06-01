@@ -1,12 +1,12 @@
 import { useState } from "react";
-import { Bone, Target, Stethoscope } from "lucide-react";
+import { Bone, Target, Stethoscope, Activity } from "lucide-react";
 import ProductCard from "./ProductCard";
 import { products, categories } from "@/data/products";
 
 const ProductsSection = () => {
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
   const whatsappLink =
-    "https://wa.me/5511996420960?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
+    "https://wa.me/5511985109056?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
 
   const getCategoryIcon = (iconName: string) => {
     switch (iconName) {
@@ -16,6 +16,8 @@ const ProductsSection = () => {
         return Target;
       case "Stethoscope":
         return Stethoscope;
+      case "Activity":
+        return Activity;
       default:
         return Bone;
     }

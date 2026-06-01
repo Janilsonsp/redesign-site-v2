@@ -2,7 +2,7 @@ import { ArrowRight, Shield, Award, Stethoscope } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const HeroSection = () => {
-  const whatsappLink = "https://wa.me/5511996420960?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
+  const whatsappLink = "https://wa.me/5511985109056?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
 
   return (
     <section className="relative min-h-screen flex items-center pt-32 md:pt-28 overflow-hidden">
