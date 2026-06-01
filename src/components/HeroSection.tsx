@@ -1,5 +1,6 @@
 import { ArrowRight, Shield, Award, Stethoscope } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import heroImage from "@/assets/hero-surgical.jpg";
 
 const HeroSection = () => {
   const whatsappLink = "https://wa.me/5511985109056?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
@@ -67,17 +68,14 @@ const HeroSection = () => {
             <div className="relative w-full max-w-lg mx-auto">
               {/* Main Image Container */}
               <div className="relative bg-card rounded-3xl shadow-xl overflow-hidden border border-border">
-                <div className="aspect-[4/3] bg-gradient-to-br from-medical-light to-secondary flex items-center justify-center p-8">
-                  <div className="text-center space-y-4">
-                    <div className="w-24 h-24 mx-auto bg-gradient-hero rounded-2xl flex items-center justify-center animate-float">
-                      <Stethoscope className="w-12 h-12 text-primary-foreground" />
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-foreground text-lg">Equipamentos Cirúrgicos</h3>
-                      <p className="text-muted-foreground text-sm">Alta tecnologia e precisão</p>
-                    </div>
-                  </div>
-                </div>
+                <img
+                  src={heroImage}
+                  alt="Centro cirúrgico com instrumentos e equipe médica especializada"
+                  width={1280}
+                  height={960}
+                  className="w-full h-auto aspect-[4/3] object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-tr from-primary/30 via-transparent to-transparent pointer-events-none" />
               </div>
 
               {/* Floating Cards */}
