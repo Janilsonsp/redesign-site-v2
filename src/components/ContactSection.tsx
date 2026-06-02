@@ -18,7 +18,7 @@ const ContactSection = () => {
       icon: Phone,
       title: "Telefone Fixo",
       content: "(11) 3873-4623",
-      subContent: "Também WhatsApp Business",
+      subContent: "Atendimento administrativo",
       link: "tel:+551138734623",
     },
     {
