@@ -1,109 +1,100 @@
-import { ArrowRight, Shield, Award, Stethoscope } from "lucide-react";
+import { ArrowRight, ShieldCheck, Award, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-surgical.jpg";
 
 const HeroSection = () => {
-  const whatsappLink = "https://wa.me/5511985109056?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
+  const whatsappLink =
+    "https://wa.me/5511985109056?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
 
   return (
-    <section className="relative min-h-screen flex items-center pt-32 md:pt-28 overflow-hidden">
-      {/* Background Elements */}
-      <div className="absolute inset-0 bg-gradient-to-br from-medical-light via-background to-background" />
-      <div className="absolute top-20 right-0 w-1/2 h-1/2 bg-gradient-hero opacity-5 blur-3xl rounded-full" />
-      <div className="absolute bottom-0 left-0 w-1/3 h-1/3 bg-accent opacity-5 blur-3xl rounded-full" />
-      
+    <section className="relative min-h-screen flex items-center pt-28 md:pt-32 overflow-hidden bg-[hsl(210,40%,6%)]">
+      {/* Background image full-bleed */}
+      <div className="absolute inset-0">
+        <img
+          src={heroImage}
+          alt=""
+          aria-hidden="true"
+          className="w-full h-full object-cover"
+        />
+        {/* Layered overlays for editorial depth */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[hsl(210,50%,8%)]/95 via-[hsl(210,50%,8%)]/70 to-[hsl(210,50%,8%)]/30" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[hsl(210,50%,6%)] via-transparent to-[hsl(210,50%,6%)]/40" />
+        {/* Accent glow */}
+        <div className="absolute top-1/3 right-0 w-[40rem] h-[40rem] bg-[hsl(195,85%,40%)]/20 blur-[120px] rounded-full" />
+        <div className="absolute bottom-0 left-1/4 w-[30rem] h-[30rem] bg-[hsl(45,85%,55%)]/10 blur-[100px] rounded-full" />
+      </div>
+
       <div className="container mx-auto relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Content */}
-          <div className="space-y-8 animate-slide-up">
-            {/* Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20">
-              <Shield className="w-4 h-4 text-primary" />
-              <span className="text-sm font-medium text-primary">Qualidade e Conformidade</span>
-            </div>
-
-            {/* Headline */}
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
-              Tecnologia e precisão em{" "}
-              <span className="text-gradient">equipamentos médicos</span>{" "}
-              e cirúrgicos
-            </h1>
-
-            {/* Subheadline */}
-            <p className="text-lg md:text-xl text-muted-foreground max-w-xl">
-              Soluções confiáveis para hospitais, clínicas e centros cirúrgicos. 
-              Equipamentos de alta tecnologia com suporte especializado.
-            </p>
-
-            {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4">
-              <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
-                <Button size="lg" className="w-full sm:w-auto bg-gradient-hero hover:opacity-90 transition-opacity gap-2 text-base px-8 py-6">
-                  Fale com um especialista
-                  <ArrowRight className="w-5 h-5" />
-                </Button>
-              </a>
-              <a href="#produtos">
-                <Button size="lg" variant="outline" className="w-full sm:w-auto border-primary/30 hover:bg-primary/5 text-base px-8 py-6">
-                  Ver produtos
-                </Button>
-              </a>
-            </div>
-
-            {/* Trust Indicators */}
-            <div className="flex flex-wrap gap-6 pt-4">
-              <div className="flex items-center gap-2 text-muted-foreground">
-                <Award className="w-5 h-5 text-primary" />
-                <span className="text-sm">Produtos certificados</span>
-              </div>
-              <div className="flex items-center gap-2 text-muted-foreground">
-                <Stethoscope className="w-5 h-5 text-primary" />
-                <span className="text-sm">Atendimento especializado</span>
-              </div>
-            </div>
+        <div className="max-w-3xl space-y-8 animate-slide-up">
+          {/* Eyebrow */}
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 backdrop-blur-md border border-white/10">
+            <Sparkles className="w-3.5 h-3.5 text-[hsl(45,85%,65%)]" />
+            <span className="text-xs font-medium text-white/80 tracking-wider uppercase">
+              Tecnologia Cirúrgica de Alta Performance
+            </span>
           </div>
 
-          {/* Visual */}
-          <div className="relative lg:h-[600px] flex items-center justify-center">
-            <div className="relative w-full max-w-lg mx-auto">
-              {/* Main Image Container */}
-              <div className="relative bg-card rounded-3xl shadow-xl overflow-hidden border border-border">
-                <img
-                  src={heroImage}
-                  alt="Centro cirúrgico com instrumentos e equipe médica especializada"
-                  width={1280}
-                  height={960}
-                  className="w-full h-auto aspect-[4/3] object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-tr from-primary/30 via-transparent to-transparent pointer-events-none" />
-              </div>
+          {/* Display headline */}
+          <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-semibold leading-[0.95] text-white">
+            Precisão que <br />
+            <span className="italic font-light text-[hsl(45,85%,65%)]">transforma</span>
+            <br />
+            cada cirurgia.
+          </h1>
 
-              {/* Floating Cards */}
-              <div className="absolute -top-4 -left-4 bg-card rounded-xl shadow-lg p-4 border border-border animate-fade-in">
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 bg-trust-green/10 rounded-lg flex items-center justify-center">
-                    <Shield className="w-5 h-5 text-trust-green" />
-                  </div>
-                  <div>
-                    <p className="font-semibold text-foreground text-sm">ANVISA</p>
-                    <p className="text-muted-foreground text-xs">Registrado</p>
-                  </div>
-                </div>
-              </div>
+          {/* Subheadline */}
+          <p className="text-lg md:text-xl text-white/70 max-w-xl leading-relaxed">
+            Distribuímos soluções cirúrgicas de ponta para hospitais, clínicas e
+            profissionais que não aceitam menos do que excelência em cada procedimento.
+          </p>
 
-              <div className="absolute -bottom-4 -right-4 bg-card rounded-xl shadow-lg p-4 border border-border animate-fade-in" style={{ animationDelay: "0.2s" }}>
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center">
-                    <Award className="w-5 h-5 text-primary" />
-                  </div>
-                  <div>
-                    <p className="font-semibold text-foreground text-sm">ISO 13485</p>
-                    <p className="text-muted-foreground text-xs">Certificado</p>
-                  </div>
-                </div>
-              </div>
+          {/* CTA Buttons */}
+          <div className="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
+              <Button
+                size="lg"
+                className="w-full sm:w-auto bg-white text-[hsl(210,70%,20%)] hover:bg-white/90 transition-all gap-2 text-base px-8 py-6 font-semibold rounded-full shadow-2xl"
+              >
+                Fale com um especialista
+                <ArrowRight className="w-5 h-5" />
+              </Button>
+            </a>
+            <a href="#produtos">
+              <Button
+                size="lg"
+                variant="outline"
+                className="w-full sm:w-auto border-white/20 bg-white/5 backdrop-blur text-white hover:bg-white/10 hover:text-white text-base px-8 py-6 rounded-full"
+              >
+                Explorar catálogo
+              </Button>
+            </a>
+          </div>
+
+          {/* Trust strip */}
+          <div className="flex flex-wrap gap-x-8 gap-y-3 pt-8 border-t border-white/10 mt-4">
+            <div className="flex items-center gap-2 text-white/60">
+              <ShieldCheck className="w-4 h-4 text-[hsl(45,85%,65%)]" />
+              <span className="text-sm">Registro ANVISA</span>
+            </div>
+            <div className="flex items-center gap-2 text-white/60">
+              <Award className="w-4 h-4 text-[hsl(45,85%,65%)]" />
+              <span className="text-sm">ISO 13485</span>
+            </div>
+            <div className="flex items-center gap-2 text-white/60">
+              <Sparkles className="w-4 h-4 text-[hsl(45,85%,65%)]" />
+              <span className="text-sm">Atendimento nacional</span>
             </div>
           </div>
+        </div>
+      </div>
+
+      {/* Decorative side number */}
+      <div className="hidden lg:block absolute right-12 bottom-12 text-right">
+        <div className="text-white/20 text-xs tracking-[0.3em] uppercase mb-2">
+          Est. C3 Surgical
+        </div>
+        <div className="font-display text-white/10 text-[8rem] leading-none font-bold">
+          C3
         </div>
       </div>
     </section>
