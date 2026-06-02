@@ -88,15 +88,6 @@ const HeroSection = () => {
         </div>
       </div>
 
-      {/* Decorative side number */}
-      <div className="hidden lg:block absolute right-12 bottom-12 text-right">
-        <div className="text-white/20 text-xs tracking-[0.3em] uppercase mb-2">
-          Est. C3 Surgical
-        </div>
-        <div className="font-display text-white/10 text-[8rem] leading-none font-bold">
-          C3
-        </div>
-      </div>
     </section>
   );
 };
