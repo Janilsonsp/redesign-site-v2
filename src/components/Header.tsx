@@ -16,45 +16,23 @@ const Header = () => {
   const whatsappLink = "https://wa.me/5511985109056?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-[hsl(210,70%,25%)] overflow-hidden">
-      {/* Honeycomb Pattern Background */}
-      <div className="absolute inset-0 opacity-35">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-[hsl(210,70%,18%)]/95 backdrop-blur-md border-b border-white/5 overflow-hidden">
+      {/* Subtle Honeycomb Pattern Background */}
+      <div className="absolute inset-0 opacity-[0.08] pointer-events-none">
         <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <pattern id="honeycomb" width="60" height="104" patternUnits="userSpaceOnUse">
-              {/* Row 1 - First hexagon */}
-              <path 
-                d="M30,2 L55,16 L55,44 L30,58 L5,44 L5,16 Z" 
-                fill="none" 
-                stroke="hsl(45, 85%, 55%)" 
-                strokeWidth="2.5"
-              />
-              {/* Row 2 - Offset hexagon */}
-              <path 
-                d="M60,30 L85,44 L85,72 L60,86 L35,72 L35,44 Z" 
-                fill="none" 
-                stroke="hsl(45, 85%, 55%)" 
-                strokeWidth="2.5"
-              />
-              {/* Row 2 - Left offset hexagon */}
-              <path 
-                d="M0,30 L25,44 L25,72 L0,86 L-25,72 L-25,44 Z" 
-                fill="none" 
-                stroke="hsl(45, 85%, 55%)" 
-                strokeWidth="2.5"
-              />
-              {/* Row 3 - Bottom hexagon */}
-              <path 
-                d="M30,58 L55,72 L55,100 L30,114 L5,100 L5,72 Z" 
-                fill="none" 
-                stroke="hsl(45, 85%, 55%)" 
-                strokeWidth="2.5"
-              />
+              <path d="M30,2 L55,16 L55,44 L30,58 L5,44 L5,16 Z" fill="none" stroke="hsl(45, 85%, 65%)" strokeWidth="1.5"/>
+              <path d="M60,30 L85,44 L85,72 L60,86 L35,72 L35,44 Z" fill="none" stroke="hsl(45, 85%, 65%)" strokeWidth="1.5"/>
+              <path d="M0,30 L25,44 L25,72 L0,86 L-25,72 L-25,44 Z" fill="none" stroke="hsl(45, 85%, 65%)" strokeWidth="1.5"/>
+              <path d="M30,58 L55,72 L55,100 L30,114 L5,100 L5,72 Z" fill="none" stroke="hsl(45, 85%, 65%)" strokeWidth="1.5"/>
             </pattern>
           </defs>
           <rect width="100%" height="100%" fill="url(#honeycomb)" />
         </svg>
       </div>
+      {/* Soft glow accent */}
+      <div className="absolute -top-20 left-1/4 w-96 h-40 bg-[hsl(45,85%,55%)]/10 blur-3xl pointer-events-none" aria-hidden="true" />
 
       <div className="container mx-auto relative z-10">
         <div className="flex items-center justify-between h-24 md:h-28">
