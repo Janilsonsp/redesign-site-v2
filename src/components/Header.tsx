@@ -37,12 +37,12 @@ const Header = () => {
       <div className="container mx-auto relative z-10">
         <div className="flex items-center justify-between h-24 md:h-28">
           {/* Logo */}
-          <a href="#" className="flex items-center relative">
-            <div className="absolute inset-0 -m-3 bg-white/5 blur-2xl rounded-full" aria-hidden="true" />
+          <a href="#" className="flex items-center relative group">
+            <div className="absolute inset-0 -m-4 bg-gradient-radial from-[hsl(210,70%,12%)]/80 via-[hsl(210,70%,15%)]/40 to-transparent blur-xl rounded-full" aria-hidden="true" />
             <img 
               src={logo} 
               alt="C3 Surgical Market" 
-              className="relative h-20 md:h-24 w-auto drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)]"
+              className="relative h-16 md:h-20 w-auto drop-shadow-[0_4px_12px_rgba(0,0,0,0.6)] transition-transform group-hover:scale-105"
             />
           </a>
 
