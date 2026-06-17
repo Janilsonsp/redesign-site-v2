@@ -72,15 +72,15 @@ const HeroSection = () => {
 
           {/* Trust strip */}
           <div className="flex flex-wrap gap-x-8 gap-y-3 pt-8 border-t border-white/10 mt-4">
-            <div className="flex items-center gap-2 text-white/60">
+            <div className="flex items-center gap-2 text-white/80">
               <ShieldCheck className="w-4 h-4 text-[hsl(45,85%,65%)]" />
               <span className="text-sm">Registro ANVISA</span>
             </div>
-            <div className="flex items-center gap-2 text-white/60">
+            <div className="flex items-center gap-2 text-white/80">
               <Award className="w-4 h-4 text-[hsl(45,85%,65%)]" />
               <span className="text-sm">ISO 13485</span>
             </div>
-            <div className="flex items-center gap-2 text-white/60">
+            <div className="flex items-center gap-2 text-white/80">
               <Sparkles className="w-4 h-4 text-[hsl(45,85%,65%)]" />
               <span className="text-sm">Atendimento nacional</span>
             </div>
