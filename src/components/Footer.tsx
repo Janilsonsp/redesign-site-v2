@@ -57,6 +57,12 @@ const Footer = () => {
               <a href="#contato" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm">
                 Contato
               </a>
+              <a href="/sitemap.xml" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm">
+                Sitemap.xml
+              </a>
+              <a href="/robots.txt" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm">
+                Robots.txt
+              </a>
             </nav>
           </div>
 
