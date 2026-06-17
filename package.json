@@ -4,7 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "generate:seo": "tsx scripts/generate-seo.ts",
+    "predev": "npm run generate:seo",
     "dev": "vite",
+    "prebuild": "npm run generate:seo",
     "build": "npm run build:client && npm run build:server && npm run build:prerender",
     "build:client": "vite build",
     "build:server": "vite build --ssr src/entry-server.tsx --outDir dist/server",
