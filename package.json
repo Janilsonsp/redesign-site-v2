@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "generate:seo": "tsx scripts/generate-seo.ts",
+    "generate:seo": "bunx tsx scripts/generate-seo.ts",
     "predev": "npm run generate:seo",
     "dev": "vite",
     "prebuild": "npm run generate:seo",
