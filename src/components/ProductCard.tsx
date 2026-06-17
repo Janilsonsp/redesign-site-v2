@@ -71,12 +71,16 @@ const ProductCard = ({
           {images.length > 1 && isHovered && (
             <>
               <button
+                type="button"
+                aria-label="Anterior"
                 onClick={handlePrevImage}
                 className="absolute left-2 top-1/2 -translate-y-1/2 bg-background/90 hover:bg-background rounded-full p-1.5 shadow-md transition-all"
               >
                 <ChevronLeft className="w-4 h-4 text-foreground" />
               </button>
               <button
+                type="button"
+                aria-label="Próximo"
                 onClick={handleNextImage}
                 className="absolute right-2 top-1/2 -translate-y-1/2 bg-background/90 hover:bg-background rounded-full p-1.5 shadow-md transition-all"
               >
@@ -91,6 +95,8 @@ const ProductCard = ({
               {images.map((_, idx) => (
                 <button
                   key={idx}
+                  type="button"
+                  aria-label={`Ver imagem ${idx + 1}`}
                   onClick={(e) => {
                     e.stopPropagation();
                     setCurrentImageIndex(idx);
