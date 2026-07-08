@@ -7,7 +7,7 @@ const HeroSection = () => {
     "https://wa.me/5511985109056?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
 
   return (
-    <section className="relative min-h-screen flex items-center pt-28 md:pt-32 overflow-hidden bg-[hsl(210,40%,6%)]">
+    <section className="relative min-h-screen flex items-center pt-28 md:pt-32 overflow-hidden bg-[hsl(210,60%,15%)]">
       {/* Background image full-bleed */}
       <div className="absolute inset-0">
         <img
@@ -17,8 +17,8 @@ const HeroSection = () => {
           className="w-full h-full object-cover"
         />
         {/* Layered overlays for editorial depth */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[hsl(210,50%,8%)]/95 via-[hsl(210,50%,8%)]/70 to-[hsl(210,50%,8%)]/30" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[hsl(210,50%,6%)] via-transparent to-[hsl(210,50%,6%)]/40" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[hsl(210,60%,15%)]/95 via-[hsl(210,60%,15%)]/70 to-[hsl(210,60%,15%)]/30" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[hsl(210,60%,15%)] via-transparent to-[hsl(210,60%,15%)]/40" />
         {/* Accent glow */}
         <div className="absolute top-1/3 right-0 w-[40rem] h-[40rem] bg-[hsl(195,85%,40%)]/20 blur-[120px] rounded-full" />
         <div className="absolute bottom-0 left-1/4 w-[30rem] h-[30rem] bg-[hsl(45,85%,55%)]/10 blur-[100px] rounded-full" />
