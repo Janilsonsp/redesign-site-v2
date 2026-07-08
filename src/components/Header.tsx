@@ -7,10 +7,10 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navLinks = [
-    { href: "#sobre", label: "Sobre" },
-    { href: "#produtos", label: "Produtos" },
-    { href: "#diferenciais", label: "Diferenciais" },
-    { href: "#contato", label: "Contato" },
+    { href: "#sobre", label: "SOBRE NÓS" },
+    { href: "#produtos", label: "PRODUTOS" },
+    { href: "#diferenciais", label: "DIFERENCIAIS" },
+    { href: "#contato", label: "CONTATO" },
   ];
 
   const whatsappLink = "https://wa.me/5511985109056?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
