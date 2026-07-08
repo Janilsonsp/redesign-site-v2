@@ -16,7 +16,7 @@ const Header = () => {
   const whatsappLink = "https://wa.me/5511985109056?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-[hsl(210,70%,18%)]/95 backdrop-blur-md border-b border-white/5 overflow-hidden">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-[hsl(210,60%,15%)]/95 backdrop-blur-md border-b border-white/5 overflow-hidden">
       {/* Subtle Honeycomb Pattern Background */}
       <div className="absolute inset-0 opacity-[0.08] pointer-events-none">
         <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
