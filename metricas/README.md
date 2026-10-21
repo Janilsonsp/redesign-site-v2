@@ -13,6 +13,8 @@ Dashboard privado de acessos do site, publicado em `https://metricas.c3surgicalm
 
 O login usa Google OAuth e só aceita contas do domínio definido em `ALLOWED_EMAIL_DOMAIN` (padrão: `c3surgicalmarket.com.br`). A validação do domínio é feita no servidor.
 
+A propriedade do GA4 usada pelo painel é configurada em `GA4_PROPERTY_ID` (atualmente `559954983`).
+
 ## Variáveis de ambiente
 
 Copie `.env.example` para `.env.local` no desenvolvimento e configure as mesmas variáveis na Vercel:
