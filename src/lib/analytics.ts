@@ -123,6 +123,11 @@ export function trackOutboundLink(href: string, text = "") {
     link_url: href,
     link_text: text,
   });
+
+  trackEvent(`${method}_click`, {
+    link_url: href,
+    link_text: text,
+  });
 }
 
 function withdrawAnalyticsConsent() {
