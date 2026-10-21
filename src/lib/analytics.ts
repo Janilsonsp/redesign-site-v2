@@ -11,9 +11,7 @@ declare global {
   }
 }
 
-const envMeasurementId = import.meta.env.VITE_GA_MEASUREMENT_ID as string | undefined;
-
-export const GA_MEASUREMENT_ID = (envMeasurementId || "G-DQZGDR3459").trim();
+export const GA_MEASUREMENT_ID = "G-DQZGDR3459";
 
 const isConfigured = /^G-[A-Z0-9]{6,}$/.test(GA_MEASUREMENT_ID);
 
@@ -70,38 +68,25 @@ export function onOpenConsentPreferences(handler: () => void) {
 }
 
 export function initAnalytics(): boolean {
-  if (typeof window === "undefined" || !isConfigured || getConsent() !== "granted") {
+  if (
+    typeof window === "undefined" ||
+    !isConfigured ||
+    getConsent() !== "granted" ||
+    typeof window.gtag !== "function"
+  ) {
     return false;
   }
 
   if (initialized) return true;
 
-  window.dataLayer = window.dataLayer || [];
-  window.gtag =
-    window.gtag ||
-    function (...args: unknown[]) {
-      window.dataLayer?.push(args);
-    };
-
-  window.gtag("js", new Date());
-  window.gtag("consent", "default", {
+  window.gtag("consent", "update", {
     analytics_storage: "granted",
     ad_storage: "denied",
     ad_user_data: "denied",
     ad_personalization: "denied",
   });
 
-  if (!document.getElementById("ga4-script")) {
-    const script = document.createElement("script");
-    script.id = "ga4-script";
-    script.async = true;
-    script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
-    document.head.appendChild(script);
-  }
-
-  window.gtag("config", GA_MEASUREMENT_ID, { send_page_view: false });
   initialized = true;
-
   return true;
 }
 
