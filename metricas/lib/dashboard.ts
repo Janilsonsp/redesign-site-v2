@@ -211,7 +211,7 @@ export async function getRealtimeData(): Promise<RealtimeData> {
       metrics: [{ name: "activeUsers" }],
     }),
     runRealtimeReport({
-      dimensions: [{ name: "unifiedPagePathScreen" }],
+      dimensions: [{ name: "unifiedScreenName" }],
       metrics: [{ name: "activeUsers" }],
       orderBys: [{ metric: { metricName: "activeUsers" }, desc: true }],
       limit: 5,
