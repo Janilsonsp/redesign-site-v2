@@ -1,5 +1,6 @@
 import { Phone, Mail, MapPin, MessageCircle, Instagram, Linkedin } from "lucide-react";
 import logo from "@/assets/logo.png";
+import { openConsentPreferences } from "@/lib/analytics";
 
 const Footer = () => {
   return (
@@ -107,7 +108,16 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-primary-foreground/10 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/60">
-            <p>© 2026 C3 Surgical Market. Todos os direitos reservados.</p>
+            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+              <p>© 2026 C3 Surgical Market. Todos os direitos reservados.</p>
+              <button
+                type="button"
+                onClick={openConsentPreferences}
+                className="hover:text-primary-foreground transition-colors underline-offset-4 hover:underline"
+              >
+                Preferências de cookies
+              </button>
+            </div>
             <a
               href="https://wa.me/5511966420960"
               target="_blank"
