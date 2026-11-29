@@ -6,7 +6,7 @@ A C3 Surgical Market atende hospitais, clínicas e profissionais da saúde com u
 
 ## Páginas principais
 
-- [Início](/): Apresentação da empresa, especialidades, produtos em destaque, diferenciais, FAQ e contato.
+- [Início](/): Apresentação da empresa, especialidades, produtos em destaque, diferenciais e contato.
 - [Catálogo](/produtos): Lista completa de produtos com filtro por categoria e busca.
 - [Ortopedia](/especialidades/ortopedia): Cimentos ósseos e espaçadores.
 - [Artroscopia](/especialidades/artroscopia): Instrumentais para joelho, ombro e reparos.
@@ -16,8 +16,8 @@ A C3 Surgical Market atende hospitais, clínicas e profissionais da saúde com u
 
 ## Produtos
 
-- [easyUST Sistema Cirúrgico Ultrassônico](/produtos/easyust-sistema-ultrassonico)
-- [easyEndoT Grampeador Universal de Corte Linear](/produtos/easyendot-grampeador-universal)
+- [easyUS™ Tesoura Multifunções](/produtos/easyust-sistema-ultrassonico)
+- [easyEndo™ Grampeador Universal de Corte Linear](/produtos/easyendot-grampeador-universal)
 - [easyCS Grampeador Circular](/produtos/easycs-grampeador-circular)
 - [easyLC Grampeador Linear Cortante](/produtos/easylc-grampeador-linear-cortante)
 - [Trocater Articulado](/produtos/trocater-articulado)
@@ -25,15 +25,14 @@ A C3 Surgical Market atende hospitais, clínicas e profissionais da saúde com u
 - [Cânula de Silicone TracPort](/produtos/canula-silicone-tracport)
 - [Cânula Rosqueada TracPort](/produtos/canula-rosqueada-tracport)
 - [Passador de Dupla-Sutura EasyPass](/produtos/easypass-dupla-sutura)
-- [EasyPass Passador de Sutura para Joelho](/produtos/easypass-joelho)
-- [Passador de Sutura para Menisco EasyPass](/produtos/easypass-menisco)
-- [EasyPass Frog Passador de Sutura](/produtos/easypass-frog)
-- [EasyPass Multi-fire Passador de Sutura](/produtos/easypass-multifire)
+- [Passador de Sutura para Joelho EasyPass](/produtos/easypass-joelho)
+- [Passador de Sutura EasyPass Frog](/produtos/easypass-frog)
+- [Passador de Sutura Multi-fire EasyPass](/produtos/easypass-multifire)
 - [Cimentos Ortopédicos Subiton](/produtos/cimentos-ortopedicos-subiton)
 - [Espaçadores Subiton](/produtos/espacadores-subiton)
-- [AktiBone Substituto Ósseo Bioativo](/produtos/aktibone-substituto-osseo)
-- [NANOGEL Substituto Ósseo Injetável](/produtos/nanogel-substituto-osseo-injetavel)
-- [Betamix Gel Barreira de Adesão](/produtos/betamix-gel-barreira-adesao)
+- [AktiBone™ Substituto Ósseo Bioativo](/produtos/aktibone-substituto-osseo)
+- [NANOGEL® Substituto Ósseo Injetável](/produtos/nanogel-substituto-osseo-injetavel)
+- [Betamix® Gel Barreira de Adesão](/produtos/betamix-gel-barreira-adesao)
 
 ## Contato
 

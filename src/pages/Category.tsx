@@ -95,10 +95,7 @@ const Category = () => {
         </div>
       </section>
 
-      <CtaBand
-        title={`Precisa de ajuda com ${category.shortName.toLowerCase()}?`}
-        description="Fale com o time comercial para comparar opções e solicitar um orçamento."
-      />
+      <CtaBand />
     </>
   );
 };

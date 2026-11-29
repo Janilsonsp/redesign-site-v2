@@ -12,9 +12,9 @@ const FeaturedProducts = () => {
       <div className="container-wide">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <SectionHeading
-            eyebrow="Produtos em destaque"
-            title="Linhas selecionadas para procedimentos exigentes."
-            lead="Uma amostra do portfólio. Cada produto tem página própria com benefícios, indicações e especificações técnicas."
+            eyebrow="Catálogo de Produtos"
+            title="Equipamentos de alta tecnologia para sua prática cirúrgica"
+            lead="Explore nosso portfólio completo de instrumentos e dispositivos médicos certificados, desenvolvidos para oferecer precisão e segurança."
           />
           <Link
             to="/produtos"

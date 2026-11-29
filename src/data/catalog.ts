@@ -40,8 +40,7 @@ export const catalogCategories: CatalogCategory[] = [
     slug: "ortopedia",
     name: "Ortopedia",
     shortName: "Ortopedia",
-    description:
-      "Cimentos ósseos e espaçadores para artroplastias primárias e cirurgias de revisão.",
+    description: "Cimentos e espaçadores ortopédicos de alta performance",
     icon: "bone",
   },
   {
@@ -49,8 +48,7 @@ export const catalogCategories: CatalogCategory[] = [
     slug: "artroscopia",
     name: "Artroscopia",
     shortName: "Artroscopia",
-    description:
-      "Instrumentais de precisão para joelho, ombro e reparos ligamentares e meniscais.",
+    description: "Instrumentos de precisão para procedimentos artroscópicos",
     icon: "target",
   },
   {
@@ -58,8 +56,7 @@ export const catalogCategories: CatalogCategory[] = [
     slug: "cirurgia-geral",
     name: "Cirurgia Geral / Bariátrica",
     shortName: "Cirurgia Geral",
-    description:
-      "Grampeadores, energia ultrassônica e acessos laparoscópicos para procedimentos gerais e bariátricos.",
+    description: "Sistemas avançados para cirurgias gerais e bariátricas",
     icon: "stethoscope",
   },
   {
@@ -67,8 +64,7 @@ export const catalogCategories: CatalogCategory[] = [
     slug: "regeneracao-ossea",
     name: "Regeneração Óssea",
     shortName: "Regeneração Óssea",
-    description:
-      "Biomateriais, substitutos ósseos e barreiras para reconstrução e reparo tecidual.",
+    description: "Biomateriais e géis para regeneração tecidual e óssea",
     icon: "activity",
   },
 ];
@@ -77,24 +73,14 @@ export const catalogProducts: CatalogProduct[] = [
   {
     id: "easyust",
     slug: "easyust-sistema-ultrassonico",
-    name: "easyUST Sistema Cirúrgico Ultrassônico",
+    name: "easyUS™ Tesoura Multifunções",
     category: "cirurgia-geral",
     shortDescription:
-      "Corte e coagulação simultâneos com controle térmico e selagem de vasos.",
+      "Previne o superaquecimento e proporciona velocidade de transecção mais rápida. Tecnologia LMT que reduz danos térmicos, mantém temperatura controlada da lâmina e reduz adesão dos tecidos.",
     description:
-      "Sistema de energia ultrassônica para dissecção, corte e coagulação em procedimentos laparoscópicos e abertos. A tecnologia atua com controle de temperatura e menor dispersão térmica, preservando os tecidos adjacentes.",
-    benefits: [
-      "Corte e coagulação em um único movimento",
-      "Controle de temperatura e menor dano térmico",
-      "Selagem de vasos até 5 mm",
-      "Rotação de 360° para posicionamento ergonômico",
-    ],
-    indications: [
-      "Cirurgia bariátrica",
-      "Cirurgia torácica",
-      "Cirurgia colorretal",
-      "Procedimentos laparoscópicos",
-    ],
+      "Previne o superaquecimento e proporciona velocidade de transecção mais rápida. Tecnologia LMT que reduz danos térmicos, mantém temperatura controlada da lâmina e reduz adesão dos tecidos.",
+    benefits: [],
+    indications: ["Cirurgias bariátricas, torácicas e colorretais"],
     specs: [
       { label: "Tecnologia", value: "Energia ultrassônica" },
       { label: "Selagem vascular", value: "Até 5 mm" },
@@ -104,31 +90,20 @@ export const catalogProducts: CatalogProduct[] = [
         value: "Bariátrica, torácica, colorretal e laparoscópica",
       },
     ],
-    imageKeys: ["easyus-ultrassonico", "easyus-tesoura"],
+    imageKeys: ["easyus-tesoura", "easyus-ultrassonico"],
     featured: true,
   },
   {
     id: "easyendot",
     slug: "easyendot-grampeador-universal",
-    name: "easyEndoT Grampeador Universal de Corte Linear",
+    name: "easyEndo™ Grampeador Universal de Corte Linear",
     category: "cirurgia-geral",
     shortDescription:
-      "Grampeamento linear com articulação de 120° e preensão com uma mão.",
+      "Grampeador universal com mecanismo de preensão com uma mão. Design de segurança que facilita a liberação e garante segurança operacional. Tensão mínima nos tecidos-alvo e menor estresse nos tecidos circundantes.",
     description:
-      "Grampeador linear cortante para procedimentos laparoscópicos, com mecanismo de preensão com uma mão, articulação de 120° e tecnologia ITASB para formação dos grampos. Disponível com ponta reta ou curva.",
-    benefits: [
-      "Preensão e disparo com uma mão",
-      "Articulação de 120°",
-      "Tecnologia ITASB para estruturação dos grampos",
-      "Ponta curva para bypass e áreas de difícil acesso",
-    ],
-    indications: [
-      "Cirurgia bariátrica",
-      "Gastrectomia vertical",
-      "Bypass gástrico",
-      "Ressecções gástricas",
-      "Procedimentos laparoscópicos",
-    ],
+      "Grampeador universal com mecanismo de preensão com uma mão. Design de segurança que facilita a liberação e garante segurança operacional. Tensão mínima nos tecidos-alvo e menor estresse nos tecidos circundantes.",
+    benefits: [],
+    indications: ["Cirurgias gerais e bariátricas"],
     specs: [
       { label: "Comprimentos", value: "70 mm, 105 mm e 250 mm" },
       { label: "Diâmetro", value: "12 mm" },
@@ -147,12 +122,7 @@ export const catalogProducts: CatalogProduct[] = [
       "Grampeador circular para anastomoses com unidades de carga descartáveis.",
     description:
       "Instrumento para anastomoses circulares em cirurgias do aparelho digestivo, com unidades de carga de uso único e alturas de grampo variadas. Projetado para padronizar o grampeamento e facilitar o posicionamento.",
-    benefits: [
-      "Anastomoses circulares padronizadas",
-      "Unidades de carga de uso único",
-      "Alturas de grampo variadas",
-      "Acionamento ergonômico",
-    ],
+    benefits: [],
     indications: [
       "Cirurgia bariátrica",
       "Cirurgia gástrica",
@@ -178,12 +148,7 @@ export const catalogProducts: CatalogProduct[] = [
       "Grampeamento e corte linear para ressecções em cirurgia geral.",
     description:
       "Grampeador linear cortante para ressecções e anastomoses, com acionamento ergonômico e unidades de carga descartáveis. Indicado para procedimentos que exigem selagem e corte simultâneos.",
-    benefits: [
-      "Corte e grampeamento simultâneos",
-      "Unidades de carga descartáveis",
-      "Acionamento ergonômico",
-      "Aplicação em diferentes tecidos",
-    ],
+    benefits: [],
     indications: [
       "Cirurgia geral",
       "Cirurgia bariátrica",
@@ -209,12 +174,7 @@ export const catalogProducts: CatalogProduct[] = [
       "Acesso laparoscópico com ponta articulável e vedação eficiente.",
     description:
       "Trocater descartável para acesso laparoscópico, com ponta articulável que amplia a liberdade de posicionamento e auxilia na manipulação dos instrumentos. O sistema de vedação reduz o vazamento de gás e mantém o pneumoperitônio.",
-    benefits: [
-      "Ponta articulável",
-      "Melhor liberdade de posicionamento",
-      "Vedação para reduzir vazamento de gás",
-      "Uso descartável",
-    ],
+    benefits: [],
     indications: [
       "Cirurgia laparoscópica",
       "Cirurgia bariátrica",
@@ -233,16 +193,11 @@ export const catalogProducts: CatalogProduct[] = [
     name: "Broca Retrógrada",
     category: "artroscopia",
     shortDescription:
-      "Perfuração de túneis transósseos em reconstruções ligamentares.",
+      "Permite ao cirurgião a realização de túneis transósseos na tíbia e no fêmur em procedimentos artroscópicos. Perfuração anatômica do túnel femoral sem necessidade de hiperflexão do joelho.",
     description:
-      "Permite ao cirurgião realizar túneis transósseos na tíbia e no fêmur em procedimentos artroscópicos. A perfuração anatômica do túnel femoral é feita sem necessidade de hiperflexão do joelho.",
-    benefits: [
-      "Túnel femoral sem hiperflexão do joelho",
-      "Perfuração anatômica",
-      "Aplicação em reconstruções ligamentares",
-      "Instrumental de precisão",
-    ],
-    indications: ["Reconstrução ligamentar LCA/LCP", "Artroscopia de joelho"],
+      "Permite ao cirurgião a realização de túneis transósseos na tíbia e no fêmur em procedimentos artroscópicos. Perfuração anatômica do túnel femoral sem necessidade de hiperflexão do joelho.",
+    benefits: [],
+    indications: ["Reconstrução ligamentar LCA/LCP"],
     specs: [
       { label: "Aplicação", value: "Reconstrução ligamentar LCA/LCP" },
       { label: "Técnica", value: "Túnel femoral sem hiperflexão" },
@@ -256,16 +211,11 @@ export const catalogProducts: CatalogProduct[] = [
     name: "Cânula de Silicone TracPort",
     category: "artroscopia",
     shortDescription:
-      "Cânula flexível de baixo perfil para acesso artroscópico.",
+      "Design bilateral de baixo perfil que maximiza espaço de trabalho. Material flexível que evita traumas nos tecidos. Estrutura fechada com textura especial que reduz vazamento de fluidos.",
     description:
-      "Design bilateral de baixo perfil que maximiza o espaço de trabalho. O material flexível evita traumas nos tecidos e a estrutura fechada com textura especial reduz o vazamento de fluidos.",
-    benefits: [
-      "Material flexível",
-      "Baixo perfil bilateral",
-      "Redução do vazamento de fluidos",
-      "Maior espaço de trabalho",
-    ],
-    indications: ["Artroscopia de joelho e ombro", "Acesso artroscópico"],
+      "Design bilateral de baixo perfil que maximiza espaço de trabalho. Material flexível que evita traumas nos tecidos. Estrutura fechada com textura especial que reduz vazamento de fluidos.",
+    benefits: [],
+    indications: ["Artroscopia de joelho e ombro"],
     specs: [
       { label: "Material", value: "Silicone flexível" },
       { label: "Design", value: "Baixo perfil bilateral" },
@@ -279,16 +229,11 @@ export const catalogProducts: CatalogProduct[] = [
     name: "Cânula Rosqueada TracPort",
     category: "artroscopia",
     shortDescription:
-      "Cânula com rosca de retenção e corpo transparente para acesso artroscópico.",
+      "Estrutura fechada que reduz vazamento de fluidos. Corpo transparente para fácil visualização. Design original da rosca com excelente retenção na articulação e ergonomia para fácil manuseio.",
     description:
-      "Estrutura fechada que reduz o vazamento de fluidos. O corpo transparente facilita a visualização e o design da rosca oferece excelente retenção na articulação, com ergonomia para fácil manuseio.",
-    benefits: [
-      "Rosca de retenção",
-      "Corpo transparente",
-      "Redução do vazamento de fluidos",
-      "Ergonomia para fácil manuseio",
-    ],
-    indications: ["Acesso artroscópico", "Artroscopia de joelho e ombro"],
+      "Estrutura fechada que reduz vazamento de fluidos. Corpo transparente para fácil visualização. Design original da rosca com excelente retenção na articulação e ergonomia para fácil manuseio.",
+    benefits: [],
+    indications: ["Acesso artroscópico"],
     specs: [
       { label: "Material", value: "Corpo transparente" },
       { label: "Fixação", value: "Rosca de retenção" },
@@ -302,16 +247,11 @@ export const catalogProducts: CatalogProduct[] = [
     name: "Passador de Dupla-Sutura EasyPass",
     category: "artroscopia",
     shortDescription:
-      "Duas suturas em uma única passagem, com agulha de nitinol e operação com uma mão.",
+      "Alta eficiência: passe duas suturas em uma única etapa. Design ergonômico para operação com uma mão. Agulha de nitinol para controle preciso. Mandíbula agarra tecidos com até 12mm. Compatível com cânulas de 5mm.",
     description:
-      "Alta eficiência para procedimentos artroscópicos: passa duas suturas em uma única etapa, com design ergonômico para operação com uma mão. A agulha de nitinol oferece controle preciso e a mandíbula apreende tecidos de até 12 mm.",
-    benefits: [
-      "Duas suturas em uma única passagem",
-      "Operação com uma mão",
-      "Agulha de nitinol para controle preciso",
-      "Compatível com cânulas de 5 mm",
-    ],
-    indications: ["Procedimentos artroscópicos gerais", "Reparo de tecidos moles"],
+      "Alta eficiência: passe duas suturas em uma única etapa. Design ergonômico para operação com uma mão. Agulha de nitinol para controle preciso. Mandíbula agarra tecidos com até 12mm. Compatível com cânulas de 5mm.",
+    benefits: [],
+    indications: ["Procedimentos artroscópicos gerais"],
     specs: [
       { label: "Suturas", value: "Duas por passagem" },
       { label: "Mandíbula", value: "Apreensão de até 12 mm" },
@@ -323,72 +263,31 @@ export const catalogProducts: CatalogProduct[] = [
   {
     id: "easypass-joelho",
     slug: "easypass-joelho",
-    name: "EasyPass Passador de Sutura para Joelho",
+    name: "Passador de Sutura para Joelho EasyPass",
     category: "artroscopia",
     shortDescription:
-      "Passagem e captura de sutura em espaços reduzidos com portal único.",
+      "Permite passar e capturar sutura em espaços reduzidos, em um único passo, através de um único portal. Compatível com fios de sutura 0# e 2-0#. Alta eficiência e versatilidade.",
     description:
-      "Instrumento para passagem e captura de sutura em procedimentos artroscópicos do joelho, permitindo o uso de portal único e compatibilidade com fios 0# e 2-0#.",
-    benefits: [
-      "Passagem e captura em um único passo",
-      "Uso por portal único",
-      "Compatível com fios 0# e 2-0#",
-      "Design ergonômico",
-    ],
-    indications: [
-      "Sutura de menisco",
-      "Reparo de tendões",
-      "Procedimentos artroscópicos do joelho",
-    ],
+      "Permite passar e capturar sutura em espaços reduzidos, em um único passo, através de um único portal. Compatível com fios de sutura 0# e 2-0#. Alta eficiência e versatilidade.",
+    benefits: [],
+    indications: ["Sutura do corno posterior e raiz do menisco"],
     specs: [
       { label: "Fios compatíveis", value: "0# e 2-0#" },
       { label: "Acesso", value: "Portal único" },
       { label: "Aplicação", value: "Joelho" },
     ],
-    imageKeys: ["easypass-joelho"],
-  },
-  {
-    id: "easypass-menisco",
-    slug: "easypass-menisco",
-    name: "Passador de Sutura para Menisco EasyPass",
-    category: "artroscopia",
-    shortDescription:
-      "Sutura do corno posterior e da raiz do menisco com portal único.",
-    description:
-      "Permite passar e capturar sutura em espaços reduzidos, em um único passo, através de um único portal. Compatível com fios de sutura 0# e 2-0#.",
-    benefits: [
-      "Passagem e captura em um único passo",
-      "Acesso por portal único",
-      "Compatível com fios 0# e 2-0#",
-      "Alta eficiência e versatilidade",
-    ],
-    indications: [
-      "Sutura do corno posterior do menisco",
-      "Sutura da raiz do menisco",
-      "Artroscopia de joelho",
-    ],
-    specs: [
-      { label: "Aplicação", value: "Corno posterior e raiz do menisco" },
-      { label: "Fios", value: "0# e 2-0#" },
-      { label: "Acesso", value: "Portal único" },
-    ],
-    imageKeys: ["easypass-joelho-menisco"],
+    imageKeys: ["easypass-joelho-menisco", "easypass-joelho"],
   },
   {
     id: "easypass-frog",
     slug: "easypass-frog",
-    name: "EasyPass Frog Passador de Sutura",
+    name: "Passador de Sutura EasyPass Frog",
     category: "artroscopia",
     shortDescription:
       "Passador de sutura de baixo perfil para reparos meniscais.",
     description:
       "Instrumento para passagem de sutura em procedimentos artroscópicos, com design de baixo perfil e ponta que facilita a captura de tecido em espaços articulares estreitos.",
-    benefits: [
-      "Baixo perfil",
-      "Facilidade de posicionamento",
-      "Captura precisa de tecido",
-      "Aplicação em artroscopia",
-    ],
+    benefits: [],
     indications: ["Reparo meniscal", "Artroscopia de joelho"],
     specs: [
       { label: "Tipo", value: "Passador de sutura" },
@@ -400,18 +299,13 @@ export const catalogProducts: CatalogProduct[] = [
   {
     id: "easypass-multifire",
     slug: "easypass-multifire",
-    name: "EasyPass Multi-fire Passador de Sutura",
+    name: "Passador de Sutura Multi-fire EasyPass",
     category: "artroscopia",
     shortDescription:
       "Passador de sutura multi-disparo para maior eficiência no reparo.",
     description:
       "Passador de sutura com sistema multi-disparo para procedimentos artroscópicos, reduzindo o número de trocas de instrumento e agilizando a passagem de suturas.",
-    benefits: [
-      "Múltiplos disparos",
-      "Menos trocas de instrumento",
-      "Agilidade no procedimento",
-      "Design ergonômico",
-    ],
+    benefits: [],
     indications: [
       "Reparo de tendões",
       "Artroscopia de joelho e ombro",
@@ -430,16 +324,11 @@ export const catalogProducts: CatalogProduct[] = [
     name: "Cimentos Ortopédicos Subiton",
     category: "ortopedia",
     shortDescription:
-      "Cimentos acrílicos para fixação óssea em artroplastias de joelho e quadril.",
+      "Cimentos acrílicos para fixações ósseas com excelente resistência ao desgaste. Versão RO (alta viscosidade) para joelho e GUN (baixa viscosidade) para quadril. Disponíveis com antibiótico gentamicina.",
     description:
-      "Cimentos acrílicos para fixações ósseas com excelente resistência ao desgaste. A versão RO (alta viscosidade) é indicada para joelho e a GUN (baixa viscosidade) para quadril. Disponíveis com antibiótico gentamicina.",
-    benefits: [
-      "Alta resistência ao desgaste",
-      "Versões para joelho e quadril",
-      "Disponíveis com gentamicina",
-      "Aplicação em artroplastias",
-    ],
-    indications: ["Artroplastia de joelho", "Artroplastia de quadril"],
+      "Cimentos acrílicos para fixações ósseas com excelente resistência ao desgaste. Versão RO (alta viscosidade) para joelho e GUN (baixa viscosidade) para quadril. Disponíveis com antibiótico gentamicina.",
+    benefits: [],
+    indications: ["Artroplastia de joelho e quadril"],
     specs: [
       { label: "Apresentação", value: "RO (joelho) e GUN (quadril)" },
       { label: "Antibiótico", value: "Disponível com gentamicina" },
@@ -454,19 +343,11 @@ export const catalogProducts: CatalogProduct[] = [
     name: "Espaçadores Subiton",
     category: "ortopedia",
     shortDescription:
-      "Espaçadores provisórios para revisão de artroplastias infectadas.",
+      "Substituem provisoriamente componentes protéticos infectados. Melhoram qualidade de vida durante cura da infecção e simplificam cirurgia de revisão. Liberação eficaz de antibiótico 'in loco'.",
     description:
-      "Substituem provisoriamente componentes protéticos infectados, melhoram a qualidade de vida durante o tratamento da infecção e simplificam a cirurgia de revisão. Promovem liberação eficaz de antibiótico no local.",
-    benefits: [
-      "Substituição provisória de componentes infectados",
-      "Liberação local de antibiótico",
-      "Simplificação da cirurgia de revisão",
-      "Melhora da qualidade de vida durante o tratamento",
-    ],
-    indications: [
-      "Revisão de artroplastia de joelho",
-      "Revisão de artroplastia de quadril",
-    ],
+      "Substituem provisoriamente componentes protéticos infectados. Melhoram qualidade de vida durante cura da infecção e simplificam cirurgia de revisão. Liberação eficaz de antibiótico 'in loco'.",
+    benefits: [],
+    indications: ["Revisão de artroplastia de joelho e quadril"],
     specs: [
       { label: "Aplicação", value: "Revisão de artroplastia" },
       { label: "Função", value: "Substituição provisória" },
@@ -481,23 +362,15 @@ export const catalogProducts: CatalogProduct[] = [
   {
     id: "aktibone",
     slug: "aktibone-substituto-osseo",
-    name: "AktiBone Substituto Ósseo Bioativo",
+    name: "AktiBone™ Substituto Ósseo Bioativo",
     category: "regeneracao-ossea",
     shortDescription:
-      "Substituto ósseo sintético, bioativo e reabsorvível à base de vidro bioativo 45S5.",
+      "Dispositivo sintético, bioativo e reabsorvível à base de vidro bioativo 45S5 destinado ao preenchimento de defeitos ósseos em adultos e crianças. Disponível em grânulos e putty injetável. Estimula a regeneração óssea a nível genético e apresenta efeito bactericida comprovado.",
     description:
-      "Dispositivo sintético, bioativo e reabsorvível destinado ao preenchimento de defeitos ósseos em adultos e crianças. Disponível em grânulos e putty injetável. Estimula a regeneração óssea e apresenta efeito bactericida comprovado.",
-    benefits: [
-      "Bioativo e reabsorvível",
-      "Disponível em grânulos e putty injetável",
-      "Estimula a regeneração óssea",
-      "Aplicação em diferentes especialidades",
-    ],
+      "Dispositivo sintético, bioativo e reabsorvível à base de vidro bioativo 45S5 destinado ao preenchimento de defeitos ósseos em adultos e crianças. Disponível em grânulos e putty injetável. Estimula a regeneração óssea a nível genético e apresenta efeito bactericida comprovado.",
+    benefits: [],
     indications: [
-      "Cirurgia ortopédica",
-      "Cirurgia de coluna",
-      "Buco-maxilo-facial",
-      "Preenchimento de defeitos ósseos e cavidades tumorais",
+      "Cirurgia ortopédica, coluna, buco-maxilo facial, preenchimento de defeitos ósseos e cavidades tumorais",
     ],
     specs: [
       { label: "Material", value: "Vidro bioativo 45S5" },
@@ -509,23 +382,15 @@ export const catalogProducts: CatalogProduct[] = [
   {
     id: "nanogel",
     slug: "nanogel-substituto-osseo-injetavel",
-    name: "NANOGEL Substituto Ósseo Injetável",
+    name: "NANOGEL® Substituto Ósseo Injetável",
     category: "regeneracao-ossea",
     shortDescription:
-      "Gel de nanohidroxiapatita osteocondutor para preenchimento de defeitos ósseos.",
+      "Material de substituição óssea em gel de nanohidroxiapatita, osteocondutor, projetado para preencher defeitos ósseos não intrínsecos à estabilidade óssea. Biocompatível, com regeneração rápida e completa eliminação em menos de 1 ano.",
     description:
-      "Material de substituição óssea em gel de nanohidroxiapatita, osteocondutor, projetado para preencher defeitos ósseos não intrínsecos à estabilidade óssea. Biocompatível, com regeneração rápida e eliminação completa em menos de um ano.",
-    benefits: [
-      "Gel injetável de nanohidroxiapatita",
-      "Osteocondutor",
-      "Biocompatível",
-      "Eliminação completa em menos de 1 ano",
-    ],
+      "Material de substituição óssea em gel de nanohidroxiapatita, osteocondutor, projetado para preencher defeitos ósseos não intrínsecos à estabilidade óssea. Biocompatível, com regeneração rápida e completa eliminação em menos de 1 ano.",
+    benefits: [],
     indications: [
-      "Preenchimento de defeitos ósseos",
-      "Fusão de coluna vertebral",
-      "Gaiola intercorporal",
-      "Cistos ósseos",
+      "Preenchimento de defeitos ósseos, fusão de coluna vertebral, gaiola intercorporal e cistos ósseos",
     ],
     specs: [
       { label: "Material", value: "Nanohidroxiapatita" },
@@ -537,22 +402,15 @@ export const catalogProducts: CatalogProduct[] = [
   {
     id: "betamix",
     slug: "betamix-gel-barreira-adesao",
-    name: "Betamix Gel Barreira de Adesão",
+    name: "Betamix® Gel Barreira de Adesão",
     category: "regeneracao-ossea",
     shortDescription:
-      "Gel de ácido hialurônico reticulado para prevenção de aderências pós-cirúrgicas.",
+      "Gel transparente viscoso, estéril, biocompatível e reabsorvível com Ácido Hialurônico altamente reticulado, indicado para prevenir ou reduzir a formação de aderências pós-cirúrgicas. Aplicador de precisão, 100% absorvível em 2 semanas, não pirogênico e compatível com Ressonância Magnética.",
     description:
-      "Gel transparente viscoso, estéril, biocompatível e reabsorvível com ácido hialurônico altamente reticulado, indicado para prevenir ou reduzir a formação de aderências pós-cirúrgicas. Aplicador de precisão, 100% absorvível em 2 semanas, não pirogênico e compatível com ressonância magnética.",
-    benefits: [
-      "Ácido hialurônico altamente reticulado",
-      "Aplicador de precisão",
-      "100% absorvível em 2 semanas",
-      "Compatível com ressonância magnética",
-    ],
+      "Gel transparente viscoso, estéril, biocompatível e reabsorvível com Ácido Hialurônico altamente reticulado, indicado para prevenir ou reduzir a formação de aderências pós-cirúrgicas. Aplicador de precisão, 100% absorvível em 2 semanas, não pirogênico e compatível com Ressonância Magnética.",
+    benefits: [],
     indications: [
-      "Cirurgias de nervos periféricos",
-      "Cirurgias de tendões",
-      "Cirurgias abdomino-pélvicas",
+      "Cirurgias de nervos periféricos, tendões e abdomino-pélvicas",
     ],
     specs: [
       { label: "Material", value: "Ácido hialurônico reticulado" },

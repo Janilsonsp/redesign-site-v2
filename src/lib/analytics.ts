@@ -154,10 +154,6 @@ export function trackCategoryFilter(category: string) {
   trackEvent("category_filter", { category });
 }
 
-export function trackFaqOpen(question: string) {
-  trackEvent("faq_open", { question });
-}
-
 export function trackOutboundLink(href: string, text = "") {
   let method: "whatsapp" | "email" | "phone" | null = null;
 

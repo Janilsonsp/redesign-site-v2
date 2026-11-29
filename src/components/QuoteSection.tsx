@@ -15,8 +15,8 @@ const QuoteSection = () => (
       <div>
         <SectionHeading
           eyebrow="Orçamento"
-          title="Solicite uma proposta com o produto já selecionado."
-          lead="Preencha o essencial. O botão abre o WhatsApp comercial com a sua mensagem organizada para o time."
+          title="Precisa de mais informações ou orçamento?"
+          lead="Nossa equipe está pronta para te atender. Entre em contato e descubra as melhores soluções para sua prática médica."
           light
         />
 
@@ -32,7 +32,7 @@ const QuoteSection = () => (
               <span className="block text-sm font-semibold text-white">
                 {siteConfig.whatsapp.display}
               </span>
-              <span className="block text-xs text-silver/55">WhatsApp comercial</span>
+              <span className="block text-xs text-silver/55">Comercial / WhatsApp</span>
             </span>
           </a>
           <a
@@ -44,7 +44,7 @@ const QuoteSection = () => (
               <span className="block text-sm font-semibold text-white">
                 {siteConfig.phone.display}
               </span>
-              <span className="block text-xs text-silver/55">Telefone fixo</span>
+              <span className="block text-xs text-silver/55">Telefone Fixo</span>
             </span>
           </a>
           <a
@@ -56,7 +56,7 @@ const QuoteSection = () => (
               <span className="block break-all text-sm font-semibold text-white">
                 {siteConfig.email}
               </span>
-              <span className="block text-xs text-silver/55">E-mail comercial</span>
+              <span className="block text-xs text-silver/55">E-mail</span>
             </span>
           </a>
         </div>

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, ArrowUpRight, ClipboardCheck, MessageCircle, ShieldCheck } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Award, ShieldCheck, Sparkles } from "lucide-react";
 import HoneycombPattern from "@/components/brand/HoneycombPattern";
 import { products } from "@/data/products";
 import { whatsappLink } from "@/config/site";
@@ -23,27 +23,29 @@ const HeroSection = () => {
         <div className="max-w-2xl">
           <div className="mb-6 flex items-center gap-3">
             <span className="h-px w-10 bg-gold" aria-hidden="true" />
-            <p className="eyebrow-light">Distribuição de tecnologia cirúrgica</p>
+            <p className="eyebrow-light">Tecnologia Cirúrgica de Alta Performance</p>
           </div>
 
           <h1 className="text-balance text-4xl font-semibold leading-[1.05] md:text-5xl lg:text-6xl">
-            O instrumental certo para cada cirurgia.
+            Precisão que <span className="italic font-light text-gold">transforma</span> cada
+            cirurgia.
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-silver/70 md:text-lg">
-            Instrumentais, implantes e biomateriais para ortopedia, artroscopia e
-            cirurgia geral, com atendimento consultivo e suporte comercial
-            especializado.
+            Distribuímos soluções cirúrgicas de ponta para hospitais, clínicas e
+            profissionais que não aceitam menos do que excelência em cada procedimento.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Link
-              to="/#orcamento"
+            <a
+              href={whatsappLink()}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-gold px-6 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold/90"
             >
-              Solicitar orçamento
+              Fale com um especialista
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+            </a>
             <Link
               to="/produtos"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-md border border-white/15 bg-white/5 px-6 text-sm font-semibold text-white transition-colors hover:border-white/30 hover:bg-white/10"
@@ -55,28 +57,18 @@ const HeroSection = () => {
 
           <div className="mt-10 grid gap-4 border-t border-white/10 pt-6 sm:grid-cols-3">
             <div className="flex items-start gap-2.5">
-              <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-              <p className="text-sm leading-snug text-silver/75">Atendimento consultivo</p>
-            </div>
-            <div className="flex items-start gap-2.5">
               <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-              <p className="text-sm leading-snug text-silver/75">Portfólio especializado</p>
+              <p className="text-sm leading-snug text-silver/75">Registro ANVISA</p>
             </div>
             <div className="flex items-start gap-2.5">
-              <ClipboardCheck className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-              <p className="text-sm leading-snug text-silver/75">Orçamento pelo WhatsApp</p>
+              <Award className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
+              <p className="text-sm leading-snug text-silver/75">ISO 13485</p>
+            </div>
+            <div className="flex items-start gap-2.5">
+              <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
+              <p className="text-sm leading-snug text-silver/75">Atendimento nacional</p>
             </div>
           </div>
-
-          <a
-            href={whatsappLink()}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-silver/70 transition-colors hover:text-white"
-          >
-            Falar agora com um especialista
-            <ArrowUpRight className="h-4 w-4 text-gold" aria-hidden="true" />
-          </a>
         </div>
 
         <div className="relative">
@@ -110,9 +102,9 @@ const HeroSection = () => {
                       0{index + 1} / {product.id === "easyust" ? "Energia" : product.id === "easyendot" ? "Grampeamento" : "Artroscopia"}
                     </span>
                   </div>
-                  <div className="flex items-center justify-between border-t border-border px-4 py-3">
-                    <p className="text-xs font-semibold text-foreground">{product.name}</p>
-                    <ArrowUpRight className="h-3.5 w-3.5 text-muted-foreground" aria-hidden="true" />
+                  <div className="flex items-center justify-between gap-2 border-t border-border px-4 py-3">
+                    <p className="min-w-0 text-xs font-semibold text-foreground">{product.name}</p>
+                    <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
                   </div>
                 </div>
               );

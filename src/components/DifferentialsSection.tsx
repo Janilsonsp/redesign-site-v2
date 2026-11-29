@@ -1,30 +1,36 @@
-import { ClipboardCheck, Clock, Layers, MessagesSquare } from "lucide-react";
+import { Cpu, Handshake, Headphones, Package, Shield } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 
 const items = [
   {
-    icon: Layers,
-    title: "Portfólio especializado",
+    icon: Cpu,
+    title: "Alta Tecnologia",
     description:
-      "Linhas organizadas por especialidade e aplicação, da artroscopia à regeneração óssea.",
+      "Equipamentos de última geração com inovações que fazem diferença nos resultados cirúrgicos.",
   },
   {
-    icon: MessagesSquare,
-    title: "Atendimento consultivo",
+    icon: Shield,
+    title: "Segurança Cirúrgica",
     description:
-      "Você conversa com uma equipe que entende a rotina cirúrgica e ajuda a comparar alternativas.",
+      "Produtos desenvolvidos com foco na segurança do paciente e do profissional de saúde.",
   },
   {
-    icon: ClipboardCheck,
-    title: "Seleção técnica",
+    icon: Package,
+    title: "Portfólio Completo",
     description:
-      "Cada produto tem benefícios, indicações e especificações apresentados de forma objetiva.",
+      "Linha diversificada de produtos para ortopedia, artroscopia e cirurgia geral.",
   },
   {
-    icon: Clock,
-    title: "Orçamento ágil",
+    icon: Headphones,
+    title: "Suporte Especializado",
     description:
-      "A solicitação chega ao time comercial com o produto e o contexto do procedimento.",
+      "Equipe técnica disponível para orientação e acompanhamento pré e pós-venda.",
+  },
+  {
+    icon: Handshake,
+    title: "Parcerias Estratégicas",
+    description:
+      "Relacionamento com fabricantes reconhecidos internacionalmente no segmento médico.",
   },
 ];
 
@@ -32,13 +38,13 @@ const DifferentialsSection = () => (
   <section id="diferenciais" className="border-b border-border bg-white py-20 md:py-28">
     <div className="container-wide">
       <SectionHeading
-        eyebrow="Diferenciais"
-        title="O que torna a conversa com a C3 diferente."
-        lead="Menos catálogo genérico e mais contexto para escolher o produto adequado."
+        eyebrow="Por que nos escolher"
+        title="Particularidades que entregam resultado"
+        lead="Nossa missão é ser o parceiro ideal para profissionais da saúde, oferecendo produtos de qualidade com atendimento de excelência."
       />
 
-      <div className="mt-12 grid gap-4 sm:grid-cols-2">
-        {items.map((item, index) => (
+      <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {items.map((item) => (
           <div
             key={item.title}
             className="group flex gap-5 rounded-lg border border-border bg-paper/60 p-6 transition-colors hover:border-gold/40 hover:bg-white"
@@ -47,12 +53,7 @@ const DifferentialsSection = () => (
               <item.icon className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
             </div>
             <div>
-              <div className="flex items-baseline gap-3">
-                <span className="font-mono text-[0.65rem] tracking-[0.16em] text-muted-foreground">
-                  0{index + 1}
-                </span>
-                <h3 className="text-base font-semibold text-foreground">{item.title}</h3>
-              </div>
+              <h3 className="text-base font-semibold text-foreground">{item.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 {item.description}
               </p>

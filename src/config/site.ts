@@ -34,9 +34,8 @@ export const siteConfig = {
     display: "(11) 96642-0960",
   },
   nav: [
-    { href: "/#sobre", label: "Sobre" },
+    { href: "/#sobre", label: "Sobre nós" },
     { href: "/produtos", label: "Produtos" },
-    { href: "/#especialidades", label: "Especialidades" },
     { href: "/#diferenciais", label: "Diferenciais" },
     { href: "/#contato", label: "Contato" },
   ],

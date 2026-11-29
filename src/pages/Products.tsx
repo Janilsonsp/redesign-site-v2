@@ -55,7 +55,7 @@ const Products = () => {
     <>
       <Seo
         title="Catálogo de produtos | C3 Surgical Market"
-        description="Explore instrumentais, implantes e biomateriais para ortopedia, artroscopia, cirurgia geral e regeneração óssea."
+        description="Explore nosso portfólio completo de instrumentos e dispositivos médicos certificados, desenvolvidos para oferecer precisão e segurança."
         path="/produtos"
       />
 
@@ -63,13 +63,13 @@ const Products = () => {
         <div className="container-wide pb-12 pt-8 md:pb-16">
           <Breadcrumbs items={[{ label: "Início", href: "/" }, { label: "Produtos" }]} />
           <div className="max-w-3xl">
-            <p className="eyebrow">Catálogo</p>
+            <p className="eyebrow">Catálogo de Produtos</p>
             <h1 className="mt-3 text-balance text-4xl font-semibold leading-tight text-foreground md:text-5xl">
-              Produtos organizados por especialidade e aplicação.
+              Equipamentos de alta tecnologia para sua prática cirúrgica
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              Filtre por linha cirúrgica ou busque pelo nome, indicação ou procedimento.
-              Cada produto tem uma página com benefícios e especificações técnicas.
+              Explore nosso portfólio completo de instrumentos e dispositivos médicos
+              certificados, desenvolvidos para oferecer precisão e segurança.
             </p>
           </div>
         </div>
@@ -90,7 +90,7 @@ const Products = () => {
                     : "border-border bg-white text-muted-foreground hover:border-gold/50 hover:text-foreground",
                 )}
               >
-                Todos
+                Todos os Produtos
               </button>
               {categories.map((category) => (
                 <button
@@ -127,8 +127,10 @@ const Products = () => {
 
           <div className="mt-6 flex items-center justify-between">
             <p className="text-sm text-muted-foreground">
+              Exibindo{" "}
               <span className="font-semibold text-foreground">{filtered.length}</span>{" "}
-              {filtered.length === 1 ? "produto encontrado" : "produtos encontrados"}
+              {filtered.length === 1 ? "produto" : "produtos"}
+              {activeCategory !== "all" && " nesta categoria"}
             </p>
             {activeCategory !== "all" && (
               <p className="hidden font-mono text-[0.65rem] uppercase tracking-[0.14em] text-muted-foreground sm:block">

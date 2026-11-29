@@ -52,7 +52,7 @@ const Header = () => {
             </a>
           </div>
           <p className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-silver/60">
-            Atendimento consultivo para profissionais da saúde
+            Atendimento nacional
           </p>
         </div>
       </div>
@@ -81,7 +81,7 @@ const Header = () => {
             rel="noopener noreferrer"
             className="inline-flex h-10 items-center gap-2 rounded-md bg-gold px-4 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold/90"
           >
-            Solicitar orçamento
+            Fale Conosco
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </a>
         </div>
@@ -120,7 +120,7 @@ const Header = () => {
             rel="noopener noreferrer"
             className="mt-4 flex h-11 w-full items-center justify-center gap-2 rounded-md bg-gold text-sm font-semibold text-navy-950"
           >
-            Solicitar orçamento
+            Fale Conosco
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </a>
           <p className="mt-4 text-center text-xs text-silver/60">{siteConfig.whatsapp.display}</p>

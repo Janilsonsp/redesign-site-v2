@@ -132,15 +132,15 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
     entries: [
       {
         id: "easyust-resumo",
-        question: "O que é o easyUST e para que serve?",
+        question: "O que é o easyUS™ e para que serve?",
         answer:
-          "O easyUST é um sistema cirúrgico ultrassônico com gerador, peça de mão e tesouras multifunções. Ele é usado para corte e coagulação de tecidos em procedimentos como cirurgias bariátricas, torácicas, colorretais e laparoscópicas.",
-        keywords: ["o que e", "para que serve", "easyust", "sistema ultrassonico", "resumo"],
+          "O easyUS™ é um sistema cirúrgico ultrassônico com gerador, peça de mão e tesouras multifunções. Ele é usado para corte e coagulação de tecidos em procedimentos como cirurgias bariátricas, torácicas, colorretais e laparoscópicas.",
+        keywords: ["o que e", "para que serve", "easyus", "easyust", "sistema ultrassonico", "resumo"],
         suggested: true,
       },
       {
         id: "easyust-beneficios",
-        question: "Quais são os principais benefícios do easyUST?",
+        question: "Quais são os principais benefícios do easyUS™?",
         answer:
           "O material destaca controle de temperatura com tecnologia LMT, menor dano térmico, selagem de vasos até 5 mm, rotação de 360°, menor emissão de fumaça e redução da adesão dos tecidos.",
         keywords: ["beneficios", "vantagens", "menor dano termico", "fumaca", "adesao"],
@@ -175,7 +175,7 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
       },
       {
         id: "easyust-aplicacoes",
-        question: "Quais são as aplicações do easyUST?",
+        question: "Quais são as aplicações do easyUS™?",
         answer:
           "O material cita cirurgias bariátricas, torácicas, colorretais e procedimentos laparoscópicos. Para avaliar um procedimento específico, consulte o atendimento técnico.",
         keywords: ["aplicacoes", "indicacoes", "bariatrica", "toracica", "colorretal", "laparoscopica"],
@@ -236,15 +236,15 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
     entries: [
       {
         id: "easyendot-resumo",
-        question: "O que é o easyEndoT?",
+        question: "O que é o easyEndo™?",
         answer:
-          "O easyEndoT é um grampeador universal de corte linear com unidades de carga de uso único, indicado para cirurgia endoscópica e bariátrica.",
-        keywords: ["o que e", "easyendot", "grampeador", "corte linear", "resumo"],
+          "O easyEndo™ é um grampeador universal de corte linear com unidades de carga de uso único, indicado para cirurgia endoscópica e bariátrica.",
+        keywords: ["o que e", "easyendo", "easyendot", "grampeador", "corte linear", "resumo"],
         suggested: true,
       },
       {
         id: "easyendot-articulacao",
-        question: "Qual é a articulação do easyEndoT?",
+        question: "Qual é a articulação do easyEndo™?",
         answer: "O material informa articulação de 120°.",
         keywords: ["articulacao", "120", "graus"],
         suggested: true,
@@ -280,7 +280,7 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
       },
       {
         id: "easyendot-aplicacoes",
-        question: "Quais são as aplicações do easyEndoT?",
+        question: "Quais são as aplicações do easyEndo™?",
         answer:
           "O material cita cirurgia bariátrica, gastrectomia vertical, bypass gástrico, ressecções gástricas e procedimentos laparoscópicos.",
         keywords: ["aplicacoes", "indicacoes", "bariatrica", "gastrectomia", "bypass", "laparoscopica"],
@@ -836,66 +836,6 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
       },
       {
         id: "easypass-joelho-codigos",
-        question: "Quais são os códigos do produto?",
-        answer:
-          "O catálogo lista a agulha EasyPass Suture Passers Needle 190 mm (810501600) e a Pinça Passadora de Sutura de Menisco (801302900).",
-        keywords: ["codigo", "codigos", "190 mm", "810501600", "801302900"],
-      },
-    ],
-  }),
-
-  "easypass-menisco": knowledge({
-    slug: "easypass-menisco",
-    sourceNote: "Resumo baseado no catálogo EasyPass Menisco.",
-    summary: [
-      {
-        title: "O que é",
-        items: [
-          "Passador de sutura para menisco EasyPass.",
-          "Permite passar e capturar sutura em espaços reduzidos, em um único passo, por um único portal.",
-        ],
-      },
-      {
-        title: "Características",
-        items: [
-          "Compatível com fios de sutura 0# e 2-0#.",
-          "Indicado para sutura do corno posterior e raiz do menisco.",
-        ],
-      },
-      {
-        title: "Códigos",
-        items: [
-          "EasyPass Suture Passers Needle 190 mm (810501600).",
-          "Pinça Passadora de Sutura de Menisco (801302900).",
-        ],
-      },
-    ],
-    entries: [
-      {
-        id: "easypass-menisco-resumo",
-        question: "O que é o Passador de Sutura para Menisco EasyPass?",
-        answer:
-          "É um passador de sutura para artroscopia que permite passar e capturar sutura em espaços reduzidos, em um único passo e por um único portal, para sutura do corno posterior e raiz do menisco.",
-        keywords: ["o que e", "menisco", "easypass", "passador", "resumo"],
-        suggested: true,
-      },
-      {
-        id: "easypass-menisco-fios",
-        question: "Quais fios de sutura são compatíveis?",
-        answer: "O catálogo informa compatibilidade com fios 0# e 2-0#.",
-        keywords: ["fios", "sutura", "0#", "2-0", "compatibilidade"],
-        suggested: true,
-      },
-      {
-        id: "easypass-menisco-indicacao",
-        question: "Qual a indicação do passador de menisco?",
-        answer:
-          "O catálogo indica para sutura do corno posterior e raiz do menisco. Para avaliar outro procedimento, consulte o atendimento técnico.",
-        keywords: ["indicacao", "corno posterior", "raiz", "menisco"],
-        suggested: true,
-      },
-      {
-        id: "easypass-menisco-codigos",
         question: "Quais são os códigos do produto?",
         answer:
           "O catálogo lista a agulha EasyPass Suture Passers Needle 190 mm (810501600) e a Pinça Passadora de Sutura de Menisco (801302900).",

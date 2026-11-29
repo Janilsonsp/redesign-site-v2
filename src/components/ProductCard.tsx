@@ -51,6 +51,11 @@ const ProductCard = ({ product, priority = false, className }: ProductCardProps)
           {product.shortDescription}
         </p>
 
+        <p className="mt-3 line-clamp-2 text-xs leading-snug text-muted-foreground">
+          <span className="font-semibold text-foreground">Indicação:</span>{" "}
+          {product.indications[0]}
+        </p>
+
         <div className="mt-auto flex items-center justify-between pt-5">
           <span className="font-mono text-[0.65rem] uppercase tracking-[0.14em] text-muted-foreground">
             Ver detalhes

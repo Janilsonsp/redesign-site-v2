@@ -168,15 +168,6 @@ const ProductDetail = () => {
                 {product.shortDescription}
               </p>
 
-              <ul className="mt-6 space-y-2.5">
-                {product.benefits.slice(0, 4).map((benefit) => (
-                  <li key={benefit} className="flex items-start gap-2.5 text-sm text-foreground">
-                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
-                    {benefit}
-                  </li>
-                ))}
-              </ul>
-
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <a
                   href={productWhatsappLink(product.name)}
@@ -198,8 +189,7 @@ const ProductDetail = () => {
               </div>
 
               <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
-                Atendimento comercial: {siteConfig.whatsapp.display}. Consulte
-                disponibilidade e condições.
+                Atendimento comercial: {siteConfig.whatsapp.display}.
               </p>
             </div>
           </div>
@@ -210,7 +200,7 @@ const ProductDetail = () => {
         <div className="container-wide grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div className="space-y-10">
             <div>
-              <h2 className="text-2xl font-semibold text-foreground">Sobre o produto</h2>
+              <h2 className="text-2xl font-semibold text-foreground">Descrição do produto</h2>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground md:text-base">
                 {product.description}
               </p>
@@ -231,33 +221,16 @@ const ProductDetail = () => {
               </ul>
             </div>
 
-            <div>
-              <h2 className="text-2xl font-semibold text-foreground">Especificações</h2>
-              <dl className="mt-4 divide-y divide-border border-y border-border">
-                {product.specs.map((spec) => (
-                  <div key={spec.label} className="grid gap-1 py-3 sm:grid-cols-[0.8fr_1.2fr]">
-                    <dt className="font-mono text-[0.65rem] uppercase tracking-[0.14em] text-muted-foreground">
-                      {spec.label}
-                    </dt>
-                    <dd className="text-sm text-foreground">{spec.value}</dd>
-                  </div>
-                ))}
-              </dl>
-              <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
-                Especificações sujeitas a confirmação. Consulte o time comercial para
-                detalhes de apresentação, medidas e disponibilidade.
-              </p>
-            </div>
           </div>
 
           <aside className="lg:sticky lg:top-28 lg:self-start">
             <div className="rounded-lg border border-border bg-paper p-6">
               <p className="eyebrow">Orçamento</p>
               <h2 className="mt-2 text-xl font-semibold text-foreground">
-                Receba uma proposta para este produto.
+                Solicite um orçamento
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                O formulário abre o WhatsApp comercial com o produto já selecionado.
+                Nossa equipe está pronta para te atender.
               </p>
               <QuoteForm defaultProduct={product.slug} compact className="mt-5" />
             </div>
@@ -270,9 +243,9 @@ const ProductDetail = () => {
           <div className="container-wide">
             <div className="flex items-end justify-between gap-4">
               <div>
-                <p className="eyebrow">Produtos relacionados</p>
+                <p className="eyebrow">Catálogo</p>
                 <h2 className="mt-2 text-2xl font-semibold text-foreground">
-                  Outras opções em {category?.shortName.toLowerCase() ?? "portfólio"}.
+                  Produtos relacionados
                 </h2>
               </div>
               <Link

@@ -20,10 +20,9 @@ const Footer = () => {
             <Link to="/" aria-label="C3 Surgical Market — página inicial">
               <Logo loading="lazy" className="h-10 md:h-12" />
             </Link>
-            <p className="mt-5 max-w-sm text-sm leading-relaxed text-silver/65">
-              Instrumentais, implantes e biomateriais cirúrgicos para ortopedia,
-              artroscopia e cirurgia geral. Atendimento consultivo para hospitais,
-              clínicas e profissionais da saúde.
+            <p className="mt-5 max-w-xs text-sm leading-relaxed text-silver/65">
+              Especializada na comercialização de materiais cirúrgicos de alta tecnologia
+              para hospitais, clínicas e profissionais da saúde em todo o Brasil.
             </p>
             <div className="mt-6 flex gap-3">
               <a
@@ -53,20 +52,33 @@ const Footer = () => {
             </p>
             <nav className="mt-5 flex flex-col gap-3 text-sm text-silver/70" aria-label="Rodapé">
               <Link to="/#sobre" className="transition-colors hover:text-white">
-                Sobre a empresa
+                Sobre a Empresa
               </Link>
               <Link to="/produtos" className="transition-colors hover:text-white">
-                Catálogo de produtos
-              </Link>
-              <Link to="/#especialidades" className="transition-colors hover:text-white">
-                Especialidades
+                Produtos
               </Link>
               <Link to="/#diferenciais" className="transition-colors hover:text-white">
                 Diferenciais
               </Link>
-              <Link to="/#orcamento" className="transition-colors hover:text-white">
-                Solicitar orçamento
+              <Link to="/#contato" className="transition-colors hover:text-white">
+                Contato
               </Link>
+              <a
+                href="/sitemap.xml"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-colors hover:text-white"
+              >
+                Sitemap.xml
+              </a>
+              <a
+                href="/robots.txt"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-colors hover:text-white"
+              >
+                Robots.txt
+              </a>
               <Link to="/politica-de-privacidade" className="transition-colors hover:text-white">
                 Política de privacidade
               </Link>
@@ -79,26 +91,20 @@ const Footer = () => {
             </p>
             <div className="mt-5 space-y-4 text-sm text-silver/70">
               <a
+                href={`tel:+${siteConfig.phone.number}`}
+                className="flex items-start gap-3 transition-colors hover:text-white"
+              >
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+                <span>{siteConfig.phone.display} — Fixo</span>
+              </a>
+              <a
                 href={whatsappLink()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-start gap-3 transition-colors hover:text-white"
               >
                 <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
-                <span>
-                  {siteConfig.whatsapp.display}
-                  <span className="block text-xs text-silver/45">WhatsApp comercial</span>
-                </span>
-              </a>
-              <a
-                href={`tel:+${siteConfig.phone.number}`}
-                className="flex items-start gap-3 transition-colors hover:text-white"
-              >
-                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
-                <span>
-                  {siteConfig.phone.display}
-                  <span className="block text-xs text-silver/45">Telefone fixo</span>
-                </span>
+                <span>{siteConfig.whatsapp.display} — WhatsApp</span>
               </a>
               <a
                 href={`mailto:${siteConfig.email}`}
@@ -112,9 +118,9 @@ const Footer = () => {
                 <span>
                   {siteConfig.address.street}
                   <br />
-                  {siteConfig.address.district} — {siteConfig.address.city}/{siteConfig.address.state}
+                  {siteConfig.address.district} – {siteConfig.address.city}/{siteConfig.address.state}
                   <br />
-                  CEP {siteConfig.address.zip}
+                  {siteConfig.address.zip}
                 </span>
               </div>
             </div>
@@ -142,7 +148,6 @@ const Footer = () => {
           </a>
         </div>
       </div>
-
     </footer>
   );
 };
