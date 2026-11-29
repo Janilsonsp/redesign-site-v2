@@ -12,7 +12,6 @@ import { getProductKnowledge } from "@/data/productKnowledge";
 import { answerProductQuestion, type AssistantAnswer } from "@/lib/productAssistant";
 import { trackEvent } from "@/lib/analytics";
 import { whatsappLink } from "@/config/site";
-import { cn } from "@/lib/utils";
 
 interface TechnicalSheetDialogProps {
   product: Product;
@@ -20,11 +19,9 @@ interface TechnicalSheetDialogProps {
   onOpenChange: (open: boolean) => void;
 }
 
-interface ChatMessage {
-  role: "user" | "assistant";
-  text: string;
-  answer?: AssistantAnswer;
-  question?: string;
+interface Exchange {
+  question: string;
+  answer: AssistantAnswer;
 }
 
 const TechnicalSheetDialog = ({
@@ -34,9 +31,8 @@ const TechnicalSheetDialog = ({
 }: TechnicalSheetDialogProps) => {
   const knowledge = getProductKnowledge(product.slug);
   const [question, setQuestion] = useState("");
-  const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const [exchange, setExchange] = useState<Exchange | null>(null);
   const [mobileViewport, setMobileViewport] = useState<{ height: number; bottomInset: number } | null>(null);
-  const bodyRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
   const suggestedQuestions = useMemo(
@@ -75,13 +71,6 @@ const TechnicalSheetDialog = ({
       product_category: product.category,
     });
   }, [open, knowledge, product]);
-
-  useEffect(() => {
-    if (!open) return;
-    const body = bodyRef.current;
-    if (!body) return;
-    body.scrollTop = body.scrollHeight;
-  }, [messages, open]);
 
   useEffect(() => {
     if (!open || typeof window === "undefined") return;
@@ -139,11 +128,7 @@ const TechnicalSheetDialog = ({
     if (!trimmed) return;
 
     const answer = answerProductQuestion(trimmed, knowledge);
-    setMessages((current) => [
-      ...current,
-      { role: "user", text: trimmed },
-      { role: "assistant", text: answer.answer, answer, question: trimmed },
-    ]);
+    setExchange({ question: trimmed, answer });
     setQuestion("");
 
     trackEvent("technical_sheet_question", {
@@ -158,8 +143,8 @@ const TechnicalSheetDialog = ({
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    ask(question);
     inputRef.current?.focus({ preventScroll: true });
+    ask(question);
   };
 
   if (!knowledge) {
@@ -169,6 +154,10 @@ const TechnicalSheetDialog = ({
   const mobileDialogStyle = mobileViewport
     ? { maxHeight: `${mobileViewport.height}px`, bottom: `${mobileViewport.bottomInset}px` }
     : undefined;
+
+  const supportMessage = exchange
+    ? `Olá! Estou vendo a ficha técnica do produto ${product.name} e tenho uma dúvida: "${exchange.question}"`
+    : `Olá! Gostaria de falar com o atendimento técnico sobre o produto ${product.name}.`;
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
@@ -186,7 +175,7 @@ const TechnicalSheetDialog = ({
           </DialogDescription>
         </DialogHeader>
 
-        <div ref={bodyRef} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-6 py-6">
+        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-6 py-6">
           {knowledge.limited && (
             <div className="mb-6 rounded-md border border-gold/30 bg-gold/10 px-4 py-3 text-sm leading-relaxed text-foreground">
               Esta é uma ficha resumida. Para especificações completas, medidas e modo de
@@ -201,8 +190,8 @@ const TechnicalSheetDialog = ({
               Pergunte sobre este produto
             </h3>
             <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
-              O assistente responde com base na ficha técnica. Se a informação não estiver
-              na base, você é encaminhado ao atendimento técnico pelo WhatsApp.
+              O assistente responde com base na ficha técnica. A pergunta e a resposta
+              aparecem abaixo, sem mover o campo de digitação.
             </p>
 
             {suggestedQuestions.length > 0 && (
@@ -219,58 +208,45 @@ const TechnicalSheetDialog = ({
                 ))}
               </div>
             )}
-
-            <div className="mt-4 space-y-3" aria-live="polite">
-              {messages.length === 0 && (
-                <div className="rounded-md border border-border bg-paper px-4 py-3 text-sm leading-relaxed text-muted-foreground">
-                  Faça uma pergunta sobre características, indicações ou especificações do
-                  produto. A resposta será baseada na ficha técnica.
-                </div>
-              )}
-
-              {messages.map((message, index) => {
-                const supportMessage = message.question
-                  ? `Olá! Estou vendo a ficha técnica do produto ${product.name} e tenho uma dúvida: "${message.question}"`
-                  : `Olá! Gostaria de falar com o atendimento técnico sobre o produto ${product.name}.`;
-
-                return (
-                  <div
-                    key={`${message.role}-${index}`}
-                    className={cn(
-                      "max-w-[92%] rounded-md px-4 py-3 text-base leading-relaxed",
-                      message.role === "user"
-                        ? "ml-auto bg-navy-800 font-medium text-white"
-                        : "bg-paper text-foreground",
-                    )}
-                  >
-                    {message.text}
-                    {message.answer?.routeToSupport && (
-                      <div className="mt-3">
-                        <a
-                          href={whatsappLink(supportMessage)}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          onClick={() =>
-                            trackEvent("technical_sheet_support", {
-                              product_id: product.id,
-                              product_name: product.name,
-                              intent: message.answer?.intent,
-                            })
-                          }
-                          className="inline-flex h-9 items-center justify-center gap-2 rounded-md bg-[#25D366] px-3 text-xs font-semibold text-white transition-colors hover:bg-[#20BA5A]"
-                        >
-                          <MessageCircle className="h-3.5 w-3.5" fill="currentColor" strokeWidth={0} aria-hidden="true" />
-                          Falar com atendimento técnico
-                          <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                        </a>
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
           </div>
         </div>
+
+        {exchange && (
+          <div
+            className="shrink-0 border-t border-border bg-paper px-4 py-3 sm:px-6"
+            aria-live="polite"
+          >
+            <div className="max-h-[30vh] overflow-y-auto overscroll-contain pr-1">
+              <div className="ml-auto max-w-[92%] rounded-md bg-navy-800 px-4 py-3 text-base font-medium text-white">
+                {exchange.question}
+              </div>
+              <div className="mt-2 max-w-[92%] rounded-md bg-white px-4 py-3 text-base leading-relaxed text-foreground">
+                {exchange.answer.answer}
+                {exchange.answer.routeToSupport && (
+                  <div className="mt-3">
+                    <a
+                      href={whatsappLink(supportMessage)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() =>
+                        trackEvent("technical_sheet_support", {
+                          product_id: product.id,
+                          product_name: product.name,
+                          intent: exchange.answer.intent,
+                        })
+                      }
+                      className="inline-flex h-9 items-center justify-center gap-2 rounded-md bg-[#25D366] px-3 text-xs font-semibold text-white transition-colors hover:bg-[#20BA5A]"
+                    >
+                      <MessageCircle className="h-3.5 w-3.5" fill="currentColor" strokeWidth={0} aria-hidden="true" />
+                      Falar com atendimento técnico
+                      <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </a>
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+        )}
 
         <form
           onSubmit={handleSubmit}
@@ -292,6 +268,7 @@ const TechnicalSheetDialog = ({
             />
             <button
               type="submit"
+              onMouseDown={(event) => event.preventDefault()}
               className="inline-flex h-11 shrink-0 items-center justify-center gap-2 rounded-md bg-navy-950 px-4 text-sm font-semibold text-white transition-colors hover:bg-navy-800 disabled:opacity-50"
               disabled={!question.trim()}
             >
