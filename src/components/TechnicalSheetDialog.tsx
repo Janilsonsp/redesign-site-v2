@@ -35,12 +35,35 @@ const TechnicalSheetDialog = ({
   const knowledge = getProductKnowledge(product.slug);
   const [question, setQuestion] = useState("");
   const [messages, setMessages] = useState<ChatMessage[]>([]);
-  const messagesEndRef = useRef<HTMLDivElement>(null);
+  const bodyRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
 
   const suggestedQuestions = useMemo(
     () => knowledge?.entries.filter((entry) => entry.suggested).slice(0, 4) ?? [],
     [knowledge],
   );
+
+  const summaryContent = useMemo(() => {
+    if (!knowledge) return null;
+
+    return (
+      <div className="space-y-6">
+        {knowledge.summary.map((section) => (
+          <section key={section.title}>
+            <h3 className="text-sm font-semibold text-foreground">{section.title}</h3>
+            <ul className="mt-2 space-y-1.5">
+              {section.items.map((item) => (
+                <li key={item} className="flex items-start gap-2 text-sm leading-relaxed text-muted-foreground">
+                  <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" aria-hidden="true" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    );
+  }, [knowledge]);
 
   useEffect(() => {
     if (!open || !knowledge) return;
@@ -54,7 +77,9 @@ const TechnicalSheetDialog = ({
 
   useEffect(() => {
     if (!open) return;
-    messagesEndRef.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    const body = bodyRef.current;
+    if (!body) return;
+    body.scrollTo({ top: body.scrollHeight, behavior: "smooth" });
   }, [messages, open]);
 
   const ask = (text: string) => {
@@ -79,6 +104,8 @@ const TechnicalSheetDialog = ({
       intent: answer.intent,
       question_length: trimmed.length,
     });
+
+    window.setTimeout(() => inputRef.current?.focus({ preventScroll: true }), 0);
   };
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
@@ -92,8 +119,8 @@ const TechnicalSheetDialog = ({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="z-[90] flex max-h-[92vh] w-[calc(100%-1.5rem)] flex-col gap-0 overflow-hidden rounded-lg p-0 sm:max-w-3xl">
-        <DialogHeader className="shrink-0 border-b border-border bg-paper px-6 py-5 pr-12">
+      <DialogContent className="fixed bottom-0 left-0 right-0 top-auto z-[90] flex max-h-[100dvh] w-full translate-x-0 translate-y-0 flex-col gap-0 overflow-hidden rounded-t-lg p-0 sm:bottom-auto sm:left-1/2 sm:right-auto sm:top-1/2 sm:max-h-[92vh] sm:w-[calc(100%-1.5rem)] sm:max-w-3xl sm:-translate-x-1/2 sm:-translate-y-1/2 sm:rounded-lg">
+        <DialogHeader className="shrink-0 border-b border-border bg-paper px-6 pb-5 pr-12 pt-[calc(1.25rem+env(safe-area-inset-top))] sm:py-5 sm:pt-5">
           <p className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-gold">
             Ficha técnica
           </p>
@@ -106,7 +133,7 @@ const TechnicalSheetDialog = ({
           </DialogDescription>
         </DialogHeader>
 
-        <div className="min-h-0 flex-1 overflow-y-auto px-6 py-6">
+        <div ref={bodyRef} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-6 py-6">
           {knowledge.limited && (
             <div className="mb-6 rounded-md border border-gold/30 bg-gold/10 px-4 py-3 text-sm leading-relaxed text-foreground">
               Esta é uma ficha resumida. Para especificações completas, medidas e modo de
@@ -114,21 +141,7 @@ const TechnicalSheetDialog = ({
             </div>
           )}
 
-          <div className="space-y-6">
-            {knowledge.summary.map((section) => (
-              <section key={section.title}>
-                <h3 className="text-sm font-semibold text-foreground">{section.title}</h3>
-                <ul className="mt-2 space-y-1.5">
-                  {section.items.map((item) => (
-                    <li key={item} className="flex items-start gap-2 text-sm leading-relaxed text-muted-foreground">
-                      <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" aria-hidden="true" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            ))}
-          </div>
+          {summaryContent}
 
           <div className="mt-8 border-t border-border pt-6">
             <h3 className="text-sm font-semibold text-foreground">
@@ -202,25 +215,26 @@ const TechnicalSheetDialog = ({
                   </div>
                 );
               })}
-              <div ref={messagesEndRef} />
             </div>
           </div>
         </div>
 
         <form
           onSubmit={handleSubmit}
-          className="shrink-0 border-t border-border bg-white px-4 py-3 sm:px-6"
+          className="shrink-0 border-t border-border bg-white px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 sm:px-6 sm:pb-3"
         >
           <div className="flex items-end gap-2">
             <label className="sr-only" htmlFor={`question-${product.slug}`}>
               Digite sua pergunta sobre o produto
             </label>
             <input
+              ref={inputRef}
               id={`question-${product.slug}`}
               value={question}
               onChange={(event) => setQuestion(event.target.value)}
               placeholder="Digite sua pergunta sobre o produto"
               autoComplete="off"
+              enterKeyHint="send"
               className="h-11 min-w-0 flex-1 rounded-md border border-border bg-white px-3 text-sm text-foreground outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-primary focus:ring-2 focus:ring-primary/15"
             />
             <button
