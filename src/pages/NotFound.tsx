@@ -12,7 +12,7 @@ const NotFound = () => (
       noindex
     />
 
-    <section className="bg-paper pt-24 md:pt-32">
+    <section className="bg-paper pt-28 md:pt-36">
       <div className="container-wide flex min-h-[60vh] flex-col items-center justify-center py-20 text-center">
         <p className="font-mono text-sm uppercase tracking-[0.2em] text-gold">Erro 404</p>
         <h1 className="mt-4 text-4xl font-semibold text-foreground md:text-5xl">

@@ -55,11 +55,11 @@ const Products = () => {
     <>
       <Seo
         title="Catálogo de produtos | C3 Surgical Market"
-        description="Explore nosso portfólio completo de instrumentos e dispositivos médicos certificados, desenvolvidos para oferecer precisão e segurança."
+        description="Explore nosso portfólio completo de instrumentos e dispositivos médicos, desenvolvidos para oferecer precisão e segurança."
         path="/produtos"
       />
 
-      <section className="border-b border-border bg-paper pt-24 md:pt-32">
+      <section className="border-b border-border bg-paper pt-28 md:pt-36">
         <div className="container-wide pb-12 pt-8 md:pb-16">
           <Breadcrumbs items={[{ label: "Início", href: "/" }, { label: "Produtos" }]} />
           <div className="max-w-3xl">
@@ -68,8 +68,8 @@ const Products = () => {
               Equipamentos de alta tecnologia para sua prática cirúrgica
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              Explore nosso portfólio completo de instrumentos e dispositivos médicos
-              certificados, desenvolvidos para oferecer precisão e segurança.
+              Explore nosso portfólio completo de instrumentos e dispositivos médicos,
+              desenvolvidos para oferecer precisão e segurança.
             </p>
           </div>
         </div>

@@ -1,27 +1,22 @@
-import { Award, Compass, Eye, Heart, Shield, Target, Users } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 
 const features = [
   {
-    icon: Shield,
-    title: "Compromisso com Segurança",
+    title: "Segurança Cirúrgica",
     description:
-      "Todos os produtos possuem registro ANVISA e atendem às normas regulatórias vigentes.",
+      "Produtos desenvolvidos com foco na segurança do paciente e do profissional de saúde.",
   },
   {
-    icon: Award,
-    title: "Qualidade Certificada",
+    title: "Portfólio Completo",
     description:
-      "Trabalhamos com fabricantes reconhecidos mundialmente e produtos com certificação internacional.",
+      "Linha diversificada de produtos para ortopedia, artroscopia e cirurgia geral.",
   },
   {
-    icon: Users,
     title: "Atendimento Especializado",
     description:
       "Equipe técnica qualificada para orientar na escolha dos melhores materiais cirúrgicos.",
   },
   {
-    icon: Target,
     title: "Foco em Inovação",
     description:
       "Buscamos constantemente as melhores soluções tecnológicas para procedimentos médicos.",
@@ -30,22 +25,19 @@ const features = [
 
 const pillars = [
   {
-    icon: Compass,
     title: "Missão",
     description:
-      "Fornecer materiais cirúrgicos de alta tecnologia, assegurando qualidade, conformidade regulatória e suporte técnico especializado, contribuindo para a eficiência e segurança dos procedimentos.",
+      "Fornecer materiais cirúrgicos de alta tecnologia, assegurando qualidade e suporte técnico especializado, contribuindo para a eficiência e segurança dos procedimentos.",
   },
   {
-    icon: Eye,
     title: "Visão",
     description:
-      "Consolidar-se como referência nacional na distribuição de materiais cirúrgicos, reconhecida pela excelência técnica, confiabilidade e compromisso com as normas regulatórias.",
+      "Consolidar-se como referência nacional na distribuição de materiais cirúrgicos, reconhecida pela excelência técnica, confiabilidade e compromisso com o cliente.",
   },
   {
-    icon: Heart,
     title: "Valores",
     description:
-      "Conformidade regulatória, qualidade certificada, segurança, inovação tecnológica, ética e transparência, excelência técnica e foco no cliente.",
+      "Segurança, inovação tecnológica, ética e transparência, excelência técnica e foco no cliente.",
   },
 ];
 
@@ -64,9 +56,7 @@ const AboutSection = () => (
             </p>
             <p className="text-sm leading-relaxed md:text-base">
               Nosso compromisso é oferecer soluções que aliem inovação, segurança e eficiência,
-              contribuindo para procedimentos cirúrgicos mais precisos e seguros. Trabalhamos
-              exclusivamente com produtos que possuem registro e conformidade regulatória,
-              garantindo a tranquilidade de nossos clientes.
+              contribuindo para procedimentos cirúrgicos mais precisos e seguros.
             </p>
             <p className="text-sm leading-relaxed md:text-base">
               Com atendimento consultivo e suporte técnico especializado, ajudamos você a
@@ -75,17 +65,14 @@ const AboutSection = () => (
           </div>
         </div>
 
-        <div className="grid gap-4 sm:grid-cols-2">
-          {features.map((feature) => (
-            <div
-              key={feature.title}
-              className="rounded-lg border border-border bg-white p-6 shadow-soft transition-colors hover:border-gold/40"
-            >
-              <div className="flex h-11 w-11 items-center justify-center rounded-md border border-border bg-paper text-primary">
-                <feature.icon className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
-              </div>
-              <h3 className="mt-4 text-base font-semibold text-foreground">{feature.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+        <div className="grid gap-x-8 gap-y-6 sm:grid-cols-2">
+          {features.map((feature, index) => (
+            <div key={feature.title} className="border-t border-border pt-5">
+              <p className="font-mono text-[0.6rem] uppercase tracking-[0.16em] text-gold">
+                0{index + 1}
+              </p>
+              <h3 className="mt-2 text-base font-semibold text-foreground">{feature.title}</h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
                 {feature.description}
               </p>
             </div>
@@ -101,16 +88,13 @@ const AboutSection = () => (
           </h3>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-3">
-          {pillars.map((pillar) => (
-            <div
-              key={pillar.title}
-              className="rounded-lg border border-border bg-white p-6 transition-colors hover:border-gold/40"
-            >
-              <div className="flex h-11 w-11 items-center justify-center rounded-md bg-navy-950 text-gold">
-                <pillar.icon className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
-              </div>
-              <h4 className="mt-4 text-lg font-semibold text-foreground">{pillar.title}</h4>
+        <div className="grid gap-8 md:grid-cols-3">
+          {pillars.map((pillar, index) => (
+            <div key={pillar.title} className="border-t border-border pt-5">
+              <p className="font-mono text-[0.6rem] uppercase tracking-[0.16em] text-gold">
+                0{index + 1}
+              </p>
+              <h4 className="mt-2 text-lg font-semibold text-foreground">{pillar.title}</h4>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 {pillar.description}
               </p>

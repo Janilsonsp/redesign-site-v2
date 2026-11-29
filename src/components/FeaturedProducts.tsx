@@ -14,7 +14,7 @@ const FeaturedProducts = () => {
           <SectionHeading
             eyebrow="Catálogo de Produtos"
             title="Equipamentos de alta tecnologia para sua prática cirúrgica"
-            lead="Explore nosso portfólio completo de instrumentos e dispositivos médicos certificados, desenvolvidos para oferecer precisão e segurança."
+            lead="Explore nosso portfólio completo de instrumentos e dispositivos médicos, desenvolvidos para oferecer precisão e segurança."
           />
           <Link
             to="/produtos"

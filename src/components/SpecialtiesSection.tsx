@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
-import { Activity, ArrowUpRight, Bone, Stethoscope, Target } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
-import { categories } from "@/data/products";
+import { categories, products } from "@/data/products";
 
-const iconMap = {
-  bone: Bone,
-  target: Target,
-  stethoscope: Stethoscope,
-  activity: Activity,
+const representativeProducts: Record<string, string> = {
+  ortopedia: "cimentos-subiton",
+  artroscopia: "easypass-dupla-sutura",
+  "cirurgia-geral": "easyendot",
+  "regeneracao-ossea": "aktibone",
 };
 
 const SpecialtiesSection = () => (
@@ -24,31 +24,51 @@ const SpecialtiesSection = () => (
         </Link>
       </div>
 
-      <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {categories.map((category) => {
-          const Icon = iconMap[category.icon];
+      <div className="mt-12 grid gap-4 sm:grid-cols-2">
+        {categories.map((category, index) => {
+          const product = products.find(
+            (item) => item.id === representativeProducts[category.id],
+          );
+          const image = product?.images[0];
 
           return (
             <Link
               key={category.id}
               to={`/especialidades/${category.slug}`}
-              className="group flex flex-col rounded-lg border border-border bg-white p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold/50 hover:shadow-lift"
+              className="group flex gap-5 rounded-md border border-border bg-white p-5 transition-colors hover:border-gold/50 hover:shadow-soft"
             >
-              <div className="flex items-center justify-between">
-                <span className="flex h-10 w-10 items-center justify-center rounded-md bg-paper text-primary transition-colors group-hover:bg-gold/15 group-hover:text-gold">
-                  <Icon className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
-                </span>
+              <div className="flex h-28 w-28 shrink-0 items-center justify-center border border-border bg-paper">
+                {image && (
+                  <img
+                    src={image.src}
+                    srcSet={image.srcSet}
+                    sizes="112px"
+                    alt={image.alt}
+                    width={image.width}
+                    height={image.height}
+                    loading="lazy"
+                    decoding="async"
+                    className="product-image h-full w-full object-contain p-2"
+                  />
+                )}
               </div>
 
-              <h3 className="mt-8 text-lg font-semibold text-foreground">{category.name}</h3>
-              <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
-                {category.description}
-              </p>
-
-              <span className="mt-6 inline-flex items-center gap-2 font-mono text-[0.65rem] uppercase tracking-[0.14em] text-primary">
-                Ver produtos
-                <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
-              </span>
+              <div className="min-w-0">
+                <p className="font-mono text-[0.6rem] uppercase tracking-[0.16em] text-gold">
+                  0{index + 1}
+                </p>
+                <h3 className="mt-1 text-lg font-semibold text-foreground">{category.name}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
+                  {category.description}
+                </p>
+                <span className="mt-3 inline-flex items-center gap-1.5 font-mono text-[0.62rem] uppercase tracking-[0.12em] text-primary">
+                  Ver produtos
+                  <ArrowUpRight
+                    className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                    aria-hidden="true"
+                  />
+                </span>
+              </div>
             </Link>
           );
         })}

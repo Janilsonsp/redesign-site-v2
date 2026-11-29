@@ -10,7 +10,7 @@ const Privacy = () => (
       path="/politica-de-privacidade"
     />
 
-    <section className="bg-paper pt-24 md:pt-32">
+    <section className="bg-paper pt-28 md:pt-36">
       <div className="container-wide pb-14 pt-8 md:pb-20">
         <Breadcrumbs
           items={[{ label: "Início", href: "/" }, { label: "Política de privacidade" }]}

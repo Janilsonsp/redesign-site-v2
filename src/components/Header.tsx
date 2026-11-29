@@ -34,8 +34,8 @@ const Header = () => {
       </div>
 
       <div className="relative z-10 hidden border-b border-white/5 md:block">
-        <div className="container-wide flex h-9 items-center justify-between text-[0.72rem] text-silver/80">
-          <div className="flex items-center gap-6">
+        <div className="container-wide flex h-9 items-center justify-between text-[0.75rem] text-silver/80">
+          <div className="flex items-center gap-6 uppercase">
             <a
               href={`tel:+${siteConfig.phone.number}`}
               className="inline-flex items-center gap-2 transition-colors hover:text-white"
@@ -51,15 +51,15 @@ const Header = () => {
               {siteConfig.email}
             </a>
           </div>
-          <p className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-silver/60">
+          <p className="font-mono text-[0.7rem] uppercase tracking-[0.16em] text-silver/60">
             Atendimento nacional
           </p>
         </div>
       </div>
 
-      <div className="container-wide relative z-10 flex h-20 items-center justify-between md:h-[4.5rem]">
+      <div className="container-wide relative z-10 flex h-20 items-center justify-between md:h-24">
         <Link to="/" className="flex items-center" aria-label="C3 Surgical Market — página inicial">
-          <Logo />
+          <Logo className="h-11 md:h-14" />
         </Link>
 
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Navegação principal">
@@ -67,19 +67,19 @@ const Header = () => {
             <Link
               key={item.href}
               to={item.href}
-              className="text-sm font-medium text-white/80 transition-colors hover:text-gold"
+              className="text-[0.95rem] font-semibold uppercase tracking-[0.08em] text-white/80 transition-colors hover:text-gold"
             >
               {item.label}
             </Link>
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 md:flex">
+        <div className="hidden items-center gap-3 lg:flex">
           <a
             href={whatsappLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex h-10 items-center gap-2 rounded-md bg-gold px-4 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold/90"
+            className="inline-flex h-10 items-center gap-2 rounded-md bg-gold px-4 text-sm font-bold uppercase tracking-[0.06em] text-navy-950 transition-colors hover:bg-gold/90"
           >
             Fale Conosco
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -88,7 +88,7 @@ const Header = () => {
 
         <button
           type="button"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/10 text-white md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/10 text-white lg:hidden"
           onClick={() => setIsMenuOpen((open) => !open)}
           aria-expanded={isMenuOpen}
           aria-controls="mobile-menu"
@@ -101,14 +101,14 @@ const Header = () => {
       {isMenuOpen && (
         <div
           id="mobile-menu"
-          className="relative z-10 border-t border-white/10 bg-navy-950 px-5 pb-6 pt-2 md:hidden"
+          className="relative z-10 border-t border-white/10 bg-navy-950 px-5 pb-6 pt-2 lg:hidden"
         >
           <nav className="flex flex-col" aria-label="Navegação mobile">
             {siteConfig.nav.map((item) => (
               <Link
                 key={item.href}
                 to={item.href}
-                className="border-b border-white/5 py-3 text-sm font-medium text-white/80 transition-colors hover:text-gold"
+                className="border-b border-white/5 py-3 text-[0.95rem] font-semibold uppercase tracking-[0.08em] text-white/80 transition-colors hover:text-gold"
               >
                 {item.label}
               </Link>
@@ -118,7 +118,7 @@ const Header = () => {
             href={whatsappLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-4 flex h-11 w-full items-center justify-center gap-2 rounded-md bg-gold text-sm font-semibold text-navy-950"
+            className="mt-4 flex h-11 w-full items-center justify-center gap-2 rounded-md bg-gold text-sm font-bold uppercase tracking-[0.06em] text-navy-950"
           >
             Fale Conosco
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

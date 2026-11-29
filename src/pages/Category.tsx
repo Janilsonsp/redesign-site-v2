@@ -41,7 +41,7 @@ const Category = () => {
         ])}
       />
 
-      <section className="border-b border-border bg-paper pt-24 md:pt-32">
+      <section className="border-b border-border bg-paper pt-28 md:pt-36">
         <div className="container-wide pb-12 pt-8 md:pb-16">
           <Breadcrumbs
             items={[

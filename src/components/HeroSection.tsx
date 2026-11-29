@@ -1,37 +1,39 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, ArrowUpRight, Award, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import HoneycombPattern from "@/components/brand/HoneycombPattern";
 import { products } from "@/data/products";
 import { whatsappLink } from "@/config/site";
 
-const heroProductIds = ["easyust", "easyendot", "easypass-dupla-sutura"];
-
 const HeroSection = () => {
-  const heroProducts = heroProductIds
-    .map((id) => products.find((product) => product.id === id))
-    .filter(Boolean);
+  const easyendo = products.find((product) => product.id === "easyendot");
+  const easycs = products.find((product) => product.id === "easycs");
+  const easypass = products.find((product) => product.id === "easypass-dupla-sutura");
+
+  if (!easyendo || !easycs || !easypass) return null;
+
+  const mainImage = easyendo.images[0];
 
   return (
-    <section className="relative overflow-hidden bg-navy-950 pt-24 text-white md:pt-32">
+    <section className="relative overflow-hidden border-b border-border bg-paper pt-28 md:pt-36">
       <div className="absolute inset-0" aria-hidden="true">
-        <HoneycombPattern className="absolute inset-0 h-full w-full" opacity={0.08} />
-        <div className="absolute inset-0 grid-lines opacity-60" />
-        <div className="absolute bottom-0 left-1/4 h-px w-1/2 bg-gradient-to-r from-transparent via-gold/50 to-transparent" />
+        <HoneycombPattern className="absolute inset-y-0 right-0 h-full w-full" opacity={0.04} />
+        <div className="absolute bottom-0 left-0 h-px w-full bg-gradient-to-r from-transparent via-gold/30 to-transparent" />
       </div>
 
-      <div className="container-wide relative z-10 grid items-center gap-14 pb-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10 lg:pb-24">
+      <div className="container-wide relative z-10 grid items-center gap-14 pb-16 lg:grid-cols-[1.02fr_0.98fr] lg:gap-14 lg:pb-24">
         <div className="max-w-2xl">
           <div className="mb-6 flex items-center gap-3">
             <span className="h-px w-10 bg-gold" aria-hidden="true" />
-            <p className="eyebrow-light">Tecnologia Cirúrgica de Alta Performance</p>
+            <p className="font-mono text-[0.68rem] font-medium uppercase tracking-[0.18em] text-primary">
+              Tecnologia Cirúrgica de Alta Performance
+            </p>
           </div>
 
-          <h1 className="text-balance text-4xl font-semibold leading-[1.05] md:text-5xl lg:text-6xl">
-            Precisão que <span className="italic font-light text-gold">transforma</span> cada
-            cirurgia.
+          <h1 className="text-balance text-5xl font-semibold leading-[0.98] text-foreground md:text-6xl lg:text-7xl">
+            Precisão que <span className="text-primary">transforma</span> cada cirurgia.
           </h1>
 
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-silver/70 md:text-lg">
+          <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
             Distribuímos soluções cirúrgicas de ponta para hospitais, clínicas e
             profissionais que não aceitam menos do que excelência em cada procedimento.
           </p>
@@ -41,78 +43,138 @@ const HeroSection = () => {
               href={whatsappLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-gold px-6 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold/90"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-navy-950 px-6 text-sm font-semibold text-white transition-colors hover:bg-navy-800"
             >
               Fale com um especialista
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <Link
               to="/produtos"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-md border border-white/15 bg-white/5 px-6 text-sm font-semibold text-white transition-colors hover:border-white/30 hover:bg-white/10"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-md border border-border bg-white px-6 text-sm font-semibold text-foreground transition-colors hover:border-gold/50 hover:bg-paper"
             >
               Explorar catálogo
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
 
-          <div className="mt-10 grid gap-4 border-t border-white/10 pt-6 sm:grid-cols-3">
+          <div className="mt-10 grid gap-4 border-t border-border pt-6 sm:grid-cols-3">
             <div className="flex items-start gap-2.5">
-              <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-              <p className="text-sm leading-snug text-silver/75">Registro ANVISA</p>
+              <span className="font-mono text-[0.6rem] leading-5 text-gold">01</span>
+              <p className="font-mono text-[0.65rem] uppercase leading-5 tracking-[0.12em] text-muted-foreground">
+                Atendimento nacional
+              </p>
             </div>
             <div className="flex items-start gap-2.5">
-              <Award className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-              <p className="text-sm leading-snug text-silver/75">ISO 13485</p>
+              <span className="font-mono text-[0.6rem] leading-5 text-gold">02</span>
+              <p className="font-mono text-[0.65rem] uppercase leading-5 tracking-[0.12em] text-muted-foreground">
+                Atendimento consultivo
+              </p>
             </div>
             <div className="flex items-start gap-2.5">
-              <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-              <p className="text-sm leading-snug text-silver/75">Atendimento nacional</p>
+              <span className="font-mono text-[0.6rem] leading-5 text-gold">03</span>
+              <p className="font-mono text-[0.65rem] uppercase leading-5 tracking-[0.12em] text-muted-foreground">
+                Suporte técnico especializado
+              </p>
             </div>
           </div>
         </div>
 
         <div className="relative">
-          <div className="absolute -left-6 top-8 hidden h-24 w-px bg-gradient-to-b from-gold/60 to-transparent lg:block" />
-          <div className="grid grid-cols-2 gap-4">
-            {heroProducts.map((product, index) => {
-              if (!product) return null;
+          <div className="absolute -left-4 top-8 hidden h-24 w-px bg-gradient-to-b from-gold/60 to-transparent lg:block" />
+
+          <Link
+            to={`/produtos/${easyendo.slug}`}
+            className="group relative block overflow-hidden rounded-md border border-border bg-white p-5 shadow-soft transition-colors hover:border-gold/50 sm:p-6"
+          >
+            <span className="pointer-events-none absolute left-0 top-0 h-5 w-5 border-l border-t border-gold/70" aria-hidden="true" />
+            <span className="pointer-events-none absolute bottom-0 right-0 h-5 w-5 border-b border-r border-gold/70" aria-hidden="true" />
+
+            <div className="flex items-start justify-between gap-4">
+              <div>
+                <p className="font-mono text-[0.6rem] uppercase tracking-[0.16em] text-primary">
+                  Linha easyEndo™
+                </p>
+                <p className="mt-1 text-sm font-semibold text-foreground">
+                  Grampeador linear articulado
+                </p>
+              </div>
+              <span className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-muted-foreground">
+                Instrumental
+              </span>
+            </div>
+
+            <div className="relative mt-4 aspect-[5/3]">
+              <img
+                src={mainImage.src}
+                srcSet={mainImage.srcSet}
+                sizes="(min-width: 1024px) 520px, 90vw"
+                alt={mainImage.alt}
+                width={mainImage.width}
+                height={mainImage.height}
+                loading="eager"
+                decoding="async"
+                className="product-image h-full w-full object-contain p-3 transition-transform duration-500 group-hover:scale-[1.015] md:p-5"
+              />
+            </div>
+
+            <div className="mt-4 grid grid-cols-3 gap-3 border-t border-border pt-4">
+              {easyendo.specs.slice(0, 3).map((spec) => (
+                <div key={spec.label}>
+                  <p className="font-mono text-[0.55rem] uppercase tracking-[0.12em] text-muted-foreground">
+                    {spec.label}
+                  </p>
+                  <p className="mt-1 text-xs font-semibold text-foreground">{spec.value}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-4 flex items-center justify-between gap-4">
+              <p className="font-mono text-[0.58rem] uppercase tracking-[0.12em] text-muted-foreground">
+                Imagens ilustrativas
+              </p>
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary">
+                Ver produto
+                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </span>
+            </div>
+          </Link>
+
+          <div className="mt-3 grid grid-cols-2 gap-3">
+            {[easycs, easypass].map((product) => {
               const image = product.images[0];
-              const isLarge = index === 0;
 
               return (
-                <div
+                <Link
                   key={product.id}
-                  className={`group relative overflow-hidden rounded-lg border border-white/10 bg-white shadow-lift ${
-                    isLarge ? "col-span-2" : ""
-                  }`}
+                  to={`/produtos/${product.slug}`}
+                  className="group flex items-center gap-3 rounded-md border border-border bg-white p-3 transition-colors hover:border-gold/50"
                 >
-                  <div className={`relative ${isLarge ? "aspect-[16/9]" : "aspect-[4/3]"}`}>
+                  <div className="flex h-12 w-14 shrink-0 items-center justify-center bg-paper">
                     <img
                       src={image.src}
                       srcSet={image.srcSet}
-                      sizes={isLarge ? "(min-width: 1024px) 520px, 90vw" : "(min-width: 1024px) 250px, 45vw"}
+                      sizes="56px"
                       alt={image.alt}
                       width={image.width}
                       height={image.height}
-                      loading={isLarge ? "eager" : "lazy"}
+                      loading="lazy"
                       decoding="async"
-                      className="product-image h-full w-full object-contain p-6 transition-transform duration-500 group-hover:scale-[1.02] md:p-8"
+                      className="product-image h-full w-full object-contain p-1"
                     />
-                    <span className="absolute left-3 top-3 font-mono text-[0.6rem] uppercase tracking-[0.16em] text-muted-foreground">
-                      0{index + 1} / {product.id === "easyust" ? "Energia" : product.id === "easyendot" ? "Grampeamento" : "Artroscopia"}
-                    </span>
                   </div>
-                  <div className="flex items-center justify-between gap-2 border-t border-border px-4 py-3">
-                    <p className="min-w-0 text-xs font-semibold text-foreground">{product.name}</p>
-                    <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
+                  <div className="min-w-0">
+                    <p className="truncate text-xs font-semibold text-foreground">
+                      {product.id === "easycs" ? "easyCS" : "EasyPass"}
+                    </p>
+                    <p className="mt-0.5 font-mono text-[0.55rem] uppercase tracking-[0.1em] text-muted-foreground">
+                      {product.id === "easycs" ? "Grampeador circular" : "Dupla sutura"}
+                    </p>
                   </div>
-                </div>
+                  <ArrowUpRight className="ml-auto h-3.5 w-3.5 shrink-0 text-muted-foreground transition-colors group-hover:text-gold" aria-hidden="true" />
+                </Link>
               );
             })}
           </div>
-          <p className="mt-4 text-right font-mono text-[0.62rem] uppercase tracking-[0.14em] text-silver/40">
-            Imagens ilustrativas do portfólio
-          </p>
         </div>
       </div>
     </section>
