@@ -11,9 +11,12 @@
     "build": "npm run build:client && npm run build:server && npm run build:prerender",
     "build:client": "vite build",
     "build:server": "vite build --ssr src/entry-server.tsx --outDir dist/server",
-    "build:prerender": "node prerender",
+    "build:prerender": "tsx scripts/prerender.ts",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "optimize:images": "tsx scripts/optimize-images.ts",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -70,9 +73,9 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.32.0",
+    "@tailwindcss/typography": "^0.5.16",
     "@testing-library/jest-dom": "^6.6.0",
     "@testing-library/react": "^16.0.0",
-    "@tailwindcss/typography": "^0.5.16",
     "@types/node": "^22.16.5",
     "@types/react": "^18.3.23",
     "@types/react-dom": "^18.3.7",
@@ -84,6 +87,7 @@
     "globals": "^15.15.0",
     "jsdom": "^20.0.3",
     "postcss": "^8.5.6",
+    "sharp": "^0.35.6",
     "tailwindcss": "^3.4.17",
     "tsx": "^4.20.0",
     "typescript": "^5.8.3",

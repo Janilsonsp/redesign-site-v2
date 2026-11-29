@@ -1,132 +1,135 @@
-import { Shield, Award, Users, Target, Compass, Eye, Heart } from "lucide-react";
+import { Compass, Eye, Heart } from "lucide-react";
+import SectionHeading from "@/components/SectionHeading";
 
-const AboutSection = () => {
-  const features = [
-    {
-      icon: Shield,
-      title: "Compromisso com Segurança",
-      description: "Todos os produtos possuem registro ANVISA e atendem às normas regulatórias vigentes.",
-    },
-    {
-      icon: Award,
-      title: "Qualidade Certificada",
-      description: "Trabalhamos com fabricantes reconhecidos mundialmente e produtos com certificação internacional.",
-    },
-    {
-      icon: Users,
-      title: "Atendimento Especializado",
-      description: "Equipe técnica qualificada para orientar na escolha dos melhores materiais cirúrgicos.",
-    },
-    {
-      icon: Target,
-      title: "Foco em Inovação",
-      description: "Buscamos constantemente as melhores soluções tecnológicas para procedimentos médicos.",
-    },
-  ];
+const pillars = [
+  {
+    icon: Compass,
+    title: "Missão",
+    description:
+      "Aproximar profissionais da saúde de instrumentais e biomateriais adequados a cada procedimento, com atendimento consultivo e informação técnica clara.",
+  },
+  {
+    icon: Eye,
+    title: "Visão",
+    description:
+      "Ser reconhecida pela qualidade do portfólio e pela consistência no atendimento a hospitais, clínicas e consultórios.",
+  },
+  {
+    icon: Heart,
+    title: "Valores",
+    description:
+      "Ética, transparência, precisão técnica e respeito ao tempo de quem trabalha na linha de frente da cirurgia.",
+  },
+];
 
-  const pillars = [
-    {
-      icon: Compass,
-      title: "Missão",
-      description:
-        "Fornecer materiais cirúrgicos de alta tecnologia, assegurando qualidade, conformidade regulatória e suporte técnico especializado, contribuindo para a eficiência e segurança dos procedimentos.",
-    },
-    {
-      icon: Eye,
-      title: "Visão",
-      description:
-        "Consolidar-se como referência nacional na distribuição de materiais cirúrgicos, reconhecida pela excelência técnica, confiabilidade e compromisso com as normas regulatórias.",
-    },
-    {
-      icon: Heart,
-      title: "Valores",
-      description:
-        "Conformidade regulatória, qualidade certificada, segurança, inovação tecnológica, ética e transparência, excelência técnica e foco no cliente.",
-    },
-  ];
+const PartnersHoneycomb = () => (
+  <svg
+    viewBox="0 0 420 420"
+    role="img"
+    aria-label="Favo de mel com três células destacadas representando os três sócios da C3"
+    className="h-full w-full"
+  >
+    <defs>
+      <linearGradient id="gold-cell" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="hsl(42 70% 62%)" />
+        <stop offset="100%" stopColor="hsl(42 55% 45%)" />
+      </linearGradient>
+    </defs>
 
-  return (
-    <section id="sobre" className="py-20 md:py-28 bg-card">
-      <div className="container mx-auto">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
-          {/* Content */}
-          <div className="space-y-8">
-            <div className="space-y-4">
-              <span className="text-primary font-semibold text-sm uppercase tracking-wider">
-                Quem Somos
-              </span>
-              <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight">
-                Parceria estratégica para profissionais da saúde
-              </h2>
-            </div>
+    {[
+      { x: 210, y: 92, fill: "url(#gold-cell)" },
+      { x: 108, y: 150, fill: "url(#gold-cell)" },
+      { x: 312, y: 150, fill: "url(#gold-cell)" },
+      { x: 108, y: 268, fill: "none" },
+      { x: 210, y: 326, fill: "none" },
+      { x: 312, y: 268, fill: "none" },
+      { x: 210, y: 210, fill: "hsl(210 48% 13%)" },
+    ].map((cell, index) => (
+      <polygon
+        key={index}
+        points="0,-52 45,-26 45,26 0,52 -45,26 -45,-26"
+        transform={`translate(${cell.x} ${cell.y})`}
+        fill={cell.fill}
+        stroke="hsl(42 55% 52%)"
+        strokeWidth={cell.fill === "none" ? 1.2 : 0}
+        opacity={cell.fill === "none" ? 0.45 : 1}
+      />
+    ))}
 
-            <div className="space-y-4 text-muted-foreground">
-              <p className="text-lg">
-                A <strong className="text-foreground">C3 Surgical Market</strong> é uma empresa
-                especializada na comercialização de materiais cirúrgicos de alta tecnologia,
-                atendendo hospitais, clínicas e profissionais da saúde em todo o Brasil.
-              </p>
-              <p>
-                Nosso compromisso é oferecer soluções que aliem inovação, segurança e eficiência,
-                contribuindo para procedimentos cirúrgicos mais precisos e seguros. Trabalhamos
-                exclusivamente com produtos que possuem registro e conformidade regulatória,
-                garantindo a tranquilidade de nossos clientes.
-              </p>
-              <p>
-                Com atendimento consultivo e suporte técnico especializado, ajudamos você a
-                encontrar os materiais cirúrgicos ideais para sua prática médica.
-              </p>
-            </div>
+    <text
+      x="210"
+      y="210"
+      textAnchor="middle"
+      dominantBaseline="middle"
+      fill="white"
+      fontSize="42"
+      fontFamily="IBM Plex Sans, sans-serif"
+      fontWeight="600"
+      letterSpacing="-2"
+    >
+      C3
+    </text>
+  </svg>
+);
+
+const AboutSection = () => (
+  <section id="sobre" className="border-b border-border bg-paper py-20 md:py-28">
+    <div className="container-wide">
+      <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
+        <div>
+          <SectionHeading
+            eyebrow="Quem somos"
+            title="Três trajetórias, um compromisso com a cirurgia."
+            lead="A C3 Surgical Market nasceu da união de três sócios e do desejo de tornar o acesso a instrumentais cirúrgicos mais direto, técnico e transparente."
+          />
+
+          <div className="mt-6 space-y-4 text-sm leading-relaxed text-muted-foreground md:text-base">
+            <p>
+              Reunimos em um só portfólio linhas de ortopedia, artroscopia, cirurgia
+              geral e regeneração óssea. O atendimento é consultivo: entendemos a
+              aplicação antes de sugerir o produto.
+            </p>
+            <p>
+              O favo de mel é a nossa assinatura. Ele representa a união dos sócios e
+              a ideia de que cada peça do portfólio existe para se encaixar em um
+              procedimento específico.
+            </p>
           </div>
 
-          {/* Features Grid */}
-          <div className="grid sm:grid-cols-2 gap-6">
-            {features.map((feature, index) => (
-              <div
-                key={index}
-                className="group p-6 bg-background rounded-2xl border border-border hover:shadow-card transition-all duration-300"
-              >
-                <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
-                  <feature.icon className="w-6 h-6 text-primary" />
-                </div>
-                <h3 className="font-semibold text-foreground mb-2">{feature.title}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">{feature.description}</p>
-              </div>
-            ))}
+          <div className="mt-8 flex items-center gap-4 border-t border-border pt-6">
+            <div className="flex h-12 w-12 items-center justify-center rounded-md bg-navy-950">
+              <span className="font-mono text-sm font-semibold text-gold">C3</span>
+            </div>
+            <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
+              Uma operação comercial enxuta, próxima do cliente e focada em
+              especificação técnica.
+            </p>
           </div>
         </div>
 
-        {/* Mission / Vision / Values */}
-        <div className="mt-20 md:mt-24">
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <span className="text-primary font-semibold text-sm uppercase tracking-wider">
-              Nossos Pilares
-            </span>
-            <h3 className="text-2xl md:text-3xl font-bold text-foreground mt-3">
-              Missão, Visão e Valores
-            </h3>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {pillars.map((pillar, index) => (
-              <div
-                key={index}
-                className="relative p-8 bg-background rounded-2xl border border-border hover:border-primary/40 hover:shadow-hover transition-all duration-300"
-              >
-                <div className="w-14 h-14 bg-gradient-hero rounded-xl flex items-center justify-center mb-5 shadow-md">
-                  <pillar.icon className="w-7 h-7 text-primary-foreground" />
-                </div>
-                <h4 className="text-xl font-bold text-foreground mb-3">{pillar.title}</h4>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  {pillar.description}
-                </p>
-              </div>
-            ))}
+        <div className="relative mx-auto w-full max-w-md">
+          <div className="relative rounded-lg border border-border bg-white p-6 shadow-soft">
+            <PartnersHoneycomb />
+            <p className="mt-2 text-center font-mono text-[0.62rem] uppercase tracking-[0.16em] text-muted-foreground">
+              A união de três sócios deu origem à C3
+            </p>
           </div>
         </div>
       </div>
-    </section>
-  );
-};
+
+      <div className="mt-16 grid gap-4 md:grid-cols-3">
+        {pillars.map((pillar) => (
+          <div key={pillar.title} className="rounded-lg border border-border bg-white p-6">
+            <pillar.icon className="h-5 w-5 text-gold" strokeWidth={1.6} aria-hidden="true" />
+            <h3 className="mt-4 text-base font-semibold text-foreground">{pillar.title}</h3>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              {pillar.description}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+);
 
 export default AboutSection;

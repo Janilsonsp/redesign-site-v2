@@ -1,76 +1,67 @@
-import { Cpu, Shield, Package, HeadphonesIcon, Handshake } from "lucide-react";
+import { ClipboardCheck, Clock, Layers, MessagesSquare } from "lucide-react";
+import SectionHeading from "@/components/SectionHeading";
 
-const DifferentialsSection = () => {
-  const differentials = [
-    {
-      icon: Cpu,
-      title: "Alta Tecnologia",
-      description: "Equipamentos de última geração com inovações que fazem diferença nos resultados cirúrgicos.",
-    },
-    {
-      icon: Shield,
-      title: "Segurança Cirúrgica",
-      description: "Produtos desenvolvidos com foco na segurança do paciente e do profissional de saúde.",
-    },
-    {
-      icon: Package,
-      title: "Portfólio Completo",
-      description: "Linha diversificada de produtos para ortopedia, artroscopia e cirurgia geral.",
-    },
-    {
-      icon: HeadphonesIcon,
-      title: "Suporte Especializado",
-      description: "Equipe técnica disponível para orientação e acompanhamento pré e pós-venda.",
-    },
-    {
-      icon: Handshake,
-      title: "Parcerias Estratégicas",
-      description: "Relacionamento com fabricantes reconhecidos internacionalmente no segmento médico.",
-    },
-  ];
+const items = [
+  {
+    icon: Layers,
+    title: "Portfólio especializado",
+    description:
+      "Linhas organizadas por especialidade e aplicação, da artroscopia à regeneração óssea.",
+  },
+  {
+    icon: MessagesSquare,
+    title: "Atendimento consultivo",
+    description:
+      "Você conversa com uma equipe que entende a rotina cirúrgica e ajuda a comparar alternativas.",
+  },
+  {
+    icon: ClipboardCheck,
+    title: "Seleção técnica",
+    description:
+      "Cada produto tem benefícios, indicações e especificações apresentados de forma objetiva.",
+  },
+  {
+    icon: Clock,
+    title: "Orçamento ágil",
+    description:
+      "A solicitação chega ao time comercial com o produto e o contexto do procedimento.",
+  },
+];
 
-  return (
-    <section id="diferenciais" className="py-20 md:py-28 bg-card relative overflow-hidden">
-      {/* Background Decoration */}
-      <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/5 to-transparent" />
+const DifferentialsSection = () => (
+  <section id="diferenciais" className="border-b border-border bg-white py-20 md:py-28">
+    <div className="container-wide">
+      <SectionHeading
+        eyebrow="Diferenciais"
+        title="O que torna a conversa com a C3 diferente."
+        lead="Menos catálogo genérico e mais contexto para escolher o produto adequado."
+      />
 
-      <div className="container mx-auto relative z-10">
-        {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-primary font-semibold text-sm uppercase tracking-wider">Por que nos escolher</span>
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mt-4 mb-6">
-            Particularidades que entregam resultado
-          </h2>
-          <p className="text-muted-foreground text-lg">
-            Nossa missão é ser o parceiro ideal para profissionais da saúde, oferecendo produtos de qualidade com
-            atendimento de excelência.
-          </p>
-        </div>
-
-        {/* Differentials Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {differentials.map((item, index) => (
-            <div
-              key={index}
-              className="group relative bg-background rounded-2xl p-8 border border-border hover:border-primary/30 hover:shadow-hover transition-all duration-300"
-            >
-              {/* Icon */}
-              <div className="w-14 h-14 bg-gradient-hero rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                <item.icon className="w-7 h-7 text-primary-foreground" />
-              </div>
-
-              {/* Content */}
-              <h3 className="text-xl font-semibold text-foreground mb-3">{item.title}</h3>
-              <p className="text-muted-foreground leading-relaxed">{item.description}</p>
-
-              {/* Decorative Element */}
-              <div className="absolute top-0 right-0 w-24 h-24 bg-primary/5 rounded-bl-full opacity-0 group-hover:opacity-100 transition-opacity" />
+      <div className="mt-12 grid gap-4 sm:grid-cols-2">
+        {items.map((item, index) => (
+          <div
+            key={item.title}
+            className="group flex gap-5 rounded-lg border border-border bg-paper/60 p-6 transition-colors hover:border-gold/40 hover:bg-white"
+          >
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-border bg-white text-primary transition-colors group-hover:border-gold/40 group-hover:text-gold">
+              <item.icon className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
             </div>
-          ))}
-        </div>
+            <div>
+              <div className="flex items-baseline gap-3">
+                <span className="font-mono text-[0.65rem] tracking-[0.16em] text-muted-foreground">
+                  0{index + 1}
+                </span>
+                <h3 className="text-base font-semibold text-foreground">{item.title}</h3>
+              </div>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                {item.description}
+              </p>
+            </div>
+          </div>
+        ))}
       </div>
-    </section>
-  );
-};
+    </div>
+  </section>
+);
 
 export default DifferentialsSection;

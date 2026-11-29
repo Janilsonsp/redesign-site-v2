@@ -3,6 +3,7 @@ type ConsentStatus = "granted" | "denied";
 const CONSENT_KEY = "c3-cookie-consent";
 const CONSENT_EVENT = "c3:consent-changed";
 const OPEN_PREFERENCES_EVENT = "c3:open-consent-preferences";
+const ATTRIBUTION_KEY = "c3-attribution";
 
 declare global {
   interface Window {
@@ -11,9 +12,11 @@ declare global {
   }
 }
 
-export const GA_MEASUREMENT_ID = "G-DQZGDR3459";
+export const GA_MEASUREMENT_ID =
+  (import.meta.env.VITE_GA_MEASUREMENT_ID as string | undefined) || "G-DQZGDR3459";
 
-const isConfigured = /^G-[A-Z0-9]{6,}$/.test(GA_MEASUREMENT_ID);
+const analyticsEnabled = import.meta.env.VITE_ANALYTICS_ENABLED !== "false";
+const isConfigured = analyticsEnabled && /^G-[A-Z0-9]{6,}$/.test(GA_MEASUREMENT_ID);
 
 let initialized = false;
 
@@ -105,6 +108,56 @@ export function trackEvent(name: string, params?: Record<string, unknown>) {
   window.gtag?.("event", name, params);
 }
 
+export function trackLead(
+  leadType: "whatsapp" | "phone" | "email" | "quote_form",
+  details?: Record<string, unknown>,
+) {
+  trackEvent("generate_lead", {
+    lead_type: leadType,
+    ...details,
+  });
+  trackEvent(`${leadType}_click`, details);
+}
+
+export function trackProductView(product: {
+  id: string;
+  name: string;
+  slug: string;
+  category: string;
+  featured?: boolean;
+}) {
+  trackEvent("view_item", {
+    currency: "BRL",
+    item_id: product.id,
+    item_name: product.name,
+    item_category: product.category,
+    item_list_name: "Produto",
+    featured: Boolean(product.featured),
+  });
+}
+
+export function trackProductSelect(product: {
+  id: string;
+  name: string;
+  slug: string;
+  category: string;
+}) {
+  trackEvent("select_item", {
+    item_id: product.id,
+    item_name: product.name,
+    item_category: product.category,
+    item_list_name: "Catálogo",
+  });
+}
+
+export function trackCategoryFilter(category: string) {
+  trackEvent("category_filter", { category });
+}
+
+export function trackFaqOpen(question: string) {
+  trackEvent("faq_open", { question });
+}
+
 export function trackOutboundLink(href: string, text = "") {
   let method: "whatsapp" | "email" | "phone" | null = null;
 
@@ -118,16 +171,67 @@ export function trackOutboundLink(href: string, text = "") {
 
   if (!method) return;
 
-  trackEvent("generate_lead", {
-    method,
+  trackLead(method, {
     link_url: href,
-    link_text: text,
+    link_text: text.slice(0, 100),
   });
+}
 
-  trackEvent(`${method}_click`, {
-    link_url: href,
-    link_text: text,
-  });
+export interface Attribution {
+  utm_source?: string;
+  utm_medium?: string;
+  utm_campaign?: string;
+  utm_term?: string;
+  utm_content?: string;
+  gclid?: string;
+  fbclid?: string;
+  referrer?: string;
+}
+
+const ATTRIBUTION_FIELDS: (keyof Attribution)[] = [
+  "utm_source",
+  "utm_medium",
+  "utm_campaign",
+  "utm_term",
+  "utm_content",
+  "gclid",
+  "fbclid",
+];
+
+export function captureAttribution(): Attribution | null {
+  if (typeof window === "undefined") return null;
+
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const stored = window.sessionStorage.getItem(ATTRIBUTION_KEY);
+    const previous: Attribution = stored ? JSON.parse(stored) : {};
+    const next: Attribution = { ...previous };
+
+    for (const field of ATTRIBUTION_FIELDS) {
+      const value = params.get(field);
+      if (value) next[field] = value;
+    }
+
+    if (!next.referrer && document.referrer) {
+      next.referrer = document.referrer;
+    }
+
+    window.sessionStorage.setItem(ATTRIBUTION_KEY, JSON.stringify(next));
+    return next;
+  } catch {
+    return null;
+  }
+}
+
+export function getAttribution(): Attribution | null {
+  if (typeof window === "undefined") return null;
+
+  try {
+    const stored = window.sessionStorage.getItem(ATTRIBUTION_KEY);
+    return stored ? (JSON.parse(stored) as Attribution) : captureAttribution();
+  } catch {
+    return null;
+  }
 }
 
 function withdrawAnalyticsConsent() {

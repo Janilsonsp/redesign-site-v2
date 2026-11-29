@@ -1,9 +1,43 @@
 # C3 Surgical Market
 
-> Distribuidora brasileira de equipamentos médicos e cirúrgicos de alta tecnologia para hospitais, clínicas e centros cirúrgicos. Atuação em ortopedia, artroscopia, cirurgia geral e bariátrica.
+> Distribuidora brasileira de instrumentais, implantes e biomateriais cirúrgicos para ortopedia, artroscopia, cirurgia geral/bariátrica e regeneração óssea.
 
-A C3 Surgical Market fornece linhas de produtos especializadas — cimentos ortopédicos, grampeadores cirúrgicos, implantes e instrumentais — com atendimento técnico e comercial em todo o Brasil, sediada em São Paulo.
+A C3 Surgical Market atende hospitais, clínicas e profissionais da saúde com um portfólio organizado por especialidade e atendimento consultivo. O site apresenta especificações técnicas, indicações de uso e canais de contato comercial.
 
-## Pages
+## Páginas principais
 
-- [Início](/): Apresentação da empresa, diferenciais, catálogo de produtos e canais de contato.
+- [Início](/): Apresentação da empresa, especialidades, produtos em destaque, diferenciais, FAQ e contato.
+- [Catálogo](/produtos): Lista completa de produtos com filtro por categoria e busca.
+- [Ortopedia](/especialidades/ortopedia): Cimentos ósseos e espaçadores.
+- [Artroscopia](/especialidades/artroscopia): Instrumentais para joelho, ombro e reparos.
+- [Cirurgia Geral / Bariátrica](/especialidades/cirurgia-geral): Grampeadores, energia ultrassônica e acessos laparoscópicos.
+- [Regeneração Óssea](/especialidades/regeneracao-ossea): Biomateriais e barreiras.
+- [Política de privacidade](/politica-de-privacidade): Tratamento de dados, cookies e contato.
+
+## Produtos
+
+- [easyUST Sistema Cirúrgico Ultrassônico](/produtos/easyust-sistema-ultrassonico)
+- [easyEndoT Grampeador Universal de Corte Linear](/produtos/easyendot-grampeador-universal)
+- [easyCS Grampeador Circular](/produtos/easycs-grampeador-circular)
+- [easyLC Grampeador Linear Cortante](/produtos/easylc-grampeador-linear-cortante)
+- [Trocater Articulado](/produtos/trocater-articulado)
+- [Broca Retrógrada](/produtos/broca-retrograda)
+- [Cânula de Silicone TracPort](/produtos/canula-silicone-tracport)
+- [Cânula Rosqueada TracPort](/produtos/canula-rosqueada-tracport)
+- [Passador de Dupla-Sutura EasyPass](/produtos/easypass-dupla-sutura)
+- [EasyPass Passador de Sutura para Joelho](/produtos/easypass-joelho)
+- [Passador de Sutura para Menisco EasyPass](/produtos/easypass-menisco)
+- [EasyPass Frog Passador de Sutura](/produtos/easypass-frog)
+- [EasyPass Multi-fire Passador de Sutura](/produtos/easypass-multifire)
+- [Cimentos Ortopédicos Subiton](/produtos/cimentos-ortopedicos-subiton)
+- [Espaçadores Subiton](/produtos/espacadores-subiton)
+- [AktiBone Substituto Ósseo Bioativo](/produtos/aktibone-substituto-osseo)
+- [NANOGEL Substituto Ósseo Injetável](/produtos/nanogel-substituto-osseo-injetavel)
+- [Betamix Gel Barreira de Adesão](/produtos/betamix-gel-barreira-adesao)
+
+## Contato
+
+- WhatsApp comercial: (11) 98510-9056
+- Telefone: (11) 3873-4623
+- E-mail: comercial@c3surgicalmarket.com.br
+- Endereço: Av. Prof. Alfonso Bovero, 1057 - Conj. 78, Perdizes, São Paulo/SP, CEP 05019-011

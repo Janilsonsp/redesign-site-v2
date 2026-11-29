@@ -1,107 +1,131 @@
-import { useState } from "react";
-import { Menu, X, Phone } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import logo from "@/assets/logo-c3-clean.png";
+import { useEffect, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
+import { ArrowUpRight, Mail, Menu, Phone, X } from "lucide-react";
+import Logo from "@/components/brand/Logo";
+import HoneycombPattern from "@/components/brand/HoneycombPattern";
+import { siteConfig, whatsappLink } from "@/config/site";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const location = useLocation();
 
-  const navLinks = [
-    { href: "#sobre", label: "SOBRE NÓS" },
-    { href: "#produtos", label: "PRODUTOS" },
-    { href: "#diferenciais", label: "DIFERENCIAIS" },
-    { href: "#contato", label: "CONTATO" },
-  ];
+  useEffect(() => {
+    const onScroll = () => setIsScrolled(window.scrollY > 16);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
-  const whatsappLink = "https://wa.me/5511985109056?text=Olá! Gostaria de mais informações sobre os produtos da C3 Surgical Market.";
+  useEffect(() => {
+    setIsMenuOpen(false);
+  }, [location.pathname, location.hash]);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-[hsl(210,60%,15%)]/95 backdrop-blur-md border-b border-white/5 overflow-hidden">
-      {/* Subtle Honeycomb Pattern Background */}
-      <div className="absolute inset-0 opacity-[0.08] pointer-events-none">
-        <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <pattern id="honeycomb" width="60" height="104" patternUnits="userSpaceOnUse">
-              <path d="M30,2 L55,16 L55,44 L30,58 L5,44 L5,16 Z" fill="none" stroke="hsl(45, 85%, 65%)" strokeWidth="1.5"/>
-              <path d="M60,30 L85,44 L85,72 L60,86 L35,72 L35,44 Z" fill="none" stroke="hsl(45, 85%, 65%)" strokeWidth="1.5"/>
-              <path d="M0,30 L25,44 L25,72 L0,86 L-25,72 L-25,44 Z" fill="none" stroke="hsl(45, 85%, 65%)" strokeWidth="1.5"/>
-              <path d="M30,58 L55,72 L55,100 L30,114 L5,100 L5,72 Z" fill="none" stroke="hsl(45, 85%, 65%)" strokeWidth="1.5"/>
-            </pattern>
-          </defs>
-          <rect width="100%" height="100%" fill="url(#honeycomb)" />
-        </svg>
+    <header
+      className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
+        isScrolled
+          ? "border-white/10 bg-navy-950/95 shadow-[0_12px_40px_-24px_rgba(0,0,0,0.8)] backdrop-blur-md"
+          : "border-white/5 bg-navy-950/90 backdrop-blur"
+      }`}
+    >
+      <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
+        <HoneycombPattern className="absolute inset-0 h-full w-full" opacity={0.07} />
       </div>
-      {/* Soft glow accent */}
-      <div className="absolute -top-20 left-1/4 w-96 h-40 bg-[hsl(45,85%,55%)]/10 blur-3xl pointer-events-none" aria-hidden="true" />
 
-      <div className="container mx-auto relative z-10">
-        <div className="flex items-center justify-between h-24 md:h-28">
-          {/* Logo */}
-          <a href="#" className="flex items-center relative group">
-            <img 
-              src={logo} 
-              alt="C3 Surgical Market" 
-              className="relative h-12 md:h-16 w-auto drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)] transition-transform group-hover:scale-105"
-            />
-          </a>
-
-          {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-8">
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="text-white/90 hover:text-[hsl(45,85%,55%)] transition-colors font-semibold text-base tracking-wide"
-              >
-                {link.label}
-              </a>
-            ))}
-          </nav>
-
-          {/* CTA Button */}
-          <div className="hidden md:flex items-center gap-4">
-            <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
-              <Button className="bg-[hsl(45,85%,55%)] hover:bg-[hsl(45,85%,45%)] text-[hsl(210,70%,20%)] font-bold transition-all gap-2 shadow-lg">
-                <Phone className="w-4 h-4" />
-                Fale Conosco
-              </Button>
+      <div className="relative z-10 hidden border-b border-white/5 md:block">
+        <div className="container-wide flex h-9 items-center justify-between text-[0.72rem] text-silver/80">
+          <div className="flex items-center gap-6">
+            <a
+              href={`tel:+${siteConfig.phone.number}`}
+              className="inline-flex items-center gap-2 transition-colors hover:text-white"
+            >
+              <Phone className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
+              {siteConfig.phone.display}
+            </a>
+            <a
+              href={`mailto:${siteConfig.email}`}
+              className="inline-flex items-center gap-2 transition-colors hover:text-white"
+            >
+              <Mail className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
+              {siteConfig.email}
             </a>
           </div>
+          <p className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-silver/60">
+            Atendimento consultivo para profissionais da saúde
+          </p>
+        </div>
+      </div>
 
-          {/* Mobile Menu Button */}
-          <button
-            className="md:hidden p-2 text-white"
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
-            aria-label="Toggle menu"
+      <div className="container-wide relative z-10 flex h-20 items-center justify-between md:h-[4.5rem]">
+        <Link to="/" className="flex items-center" aria-label="C3 Surgical Market — página inicial">
+          <Logo />
+        </Link>
+
+        <nav className="hidden items-center gap-7 lg:flex" aria-label="Navegação principal">
+          {siteConfig.nav.map((item) => (
+            <Link
+              key={item.href}
+              to={item.href}
+              className="text-sm font-medium text-white/80 transition-colors hover:text-gold"
+            >
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+
+        <div className="hidden items-center gap-3 md:flex">
+          <a
+            href={whatsappLink()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex h-10 items-center gap-2 rounded-md bg-gold px-4 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold/90"
           >
-            {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+            Solicitar orçamento
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </a>
         </div>
 
-        {/* Mobile Navigation */}
-        {isMenuOpen && (
-          <div className="md:hidden py-4 border-t border-white/20 animate-fade-in">
-            <nav className="flex flex-col gap-4">
-              {navLinks.map((link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  className="text-white/90 hover:text-[hsl(45,85%,55%)] transition-colors font-semibold py-2"
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  {link.label}
-                </a>
-              ))}
-              <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
-                <Button className="w-full bg-[hsl(45,85%,55%)] hover:bg-[hsl(45,85%,45%)] text-[hsl(210,70%,20%)] font-bold transition-all gap-2 mt-2">
-                  <Phone className="w-4 h-4" />
-                  Fale Conosco
-                </Button>
-              </a>
-            </nav>
-          </div>
-        )}
+        <button
+          type="button"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/10 text-white md:hidden"
+          onClick={() => setIsMenuOpen((open) => !open)}
+          aria-expanded={isMenuOpen}
+          aria-controls="mobile-menu"
+          aria-label={isMenuOpen ? "Fechar menu" : "Abrir menu"}
+        >
+          {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+        </button>
       </div>
+
+      {isMenuOpen && (
+        <div
+          id="mobile-menu"
+          className="relative z-10 border-t border-white/10 bg-navy-950 px-5 pb-6 pt-2 md:hidden"
+        >
+          <nav className="flex flex-col" aria-label="Navegação mobile">
+            {siteConfig.nav.map((item) => (
+              <Link
+                key={item.href}
+                to={item.href}
+                className="border-b border-white/5 py-3 text-sm font-medium text-white/80 transition-colors hover:text-gold"
+              >
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+          <a
+            href={whatsappLink()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 flex h-11 w-full items-center justify-center gap-2 rounded-md bg-gold text-sm font-semibold text-navy-950"
+          >
+            Solicitar orçamento
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </a>
+          <p className="mt-4 text-center text-xs text-silver/60">{siteConfig.whatsapp.display}</p>
+        </div>
+      )}
     </header>
   );
 };

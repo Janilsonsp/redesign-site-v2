@@ -1,134 +1,148 @@
-import { Phone, Mail, MapPin, MessageCircle, Instagram, Linkedin } from "lucide-react";
-import logo from "@/assets/logo.png";
+import { Link } from "react-router-dom";
+import { Instagram, Linkedin, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import Logo from "@/components/brand/Logo";
+import HoneycombPattern from "@/components/brand/HoneycombPattern";
 import { openConsentPreferences } from "@/lib/analytics";
+import { siteConfig, whatsappLink } from "@/config/site";
 
 const Footer = () => {
+  const year = new Date().getFullYear();
+
   return (
-    <footer className="bg-medical-dark text-primary-foreground">
-      <div className="container mx-auto py-12 md:py-16">
-        <div className="grid md:grid-cols-3 gap-12">
-          {/* Company Info */}
-          <div className="space-y-4">
-            <a href="#" className="inline-block">
-              <img
-                src={logo}
-                alt="C3 Surgical Market"
-                className="h-16 md:h-20 w-auto brightness-0 invert"
-              />
-            </a>
-            <p className="text-primary-foreground/70 text-sm leading-relaxed max-w-xs">
-              Especializada na comercialização de materiais cirúrgicos de alta tecnologia
-              para hospitais, clínicas e profissionais da saúde em todo o Brasil.
+    <footer className="relative overflow-hidden bg-navy-950 text-white">
+      <div className="absolute inset-0" aria-hidden="true">
+        <HoneycombPattern className="absolute inset-0 h-full w-full" opacity={0.05} />
+      </div>
+
+      <div className="container-wide relative z-10 py-14 md:py-20">
+        <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1.2fr]">
+          <div>
+            <Link to="/" aria-label="C3 Surgical Market — página inicial">
+              <Logo loading="lazy" className="h-10 md:h-12" />
+            </Link>
+            <p className="mt-5 max-w-sm text-sm leading-relaxed text-silver/65">
+              Instrumentais, implantes e biomateriais cirúrgicos para ortopedia,
+              artroscopia e cirurgia geral. Atendimento consultivo para hospitais,
+              clínicas e profissionais da saúde.
             </p>
-            <div className="flex gap-3 pt-2">
+            <div className="mt-6 flex gap-3">
               <a
-                href="https://www.instagram.com/c3surgicalmarket"
+                href={siteConfig.social.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Instagram"
-                className="w-9 h-9 rounded-lg bg-primary-foreground/10 hover:bg-primary-foreground/20 flex items-center justify-center transition-colors"
+                aria-label="Instagram da C3 Surgical Market"
+                className="flex h-9 w-9 items-center justify-center rounded-md border border-white/10 text-silver/70 transition-colors hover:border-gold/50 hover:text-gold"
               >
-                <Instagram className="w-4 h-4" />
+                <Instagram className="h-4 w-4" />
               </a>
               <a
-                href="https://www.linkedin.com/company/c3-surgical-market/"
+                href={siteConfig.social.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="LinkedIn"
-                className="w-9 h-9 rounded-lg bg-primary-foreground/10 hover:bg-primary-foreground/20 flex items-center justify-center transition-colors"
+                aria-label="LinkedIn da C3 Surgical Market"
+                className="flex h-9 w-9 items-center justify-center rounded-md border border-white/10 text-silver/70 transition-colors hover:border-gold/50 hover:text-gold"
               >
-                <Linkedin className="w-4 h-4" />
+                <Linkedin className="h-4 w-4" />
               </a>
             </div>
           </div>
 
-          {/* Quick Links */}
-          <div className="space-y-4">
-            <h4 className="font-semibold text-lg">Navegação</h4>
-            <nav className="flex flex-col gap-2">
-              <a href="#sobre" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm">
-                Sobre a Empresa
-              </a>
-              <a href="#produtos" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm">
-                Produtos
-              </a>
-              <a href="#diferenciais" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm">
+          <div>
+            <p className="font-mono text-[0.68rem] uppercase tracking-[0.16em] text-gold">
+              Navegação
+            </p>
+            <nav className="mt-5 flex flex-col gap-3 text-sm text-silver/70" aria-label="Rodapé">
+              <Link to="/#sobre" className="transition-colors hover:text-white">
+                Sobre a empresa
+              </Link>
+              <Link to="/produtos" className="transition-colors hover:text-white">
+                Catálogo de produtos
+              </Link>
+              <Link to="/#especialidades" className="transition-colors hover:text-white">
+                Especialidades
+              </Link>
+              <Link to="/#diferenciais" className="transition-colors hover:text-white">
                 Diferenciais
-              </a>
-              <a href="#contato" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm">
-                Contato
-              </a>
-              <a href="/sitemap.xml" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm">
-                Sitemap.xml
-              </a>
-              <a href="/robots.txt" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm">
-                Robots.txt
-              </a>
+              </Link>
+              <Link to="/#orcamento" className="transition-colors hover:text-white">
+                Solicitar orçamento
+              </Link>
+              <Link to="/politica-de-privacidade" className="transition-colors hover:text-white">
+                Política de privacidade
+              </Link>
             </nav>
           </div>
 
-          {/* Contact */}
-          <div className="space-y-4">
-            <h4 className="font-semibold text-lg">Contato</h4>
-            <div className="space-y-3">
+          <div>
+            <p className="font-mono text-[0.68rem] uppercase tracking-[0.16em] text-gold">
+              Contato
+            </p>
+            <div className="mt-5 space-y-4 text-sm text-silver/70">
               <a
-                href="tel:+551138734623"
-                className="flex items-center gap-3 text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm"
-              >
-                <Phone className="w-4 h-4" />
-                (11) 3873-4623 — Fixo
-              </a>
-              <a
-                href="https://wa.me/5511985109056"
+                href={whatsappLink()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm"
+                className="flex items-start gap-3 transition-colors hover:text-white"
               >
-                <MessageCircle className="w-4 h-4" />
-                (11) 98510-9056 — WhatsApp
+                <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+                <span>
+                  {siteConfig.whatsapp.display}
+                  <span className="block text-xs text-silver/45">WhatsApp comercial</span>
+                </span>
               </a>
               <a
-                href="mailto:comercial@c3surgicalmarket.com.br"
-                className="flex items-center gap-3 text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm"
+                href={`tel:+${siteConfig.phone.number}`}
+                className="flex items-start gap-3 transition-colors hover:text-white"
               >
-                <Mail className="w-4 h-4" />
-                comercial@c3surgicalmarket.com.br
-              </a>
-              <div className="flex items-start gap-3 text-primary-foreground/70 text-sm">
-                <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
                 <span>
-                  Av. Prof. Alfonso Bovero, 1057 – Conj. 78<br />
-                  Pompeia – São Paulo/SP – 05019-011
+                  {siteConfig.phone.display}
+                  <span className="block text-xs text-silver/45">Telefone fixo</span>
+                </span>
+              </a>
+              <a
+                href={`mailto:${siteConfig.email}`}
+                className="flex items-start gap-3 transition-colors hover:text-white"
+              >
+                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+                <span className="break-all">{siteConfig.email}</span>
+              </a>
+              <div className="flex items-start gap-3">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+                <span>
+                  {siteConfig.address.street}
+                  <br />
+                  {siteConfig.address.district} — {siteConfig.address.city}/{siteConfig.address.state}
+                  <br />
+                  CEP {siteConfig.address.zip}
                 </span>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Bottom Bar */}
-        <div className="border-t border-primary-foreground/10 mt-12 pt-8">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/60">
-            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
-              <p>© 2026 C3 Surgical Market. Todos os direitos reservados.</p>
-              <button
-                type="button"
-                onClick={openConsentPreferences}
-                className="hover:text-primary-foreground transition-colors underline-offset-4 hover:underline"
-              >
-                Preferências de cookies
-              </button>
-            </div>
-            <a
-              href="https://wa.me/5511966420960"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-primary-foreground transition-colors"
+        <div className="mt-12 flex flex-col gap-4 border-t border-white/10 pt-8 text-xs text-silver/50 md:flex-row md:items-center md:justify-between">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <p>© {year} C3 Surgical Market. Todos os direitos reservados.</p>
+            <button
+              type="button"
+              onClick={openConsentPreferences}
+              className="underline-offset-4 transition-colors hover:text-white hover:underline"
             >
-              Desenvolvido por JDWebStudio | WhatsApp: (11) 96642-0960
-            </a>
+              Preferências de cookies
+            </button>
           </div>
+          <a
+            href={`https://wa.me/${siteConfig.developer.whatsapp}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-white"
+          >
+            Desenvolvido por {siteConfig.developer.name} | WhatsApp: {siteConfig.developer.display}
+          </a>
         </div>
       </div>
+
     </footer>
   );
 };

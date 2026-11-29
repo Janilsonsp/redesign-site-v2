@@ -1,34 +1,35 @@
-import { Helmet } from "react-helmet-async";
-import Header from "@/components/Header";
+import Seo from "@/components/Seo";
 import HeroSection from "@/components/HeroSection";
+import SpecialtiesSection from "@/components/SpecialtiesSection";
+import FeaturedProducts from "@/components/FeaturedProducts";
+import ProcessSection from "@/components/ProcessSection";
 import AboutSection from "@/components/AboutSection";
-import ProductsSection from "@/components/ProductsSection";
 import DifferentialsSection from "@/components/DifferentialsSection";
-import CTASection from "@/components/CTASection";
+import FAQSection from "@/components/FAQSection";
+import { faqItems } from "@/data/faq";
+import QuoteSection from "@/components/QuoteSection";
 import ContactSection from "@/components/ContactSection";
-import Footer from "@/components/Footer";
-import WhatsAppFloat from "@/components/WhatsAppFloat";
+import { faqJsonLd } from "@/lib/seo";
 
-const Index = () => {
-  return (
-    <div className="min-h-screen">
-      <Helmet>
-        <link rel="canonical" href="https://c3surgicalmarket.com.br/" />
-        <meta property="og:url" content="https://c3surgicalmarket.com.br/" />
-      </Helmet>
-      <Header />
-      <main>
-        <HeroSection />
-        <AboutSection />
-        <ProductsSection />
-        <DifferentialsSection />
-        <CTASection />
-        <ContactSection />
-      </main>
-      <Footer />
-      <WhatsAppFloat />
-    </div>
-  );
-};
+const Index = () => (
+  <>
+    <Seo
+      title="C3 Surgical Market | Instrumentais e implantes cirúrgicos"
+      description="Instrumentais, implantes e biomateriais cirúrgicos para ortopedia, artroscopia e cirurgia geral. Atendimento consultivo e orçamento pelo WhatsApp."
+      path="/"
+      preloadImage="/images/products/easyus-ultrassonico-1200.webp"
+      jsonLd={faqJsonLd(faqItems)}
+    />
+    <HeroSection />
+    <SpecialtiesSection />
+    <FeaturedProducts />
+    <ProcessSection />
+    <AboutSection />
+    <DifferentialsSection />
+    <FAQSection />
+    <QuoteSection />
+    <ContactSection />
+  </>
+);
 
 export default Index;

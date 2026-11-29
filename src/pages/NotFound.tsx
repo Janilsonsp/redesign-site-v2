@@ -1,42 +1,54 @@
-import { useLocation } from "react-router-dom";
-import { useEffect } from "react";
-import { Helmet } from "react-helmet-async";
+import { Link } from "react-router-dom";
+import { ArrowRight, MessageCircle } from "lucide-react";
+import Seo from "@/components/Seo";
+import { whatsappLink } from "@/config/site";
 
-const NotFound = () => {
-  const location = useLocation();
+const NotFound = () => (
+  <>
+    <Seo
+      title="Página não encontrada | C3 Surgical Market"
+      description="A página que você procura não existe ou foi movida."
+      path="/404"
+      noindex
+    />
 
-  useEffect(() => {
-    console.error("404 Error: User attempted to access non-existent route:", location.pathname);
-  }, [location.pathname]);
-
-  return (
-    <>
-      <Helmet>
-        <title>Página Não Encontrada | C3 Surgical Market</title>
-        <meta
-          name="description"
-          content="A página que você procura não existe ou foi movida. Volte para a página inicial da C3 Surgical Market."
-        />
-        <meta name="robots" content="noindex, follow" />
-        <meta property="og:title" content="Página Não Encontrada | C3 Surgical Market" />
-        <meta
-          property="og:description"
-          content="A página que você procura não existe ou foi movida."
-        />
-        <meta property="og:url" content="https://c3surgicalmarket.com.br/404" />
-        <link rel="canonical" href="https://c3surgicalmarket.com.br/404" />
-      </Helmet>
-      <div className="flex min-h-screen items-center justify-center bg-muted">
-        <div className="text-center">
-          <h1 className="mb-4 text-4xl font-bold">404</h1>
-          <p className="mb-4 text-xl text-foreground">Oops! Página não encontrada</p>
-          <a href="/" className="text-primary underline hover:text-primary/90">
-            Voltar para o início
+    <section className="bg-paper pt-24 md:pt-32">
+      <div className="container-wide flex min-h-[60vh] flex-col items-center justify-center py-20 text-center">
+        <p className="font-mono text-sm uppercase tracking-[0.2em] text-gold">Erro 404</p>
+        <h1 className="mt-4 text-4xl font-semibold text-foreground md:text-5xl">
+          Página não encontrada.
+        </h1>
+        <p className="mt-4 max-w-lg text-base leading-relaxed text-muted-foreground">
+          O endereço pode ter sido alterado ou o conteúdo não está mais disponível.
+          Você pode voltar ao início ou explorar o catálogo de produtos.
+        </p>
+        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <Link
+            to="/"
+            className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-navy-950 px-5 text-sm font-semibold text-white transition-colors hover:bg-navy-800"
+          >
+            Voltar ao início
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+          <Link
+            to="/produtos"
+            className="inline-flex h-11 items-center justify-center gap-2 rounded-md border border-border bg-white px-5 text-sm font-semibold text-foreground transition-colors hover:border-gold/50"
+          >
+            Ver produtos
+          </Link>
+          <a
+            href={whatsappLink()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-[#25D366] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#20BA5A]"
+          >
+            <MessageCircle className="h-4 w-4" fill="currentColor" strokeWidth={0} aria-hidden="true" />
+            WhatsApp
           </a>
         </div>
       </div>
-    </>
-  );
-};
+    </section>
+  </>
+);
 
 export default NotFound;
