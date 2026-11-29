@@ -120,7 +120,7 @@ const Products = () => {
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
                 placeholder="Buscar por produto ou aplicação"
-                className="h-10 w-full rounded-md border border-border bg-white pl-9 pr-3 text-sm text-foreground outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-primary focus:ring-2 focus:ring-primary/15"
+                className="h-10 w-full rounded-md border border-border bg-white pl-9 pr-3 text-base text-foreground sm:text-sm outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-primary focus:ring-2 focus:ring-primary/15"
               />
             </label>
           </div>

@@ -103,7 +103,16 @@ const TechnicalSheetDialog = ({
         0,
         window.innerHeight - (viewport.height + viewport.offsetTop),
       );
-      setMobileViewport({ height: viewport.height, bottomInset });
+      setMobileViewport((current) => {
+        if (
+          current &&
+          current.height === viewport.height &&
+          current.bottomInset === bottomInset
+        ) {
+          return current;
+        }
+        return { height: viewport.height, bottomInset };
+      });
     };
 
     update();
@@ -122,10 +131,6 @@ const TechnicalSheetDialog = ({
       timers.forEach((timer) => window.clearTimeout(timer));
     };
   }, [open]);
-
-  const handleInputFocus = () => {
-    window.setTimeout(() => window.dispatchEvent(new Event("resize")), 300);
-  };
 
   const ask = (text: string) => {
     if (!knowledge) return;
@@ -281,11 +286,10 @@ const TechnicalSheetDialog = ({
               id={`question-${product.slug}`}
               value={question}
               onChange={(event) => setQuestion(event.target.value)}
-              onFocus={handleInputFocus}
               placeholder="Digite sua pergunta sobre o produto"
               autoComplete="off"
               enterKeyHint="send"
-              className="h-11 min-w-0 flex-1 rounded-md border border-border bg-white px-3 text-sm text-foreground outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-primary focus:ring-2 focus:ring-primary/15"
+              className="h-11 min-w-0 flex-1 rounded-md border border-border bg-white px-3 text-base text-foreground outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-primary focus:ring-2 focus:ring-primary/15"
             />
             <button
               type="submit"

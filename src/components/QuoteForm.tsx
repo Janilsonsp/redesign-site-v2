@@ -96,7 +96,7 @@ const QuoteForm = ({ defaultProduct = "", compact = false, className }: QuoteFor
   };
 
   const inputClass =
-    "h-11 w-full rounded-md border border-border bg-white px-3 text-sm text-foreground outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-primary focus:ring-2 focus:ring-primary/15";
+    "h-11 w-full rounded-md border border-border bg-white px-3 text-base text-foreground sm:text-sm outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-primary focus:ring-2 focus:ring-primary/15";
   const labelClass = "mb-1.5 block text-xs font-semibold text-foreground";
 
   return (
@@ -208,7 +208,7 @@ const QuoteForm = ({ defaultProduct = "", compact = false, className }: QuoteFor
           value={message}
           onChange={(event) => setMessage(event.target.value)}
           rows={compact ? 3 : 4}
-          className="w-full rounded-md border border-border bg-white px-3 py-2.5 text-sm text-foreground outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-primary focus:ring-2 focus:ring-primary/15"
+          className="w-full rounded-md border border-border bg-white px-3 py-2.5 text-base text-foreground sm:text-sm outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-primary focus:ring-2 focus:ring-primary/15"
           placeholder="Conte o procedimento, a quantidade ou a dúvida técnica."
         />
       </div>
