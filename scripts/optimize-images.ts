@@ -30,6 +30,12 @@ const productSources: Record<string, string> = {
   betamix: "src/assets/products/betamix.png",
 };
 
+const medicalSources: Record<string, string> = {
+  "surgical-team": "src/assets/medical/surgical-team.jpg",
+  "surgical-procedure": "src/assets/medical/surgical-procedure.jpg",
+  "operating-room": "src/assets/medical/operating-room.jpg",
+};
+
 const widths = [400, 800, 1200];
 
 function ensure(path: string) {
@@ -67,6 +73,29 @@ async function optimizeProducts() {
   }
 }
 
+async function optimizeMedical() {
+  ensure(resolve(root, "public/images/medical"));
+
+  for (const [key, source] of Object.entries(medicalSources)) {
+    const input = resolve(root, source);
+    if (!existsSync(input)) {
+      console.warn(`[skip] missing ${source}`);
+      continue;
+    }
+
+    for (const width of [800, 1600]) {
+      const output = resolve(root, `public/images/medical/${key}-${width}.webp`);
+      await sharp(input)
+        .rotate()
+        .resize({ width, withoutEnlargement: true })
+        .webp({ quality: 80, effort: 5 })
+        .toFile(output);
+    }
+
+    console.log(`[medical] ${key}`);
+  }
+}
+
 async function optimizeBrand() {
   ensure(resolve(root, "public/brand"));
 
@@ -101,5 +130,6 @@ async function optimizeBrand() {
 }
 
 await optimizeProducts();
+await optimizeMedical();
 await optimizeBrand();
 console.log("Done.");

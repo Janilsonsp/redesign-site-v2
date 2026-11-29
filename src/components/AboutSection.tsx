@@ -65,8 +65,23 @@ const AboutSection = () => (
           </div>
         </div>
 
-        <div className="grid gap-x-8 gap-y-6 sm:grid-cols-2">
-          {features.map((feature, index) => (
+        <div className="space-y-6">
+          <div className="relative overflow-hidden rounded-md border border-border bg-navy-950">
+            <img
+              src="/images/medical/operating-room-1600.webp"
+              alt="Imagem ilustrativa de centro cirúrgico"
+              loading="lazy"
+              decoding="async"
+              className="h-56 w-full object-cover md:h-64"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-navy-950/10 to-transparent" />
+            <p className="absolute bottom-3 left-4 font-mono text-[0.58rem] uppercase tracking-[0.12em] text-white/70">
+              Imagem ilustrativa de centro cirúrgico
+            </p>
+          </div>
+
+          <div className="grid gap-x-8 gap-y-6 sm:grid-cols-2">
+            {features.map((feature, index) => (
             <div key={feature.title} className="border-t border-border pt-5">
               <p className="font-mono text-[0.6rem] uppercase tracking-[0.16em] text-gold">
                 0{index + 1}
@@ -76,7 +91,8 @@ const AboutSection = () => (
                 {feature.description}
               </p>
             </div>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
 

@@ -14,9 +14,19 @@ const HeroSection = () => {
   const mainImage = easyendo.images[0];
 
   return (
-    <section className="relative overflow-hidden border-b border-border bg-paper pt-28 md:pt-36">
+    <section className="relative overflow-hidden border-b border-white/10 bg-navy-950 pt-28 text-white md:pt-36">
       <div className="absolute inset-0" aria-hidden="true">
-        <HoneycombPattern className="absolute inset-y-0 right-0 h-full w-full" opacity={0.04} />
+        <img
+          src="/images/medical/surgical-team-1600.webp"
+          alt=""
+          aria-hidden="true"
+          loading="eager"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover opacity-45"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/95 to-navy-950/40" />
+        <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-transparent to-navy-950/35" />
+        <HoneycombPattern className="absolute inset-y-0 right-0 h-full w-full" opacity={0.1} />
         <div className="absolute bottom-0 left-0 h-px w-full bg-gradient-to-r from-transparent via-gold/30 to-transparent" />
       </div>
 
@@ -24,16 +34,16 @@ const HeroSection = () => {
         <div className="max-w-2xl">
           <div className="mb-6 flex items-center gap-3">
             <span className="h-px w-10 bg-gold" aria-hidden="true" />
-            <p className="font-mono text-[0.68rem] font-medium uppercase tracking-[0.18em] text-primary">
+            <p className="font-mono text-[0.68rem] font-medium uppercase tracking-[0.18em] text-gold">
               Tecnologia Cirúrgica de Alta Performance
             </p>
           </div>
 
-          <h1 className="text-balance text-5xl font-semibold leading-[0.98] text-foreground md:text-6xl lg:text-7xl">
-            Precisão que <span className="text-primary">transforma</span> cada cirurgia.
+          <h1 className="text-balance text-5xl font-semibold leading-[0.98] text-white md:text-6xl lg:text-7xl">
+            Precisão que <span className="text-gold">transforma</span> cada cirurgia.
           </h1>
 
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
+          <p className="mt-6 max-w-xl text-base leading-relaxed text-silver/70 md:text-lg">
             Distribuímos soluções cirúrgicas de ponta para hospitais, clínicas e
             profissionais que não aceitam menos do que excelência em cada procedimento.
           </p>
@@ -43,36 +53,36 @@ const HeroSection = () => {
               href={whatsappLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-navy-950 px-6 text-sm font-semibold text-white transition-colors hover:bg-navy-800"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-gold px-6 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold/90"
             >
               Fale com um especialista
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <Link
               to="/produtos"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-md border border-border bg-white px-6 text-sm font-semibold text-foreground transition-colors hover:border-gold/50 hover:bg-paper"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-md border border-white/15 bg-white/5 px-6 text-sm font-semibold text-white transition-colors hover:border-white/30 hover:bg-white/10"
             >
               Explorar catálogo
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
 
-          <div className="mt-10 grid gap-4 border-t border-border pt-6 sm:grid-cols-3">
+          <div className="mt-10 grid gap-4 border-t border-white/10 pt-6 sm:grid-cols-3">
             <div className="flex items-start gap-2.5">
               <span className="font-mono text-[0.6rem] leading-5 text-gold">01</span>
-              <p className="font-mono text-[0.65rem] uppercase leading-5 tracking-[0.12em] text-muted-foreground">
+              <p className="font-mono text-[0.65rem] uppercase leading-5 tracking-[0.12em] text-silver/60">
                 Atendimento nacional
               </p>
             </div>
             <div className="flex items-start gap-2.5">
               <span className="font-mono text-[0.6rem] leading-5 text-gold">02</span>
-              <p className="font-mono text-[0.65rem] uppercase leading-5 tracking-[0.12em] text-muted-foreground">
+              <p className="font-mono text-[0.65rem] uppercase leading-5 tracking-[0.12em] text-silver/60">
                 Atendimento consultivo
               </p>
             </div>
             <div className="flex items-start gap-2.5">
               <span className="font-mono text-[0.6rem] leading-5 text-gold">03</span>
-              <p className="font-mono text-[0.65rem] uppercase leading-5 tracking-[0.12em] text-muted-foreground">
+              <p className="font-mono text-[0.65rem] uppercase leading-5 tracking-[0.12em] text-silver/60">
                 Suporte técnico especializado
               </p>
             </div>
@@ -175,6 +185,10 @@ const HeroSection = () => {
               );
             })}
           </div>
+
+          <p className="mt-3 text-right font-mono text-[0.58rem] uppercase tracking-[0.12em] text-silver/40">
+            Imagem ilustrativa de ambiente cirúrgico
+          </p>
         </div>
       </div>
     </section>

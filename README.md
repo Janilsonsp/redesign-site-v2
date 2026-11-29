@@ -55,6 +55,7 @@ As imagens de produto são geradas a partir dos arquivos em `src/assets/products
 - Cards usam fundo branco e `mix-blend-mode: multiply` para padronizar o fundo dos catálogos.
 - O logo otimizado fica em `public/brand/logo-c3.png`.
 - O OG image fica em `public/og-image.jpg` (1200×630).
+- Fotografias de ambiente cirúrgico: `src/assets/medical` → `public/images/medical` (Unsplash License), sempre com legenda de imagem ilustrativa.
 
 Os PDFs de catálogo não são publicados no site. Eles servem apenas como referência interna de conteúdo e imagens.
 

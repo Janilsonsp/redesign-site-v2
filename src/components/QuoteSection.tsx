@@ -7,8 +7,14 @@ import { siteConfig, whatsappLink } from "@/config/site";
 const QuoteSection = () => (
   <section id="orcamento" className="relative overflow-hidden bg-navy-950 py-20 text-white md:py-28">
     <div className="absolute inset-0" aria-hidden="true">
-      <HoneycombPattern className="absolute inset-0 h-full w-full" opacity={0.06} />
-      <div className="absolute inset-0 grid-lines opacity-40" />
+      <img
+        src="/images/medical/surgical-procedure-1600.webp"
+        alt=""
+        className="absolute inset-0 h-full w-full object-cover opacity-30"
+      />
+      <div className="absolute inset-0 bg-navy-950/85" />
+      <HoneycombPattern className="absolute inset-0 h-full w-full" opacity={0.08} />
+      <div className="absolute inset-0 grid-lines opacity-30" />
     </div>
 
     <div className="container-wide relative z-10 grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">

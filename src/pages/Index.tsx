@@ -13,7 +13,7 @@ const Index = () => (
       title="C3 Surgical Market | Equipamentos Médicos e Cirúrgicos"
       description="C3 Surgical Market - Equipamentos médicos e cirúrgicos de alta tecnologia para hospitais, clínicas e centros cirúrgicos. Ortopedia, artroscopia e cirurgia geral."
       path="/"
-      preloadImage="/images/products/easyus-tesoura-1200.webp"
+      preloadImage="/images/products/easyendo-grampeador-1200.webp"
     />
     <HeroSection />
     <AboutSection />
