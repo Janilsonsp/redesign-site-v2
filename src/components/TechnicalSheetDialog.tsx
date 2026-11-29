@@ -35,6 +35,7 @@ const TechnicalSheetDialog = ({
   const knowledge = getProductKnowledge(product.slug);
   const [question, setQuestion] = useState("");
   const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const [mobileViewport, setMobileViewport] = useState<{ height: number; bottomInset: number } | null>(null);
   const bodyRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -82,6 +83,50 @@ const TechnicalSheetDialog = ({
     body.scrollTo({ top: body.scrollHeight, behavior: "smooth" });
   }, [messages, open]);
 
+  useEffect(() => {
+    if (!open || typeof window === "undefined") return;
+
+    const media = window.matchMedia("(max-width: 639px)");
+    const update = () => {
+      if (!media.matches) {
+        setMobileViewport(null);
+        return;
+      }
+
+      const viewport = window.visualViewport;
+      if (!viewport) {
+        setMobileViewport({ height: window.innerHeight, bottomInset: 0 });
+        return;
+      }
+
+      const bottomInset = Math.max(
+        0,
+        window.innerHeight - (viewport.height + viewport.offsetTop),
+      );
+      setMobileViewport({ height: viewport.height, bottomInset });
+    };
+
+    update();
+    const viewport = window.visualViewport;
+    viewport?.addEventListener("resize", update);
+    viewport?.addEventListener("scroll", update);
+    window.addEventListener("resize", update);
+    media.addEventListener("change", update);
+    const timers = [100, 300, 600].map((ms) => window.setTimeout(update, ms));
+
+    return () => {
+      viewport?.removeEventListener("resize", update);
+      viewport?.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+      media.removeEventListener("change", update);
+      timers.forEach((timer) => window.clearTimeout(timer));
+    };
+  }, [open]);
+
+  const handleInputFocus = () => {
+    window.setTimeout(() => window.dispatchEvent(new Event("resize")), 300);
+  };
+
   const ask = (text: string) => {
     if (!knowledge) return;
 
@@ -117,9 +162,13 @@ const TechnicalSheetDialog = ({
     return null;
   }
 
+  const mobileDialogStyle = mobileViewport
+    ? { maxHeight: `${mobileViewport.height}px`, bottom: `${mobileViewport.bottomInset}px` }
+    : undefined;
+
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="fixed bottom-0 left-0 right-0 top-auto z-[90] flex max-h-[100dvh] w-full translate-x-0 translate-y-0 flex-col gap-0 overflow-hidden rounded-t-lg p-0 sm:bottom-auto sm:left-1/2 sm:right-auto sm:top-1/2 sm:max-h-[92vh] sm:w-[calc(100%-1.5rem)] sm:max-w-3xl sm:-translate-x-1/2 sm:-translate-y-1/2 sm:rounded-lg">
+      <DialogContent style={mobileDialogStyle} className="fixed bottom-0 left-0 right-0 top-auto z-[90] flex max-h-[100dvh] w-full translate-x-0 translate-y-0 flex-col gap-0 overflow-hidden rounded-t-lg p-0 sm:bottom-auto sm:left-1/2 sm:right-auto sm:top-1/2 sm:max-h-[92vh] sm:w-[calc(100%-1.5rem)] sm:max-w-3xl sm:-translate-x-1/2 sm:-translate-y-1/2 sm:rounded-lg">
         <DialogHeader className="shrink-0 border-b border-border bg-paper px-6 pb-5 pr-12 pt-[calc(1.25rem+env(safe-area-inset-top))] sm:py-5 sm:pt-5">
           <p className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-gold">
             Ficha técnica
@@ -232,6 +281,7 @@ const TechnicalSheetDialog = ({
               id={`question-${product.slug}`}
               value={question}
               onChange={(event) => setQuestion(event.target.value)}
+              onFocus={handleInputFocus}
               placeholder="Digite sua pergunta sobre o produto"
               autoComplete="off"
               enterKeyHint="send"
