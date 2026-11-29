@@ -80,7 +80,7 @@ const TechnicalSheetDialog = ({
     if (!open) return;
     const body = bodyRef.current;
     if (!body) return;
-    body.scrollTo({ top: body.scrollHeight, behavior: "smooth" });
+    body.scrollTop = body.scrollHeight;
   }, [messages, open]);
 
   useEffect(() => {
@@ -154,13 +154,12 @@ const TechnicalSheetDialog = ({
       intent: answer.intent,
       question_length: trimmed.length,
     });
-
-    window.setTimeout(() => inputRef.current?.focus({ preventScroll: true }), 0);
   };
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     ask(question);
+    inputRef.current?.focus({ preventScroll: true });
   };
 
   if (!knowledge) {
@@ -238,9 +237,9 @@ const TechnicalSheetDialog = ({
                   <div
                     key={`${message.role}-${index}`}
                     className={cn(
-                      "max-w-[92%] rounded-md px-4 py-3 text-sm leading-relaxed",
+                      "max-w-[92%] rounded-md px-4 py-3 text-base leading-relaxed",
                       message.role === "user"
-                        ? "ml-auto bg-navy-950 text-white"
+                        ? "ml-auto bg-navy-800 font-medium text-white"
                         : "bg-paper text-foreground",
                     )}
                   >
