@@ -96,6 +96,16 @@ VITE_GA_MEASUREMENT_ID=G-DQZGDR3459
 
 Com `VITE_ALLOW_INDEXING=false`, o build gera `robots.txt` com `Disallow: /` e as páginas recebem `noindex`, evitando que o preview apareça no Google.
 
+## Ficha técnica e assistente
+
+- Os resumos, perguntas de referência e prompts individuais ficam em `src/data/productKnowledge.ts`.
+- O botão **Mostrar ficha técnica** abre um painel com o resumo do produto e um campo de perguntas.
+- O assistente é local e determinístico: responde somente com os fatos cadastrados para cada produto e não inventa dados.
+- Perguntas fora da base, comerciais, regulatórias ou de conduta clínica são encaminhadas ao atendimento técnico pelo WhatsApp.
+- Os prompts estão prontos para uso com uma API de IA, mas nenhuma API externa de IA está conectada no momento.
+- As fichas foram resumidas a partir dos catálogos PDF fornecidos e das informações do catálogo C3. Os PDFs não são publicados no site.
+- Registros regulatórios e certificações não são respondidos pelo assistente; esses temas são direcionados ao atendimento.
+
 ## Formulário e contato
 
 O site não possui backend de formulário. O formulário de orçamento monta uma mensagem estruturada e abre o WhatsApp comercial `(11) 98510-9056`.

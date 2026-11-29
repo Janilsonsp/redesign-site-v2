@@ -1,10 +1,11 @@
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowUpRight, Check, Maximize2, MessageCircle, X } from "lucide-react";
+import { ArrowUpRight, Check, FileText, Maximize2, MessageCircle, X } from "lucide-react";
 import Seo from "@/components/Seo";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ProductCard from "@/components/ProductCard";
 import QuoteForm from "@/components/QuoteForm";
+const TechnicalSheetDialog = lazy(() => import("@/components/TechnicalSheetDialog"));
 import NotFound from "@/pages/NotFound";
 import {
   getCategoryById,
@@ -13,17 +14,19 @@ import {
 } from "@/data/products";
 import { breadcrumbJsonLd, productJsonLd } from "@/lib/seo";
 import { trackProductView } from "@/lib/analytics";
-import { productWhatsappLink, siteConfig, whatsappLink } from "@/config/site";
+import { productWhatsappLink, siteConfig } from "@/config/site";
 
 const ProductDetail = () => {
   const { slug = "" } = useParams();
   const product = getProduct(slug);
   const [selectedImage, setSelectedImage] = useState(0);
   const [lightboxOpen, setLightboxOpen] = useState(false);
+  const [sheetOpen, setSheetOpen] = useState(false);
 
   useEffect(() => {
     setSelectedImage(0);
     setLightboxOpen(false);
+    setSheetOpen(false);
   }, [slug]);
 
   useEffect(() => {
@@ -184,17 +187,14 @@ const ProductDetail = () => {
                   <MessageCircle className="h-4 w-4" fill="currentColor" strokeWidth={0} aria-hidden="true" />
                   Solicitar orçamento
                 </a>
-                <a
-                  href={whatsappLink(
-                    `Olá! Gostaria de solicitar a ficha técnica do produto: ${product.name}.`,
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  type="button"
+                  onClick={() => setSheetOpen(true)}
                   className="inline-flex h-12 items-center justify-center gap-2 rounded-md border border-border bg-white px-5 text-sm font-semibold text-foreground transition-colors hover:border-gold/50 hover:bg-paper"
                 >
-                  Solicitar ficha técnica
-                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                </a>
+                  <FileText className="h-4 w-4" aria-hidden="true" />
+                  Mostrar ficha técnica
+                </button>
               </div>
 
               <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
@@ -290,6 +290,12 @@ const ProductDetail = () => {
             </div>
           </div>
         </section>
+      )}
+
+      {sheetOpen && (
+        <Suspense fallback={null}>
+          <TechnicalSheetDialog product={product} open={sheetOpen} onOpenChange={setSheetOpen} />
+        </Suspense>
       )}
 
       {lightboxOpen && (
