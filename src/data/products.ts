@@ -25,11 +25,18 @@ export interface Product extends CatalogProduct {
 }
 
 const WIDTHS = [400, 800, 1200];
+const ASSET_VERSION = "20261130";
+
+function productImageUrl(path: string) {
+  return `${path}?v=${ASSET_VERSION}`;
+}
 
 function buildImage(key: string, alt: string): ProductImage {
   return {
-    src: `/images/products/${key}-1200.webp`,
-    srcSet: WIDTHS.map((width) => `/images/products/${key}-${width}.webp ${width}w`).join(", "),
+    src: productImageUrl(`/images/products/${key}-1200.webp`),
+    srcSet: WIDTHS.map(
+      (width) => `${productImageUrl(`/images/products/${key}-${width}.webp`)} ${width}w`,
+    ).join(", "),
     alt,
     width: 1200,
     height: 900,

@@ -52,7 +52,7 @@ describe("catálogo", () => {
     for (const product of products) {
       expect(product.images.length).toBe(product.imageKeys.length);
       for (const image of product.images) {
-        expect(image.src).toMatch(/^\/images\/products\/.+\.webp$/);
+        expect(image.src).toMatch(/^\/images\/products\/.+\.webp(\?v=.+)?$/);
         expect(image.srcSet).toContain("400w");
         expect(image.alt.length).toBeGreaterThan(0);
       }

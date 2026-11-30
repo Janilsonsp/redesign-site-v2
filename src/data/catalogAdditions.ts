@@ -208,7 +208,7 @@ export const additionalCatalogProducts: CatalogProduct[] = [
     ],
     video: {
       src: "/video/rapidlink-meniscal-repair.mp4",
-      poster: "/images/products/rapidlink-sistema-reparo-meniscal-1200.webp",
+      poster: "/images/products/rapidlink-sistema-reparo-meniscal-1200.webp?v=20261130",
       title: "RapidLink® — Sistema de Reparo Meniscal All-Inside",
       description:
         "Vídeo demonstrativo do sistema RapidLink para reparo meniscal all-inside.",
