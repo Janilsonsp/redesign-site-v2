@@ -208,7 +208,7 @@ export const additionalCatalogProducts: CatalogProduct[] = [
     ],
     video: {
       src: "/video/rapidlink-meniscal-repair.mp4",
-      poster: "/images/products/rapidlink-sistema-reparo-meniscal-1200.webp?v=20261130d",
+      poster: "/images/products/rapidlink-sistema-reparo-meniscal-1200.webp?v=20261130e",
       title: "RapidLink® — Sistema de Reparo Meniscal All-Inside",
       description:
         "Vídeo demonstrativo do sistema RapidLink para reparo meniscal all-inside.",
@@ -242,7 +242,7 @@ export const additionalCatalogProducts: CatalogProduct[] = [
     imageKeys: ["twinaccord-empurrador-cortador-sutura"],
     video: {
       src: "/video/rapidlink-meniscal-repair.mp4",
-      poster: "/images/products/twinaccord-empurrador-cortador-sutura-1200.webp?v=20261130d",
+      poster: "/images/products/twinaccord-empurrador-cortador-sutura-1200.webp?v=20261130e",
       title: "RapidLink® e TwinAccord® no reparo meniscal",
       description:
         "Vídeo demonstrativo do sistema RapidLink, utilizado com o apoio do TwinAccord no reparo meniscal.",
