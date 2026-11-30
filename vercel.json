@@ -61,6 +61,31 @@
       "status": 301,
       "headers": { "Location": "/especialidades/ortopedia" }
     },
+    {
+      "src": "/produtos/easylc-grampeador-linear-cortante/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/cirurgia-geral" }
+    },
+    {
+      "src": "/produtos/trocater-articulado/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/cirurgia-geral" }
+    },
+    {
+      "src": "/produtos/canula-rosqueada-tracport/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/artroscopia" }
+    },
+    {
+      "src": "/produtos/easypass-frog/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/artroscopia" }
+    },
+    {
+      "src": "/produtos/easypass-multifire/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/artroscopia" }
+    },
     { "handle": "filesystem" },
     { "src": "/(.*)", "dest": "/index.html" }
   ],

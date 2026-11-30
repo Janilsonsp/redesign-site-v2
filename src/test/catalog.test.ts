@@ -11,7 +11,7 @@ import { breadcrumbJsonLd, productJsonLd } from "@/lib/seo";
 describe("catálogo", () => {
   it("tem categorias e produtos", () => {
     expect(catalogCategories.length).toBeGreaterThanOrEqual(8);
-    expect(catalogProducts.length).toBeGreaterThanOrEqual(74);
+    expect(catalogProducts.length).toBeGreaterThanOrEqual(69);
   });
 
   it("não expõe nomes de fornecedores ou importadores", () => {
@@ -29,6 +29,11 @@ describe("catálogo", () => {
     expect(slugs).not.toContain("easyust-sistema-ultrassonico");
     expect(slugs).not.toContain("easyendot-grampeador-universal");
     expect(slugs).not.toContain("easycs-grampeador-circular");
+    expect(slugs).not.toContain("easylc-grampeador-linear-cortante");
+    expect(slugs).not.toContain("trocater-articulado");
+    expect(slugs).not.toContain("canula-rosqueada-tracport");
+    expect(slugs).not.toContain("easypass-frog");
+    expect(slugs).not.toContain("easypass-multifire");
   });
 
   it("associa o vídeo aos produtos RapidLink e TwinAccord", () => {

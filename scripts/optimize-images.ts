@@ -4,17 +4,12 @@ import sharp from "sharp";
 
 const root = resolve(".");
 const productSources: Record<string, string> = {
-  "easylc-linear-cutter": "src/assets/products/easylc-linear-cutter.jpg",
-  "trocater-articulado": "src/assets/products/trocater-articulado.png",
   "broca-retrograda": "src/assets/products/broca-retrograda.png",
   "canula-silicone-tracport": "src/assets/products/canula-silicone-tracport.png",
-  "canula-rosqueada-tracport": "src/assets/products/canula-rosqueada-tracport.png",
   "canulas-tracport": "src/assets/products/canulas-tracport.jpg",
   "easypass-dupla-sutura": "src/assets/products/easypass-dupla-sutura.png",
   "easypass-joelho": "src/assets/products/easypass-joelho.jpg",
   "easypass-joelho-menisco": "src/assets/products/easypass-joelho-menisco.png",
-  "easypass-frog": "src/assets/products/easypass-frog.jpg",
-  "easypass-multifire": "src/assets/products/easypass-multifire.jpg",
   "cimentos-subiton": "src/assets/products/cimentos-subiton.png",
   "cimento-joelho": "src/assets/products/cimento-joelho.jpg",
   "cimento-quadril": "src/assets/products/cimento-quadril.jpg",

@@ -6,7 +6,7 @@ import { categories, products } from "@/data/products";
 const representativeProducts: Record<string, string> = {
   ortopedia: "cimentos-subiton",
   artroscopia: "rapidlink",
-  "cirurgia-geral": "trocater",
+  "cirurgia-geral": "quickclean",
   "regeneracao-ossea": "adinizer-smart-kit",
   traumatologia: "initial-a",
   "coluna-neuro": "kit-vertebroplastia",

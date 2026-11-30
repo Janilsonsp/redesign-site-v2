@@ -20,15 +20,10 @@ A C3 Surgical Market atende hospitais, clínicas e profissionais da saúde com u
 
 ## Produtos
 
-- [easyLC Grampeador Linear Cortante](/produtos/easylc-grampeador-linear-cortante)
-- [Trocater Articulado](/produtos/trocater-articulado)
 - [Broca Retrógrada](/produtos/broca-retrograda)
 - [Cânula de Silicone TracPort](/produtos/canula-silicone-tracport)
-- [Cânula Rosqueada TracPort](/produtos/canula-rosqueada-tracport)
 - [Passador de Dupla-Sutura EasyPass](/produtos/easypass-dupla-sutura)
 - [Passador de Sutura para Joelho EasyPass](/produtos/easypass-joelho)
-- [Passador de Sutura EasyPass Frog](/produtos/easypass-frog)
-- [Passador de Sutura Multi-fire EasyPass](/produtos/easypass-multifire)
 - [Cimentos Ortopédicos Subiton](/produtos/cimentos-ortopedicos-subiton)
 - [Espaçadores Subiton](/produtos/espacadores-subiton)
 - [AktiBone™ Substituto Ósseo Bioativo](/produtos/aktibone-substituto-osseo)

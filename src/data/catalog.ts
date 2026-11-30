@@ -120,54 +120,6 @@ export const catalogCategories: CatalogCategory[] = [
 
 export const catalogProducts: CatalogProduct[] = [
   {
-    id: "easylc",
-    slug: "easylc-grampeador-linear-cortante",
-    name: "easyLC Grampeador Linear Cortante",
-    category: "cirurgia-geral",
-    shortDescription:
-      "Grampeamento e corte linear para ressecções em cirurgia geral.",
-    description:
-      "Grampeador linear cortante para ressecções e anastomoses, com acionamento ergonômico e unidades de carga descartáveis. Indicado para procedimentos que exigem selagem e corte simultâneos.",
-    benefits: [],
-    indications: [
-      "Cirurgia geral",
-      "Cirurgia bariátrica",
-      "Cirurgia colorretal",
-      "Ressecções",
-    ],
-    specs: [
-      { label: "Tipo", value: "Grampeador linear cortante" },
-      { label: "Uso", value: "Unidades de carga descartáveis" },
-      {
-        label: "Disponibilidade",
-        value: "Consulte comprimentos e alturas de grampo",
-      },
-    ],
-    imageKeys: ["easylc-linear-cutter"],
-  },
-  {
-    id: "trocater",
-    slug: "trocater-articulado",
-    name: "Trocater Articulado",
-    category: "cirurgia-geral",
-    shortDescription:
-      "Acesso laparoscópico com ponta articulável e vedação eficiente.",
-    description:
-      "Trocater descartável para acesso laparoscópico, com ponta articulável que amplia a liberdade de posicionamento e auxilia na manipulação dos instrumentos. O sistema de vedação reduz o vazamento de gás e mantém o pneumoperitônio.",
-    benefits: [],
-    indications: [
-      "Cirurgia laparoscópica",
-      "Cirurgia bariátrica",
-      "Cirurgia geral",
-    ],
-    specs: [
-      { label: "Tipo", value: "Trocater descartável articulado" },
-      { label: "Uso", value: "Acesso laparoscópico" },
-      { label: "Disponibilidade", value: "Consulte diâmetros" },
-    ],
-    imageKeys: ["trocater-articulado"],
-  },
-  {
     id: "broca-retrograda",
     slug: "broca-retrograda",
     name: "Broca Retrógrada",
@@ -204,24 +156,6 @@ export const catalogProducts: CatalogProduct[] = [
     imageKeys: ["canula-silicone-tracport", "canulas-tracport"],
   },
   {
-    id: "canula-rosqueada-tracport",
-    slug: "canula-rosqueada-tracport",
-    name: "Cânula Rosqueada TracPort",
-    category: "artroscopia",
-    shortDescription:
-      "Estrutura fechada que reduz vazamento de fluidos. Corpo transparente para fácil visualização. Design original da rosca com excelente retenção na articulação e ergonomia para fácil manuseio.",
-    description:
-      "Estrutura fechada que reduz vazamento de fluidos. Corpo transparente para fácil visualização. Design original da rosca com excelente retenção na articulação e ergonomia para fácil manuseio.",
-    benefits: [],
-    indications: ["Acesso artroscópico"],
-    specs: [
-      { label: "Material", value: "Corpo transparente" },
-      { label: "Fixação", value: "Rosca de retenção" },
-      { label: "Uso", value: "Acesso artroscópico" },
-    ],
-    imageKeys: ["canula-rosqueada-tracport", "canulas-tracport"],
-  },
-  {
     id: "easypass-dupla-sutura",
     slug: "easypass-dupla-sutura",
     name: "Passador de Dupla-Sutura EasyPass",
@@ -256,46 +190,6 @@ export const catalogProducts: CatalogProduct[] = [
       { label: "Aplicação", value: "Joelho" },
     ],
     imageKeys: ["easypass-joelho-menisco", "easypass-joelho"],
-  },
-  {
-    id: "easypass-frog",
-    slug: "easypass-frog",
-    name: "Passador de Sutura EasyPass Frog",
-    category: "artroscopia",
-    shortDescription:
-      "Passador de sutura de baixo perfil para reparos meniscais.",
-    description:
-      "Instrumento para passagem de sutura em procedimentos artroscópicos, com design de baixo perfil e ponta que facilita a captura de tecido em espaços articulares estreitos.",
-    benefits: [],
-    indications: ["Reparo meniscal", "Artroscopia de joelho"],
-    specs: [
-      { label: "Tipo", value: "Passador de sutura" },
-      { label: "Aplicação", value: "Reparos meniscais" },
-      { label: "Disponibilidade", value: "Consulte medidas" },
-    ],
-    imageKeys: ["easypass-frog"],
-  },
-  {
-    id: "easypass-multifire",
-    slug: "easypass-multifire",
-    name: "Passador de Sutura Multi-fire EasyPass",
-    category: "artroscopia",
-    shortDescription:
-      "Passador de sutura multi-disparo para maior eficiência no reparo.",
-    description:
-      "Passador de sutura com sistema multi-disparo para procedimentos artroscópicos, reduzindo o número de trocas de instrumento e agilizando a passagem de suturas.",
-    benefits: [],
-    indications: [
-      "Reparo de tendões",
-      "Artroscopia de joelho e ombro",
-      "Procedimentos que exigem múltiplas suturas",
-    ],
-    specs: [
-      { label: "Tipo", value: "Passador de sutura multi-disparo" },
-      { label: "Aplicação", value: "Artroscopia" },
-      { label: "Disponibilidade", value: "Consulte medidas" },
-    ],
-    imageKeys: ["easypass-multifire"],
   },
   {
     id: "cimentos-subiton",
