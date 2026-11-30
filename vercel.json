@@ -5,24 +5,22 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,
-  "redirects": [
-    {
-      "source": "/produtos/easyust-sistema-ultrassonico",
-      "destination": "/especialidades/cirurgia-geral",
-      "permanent": true
-    },
-    {
-      "source": "/produtos/easyendot-grampeador-universal",
-      "destination": "/especialidades/cirurgia-geral",
-      "permanent": true
-    },
-    {
-      "source": "/produtos/easycs-grampeador-circular",
-      "destination": "/especialidades/cirurgia-geral",
-      "permanent": true
-    }
-  ],
   "routes": [
+    {
+      "src": "/produtos/easyust-sistema-ultrassonico/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/cirurgia-geral" }
+    },
+    {
+      "src": "/produtos/easyendot-grampeador-universal/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/cirurgia-geral" }
+    },
+    {
+      "src": "/produtos/easycs-grampeador-circular/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/cirurgia-geral" }
+    },
     { "handle": "filesystem" },
     { "src": "/(.*)", "dest": "/index.html" }
   ],
