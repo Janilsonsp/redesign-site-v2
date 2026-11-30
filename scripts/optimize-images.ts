@@ -4,10 +4,6 @@ import sharp from "sharp";
 
 const root = resolve(".");
 const productSources: Record<string, string> = {
-  "easyus-ultrassonico": "src/assets/products/easyus-ultrassonico.jpg",
-  "easyus-tesoura": "src/assets/products/easyus-tesoura.png",
-  "easyendo-grampeador": "src/assets/products/easyendo-grampeador.png",
-  "easycs-grampeador-circular": "src/assets/products/easycs-grampeador-circular.jpg",
   "easylc-linear-cutter": "src/assets/products/easylc-linear-cutter.jpg",
   "trocater-articulado": "src/assets/products/trocater-articulado.png",
   "broca-retrograda": "src/assets/products/broca-retrograda.png",
@@ -28,6 +24,41 @@ const productSources: Record<string, string> = {
   aktibone: "src/assets/products/aktibone.png",
   nanogel: "src/assets/products/nanogel.png",
   betamix: "src/assets/products/betamix.png",
+  "adinizer-smart-kit": "src/assets/products/adinizer-smart-kit.png",
+  "kit-initial-a": "src/assets/products/kit-initial-a.png",
+  "kit-initial-r-xpert-2-4": "src/assets/products/kit-initial-r-xpert-2-4.png",
+  "kemis-h1-h3": "src/assets/products/kemis-h1-h3.png",
+  "lavagem-pulsatil-dafa": "src/assets/products/lavagem-pulsatil-dafa.png",
+  "cleanup-desbridador-irrigador": "src/assets/products/cleanup-desbridador-irrigador.png",
+  "osteovac-desbridamento-osseo": "src/assets/products/osteovac-desbridamento-osseo.png",
+  "rapidlink-sistema-reparo-meniscal":
+    "src/assets/products/rapidlink-sistema-reparo-meniscal.png",
+  "rapidlink-sistema-reparo-meniscal-ponta":
+    "src/assets/products/rapidlink-sistema-reparo-meniscal-ponta.png",
+  "twinaccord-empurrador-cortador-sutura":
+    "src/assets/products/twinaccord-empurrador-cortador-sutura.png",
+  "equipo-irrigacao-flosteady": "src/assets/products/equipo-irrigacao-flosteady.png",
+  "neuragen-guia-nervo": "src/assets/products/neuragen-guia-nervo.png",
+  "neurawrap-protetor-nervo": "src/assets/products/neurawrap-protetor-nervo.png",
+  "kit-vertebroplastia-dafa": "src/assets/products/kit-vertebroplastia-dafa.png",
+  "kit-vertebroplastia-dafa-cuba":
+    "src/assets/products/kit-vertebroplastia-dafa-cuba.png",
+  "kit-discografia-exact-disk-dafa":
+    "src/assets/products/kit-discografia-exact-disk-dafa.png",
+  "cimento-osseo-subiton-vtp": "src/assets/products/cimento-osseo-subiton-vtp.png",
+  "cimento-osseo-subiton-vtp-po":
+    "src/assets/products/cimento-osseo-subiton-vtp-po.png",
+  "kit-cifoplastia-dafa": "src/assets/products/kit-cifoplastia-dafa.png",
+  "kit-cifoplastia-dafa-agulha": "src/assets/products/kit-cifoplastia-dafa-agulha.png",
+  "kit-biopsia-vertebral-dafa": "src/assets/products/kit-biopsia-vertebral-dafa.png",
+  "kit-aspiracao-irrigacao-cirurgica-dafa":
+    "src/assets/products/kit-aspiracao-irrigacao-cirurgica-dafa.png",
+  "kit-aspiracao-irrigacao-cirurgica-dafa-tubo":
+    "src/assets/products/kit-aspiracao-irrigacao-cirurgica-dafa-tubo.png",
+  "lamina-pro-cut-dafa": "src/assets/products/lamina-pro-cut-dafa.png",
+  "pontas-piezo-volmed": "src/assets/products/pontas-piezo-volmed.png",
+  "canulas-inovo-bloqueio-radiofrequencia":
+    "src/assets/products/canulas-inovo-bloqueio-radiofrequencia.png",
 };
 
 const medicalSources: Record<string, string> = {

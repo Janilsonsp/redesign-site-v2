@@ -1,8 +1,14 @@
+import { additionalCatalogProducts } from "./catalogAdditions";
+
 export type CategoryId =
   | "ortopedia"
   | "artroscopia"
   | "cirurgia-geral"
-  | "regeneracao-ossea";
+  | "regeneracao-ossea"
+  | "traumatologia"
+  | "coluna-neuro"
+  | "tratamento-feridas"
+  | "controle-dor";
 
 export type CategoryIcon = "bone" | "target" | "stethoscope" | "activity";
 
@@ -20,6 +26,15 @@ export interface Spec {
   value: string;
 }
 
+export interface ProductVideo {
+  src: string;
+  poster: string;
+  title: string;
+  description?: string;
+  width?: number;
+  height?: number;
+}
+
 export interface CatalogProduct {
   id: string;
   slug: string;
@@ -31,6 +46,7 @@ export interface CatalogProduct {
   indications: string[];
   specs: Spec[];
   imageKeys: string[];
+  video?: ProductVideo;
   featured?: boolean;
 }
 
@@ -40,7 +56,7 @@ export const catalogCategories: CatalogCategory[] = [
     slug: "ortopedia",
     name: "Ortopedia",
     shortName: "Ortopedia",
-    description: "Cimentos e espaçadores ortopédicos de alta performance",
+    description: "Cimentos, espaçadores, instrumentais e soluções para cirurgia óssea",
     icon: "bone",
   },
   {
@@ -48,7 +64,7 @@ export const catalogCategories: CatalogCategory[] = [
     slug: "artroscopia",
     name: "Artroscopia",
     shortName: "Artroscopia",
-    description: "Instrumentos de precisão para procedimentos artroscópicos",
+    description: "Instrumentos de precisão, reparo meniscal e irrigação para artroscopia",
     icon: "target",
   },
   {
@@ -62,83 +78,46 @@ export const catalogCategories: CatalogCategory[] = [
   {
     id: "regeneracao-ossea",
     slug: "regeneracao-ossea",
-    name: "Regeneração Óssea",
-    shortName: "Regeneração Óssea",
-    description: "Biomateriais e géis para regeneração tecidual e óssea",
+    name: "Regeneração Óssea e Tecidual",
+    shortName: "Regeneração",
+    description: "Biomateriais, géis e tecnologia regenerativa para ortopedia e tecidos",
     icon: "activity",
+  },
+  {
+    id: "traumatologia",
+    slug: "traumatologia",
+    name: "Traumatologia",
+    shortName: "Traumatologia",
+    description: "Kits estéreis de fixação para fraturas, osteotomias e artrodeses",
+    icon: "bone",
+  },
+  {
+    id: "coluna-neuro",
+    slug: "coluna-neuro",
+    name: "Coluna e Neurocirurgia",
+    shortName: "Coluna e Neuro",
+    description: "Soluções para coluna, crânio e regeneração de nervos periféricos",
+    icon: "activity",
+  },
+  {
+    id: "tratamento-feridas",
+    slug: "tratamento-feridas",
+    name: "Tratamento de Feridas",
+    shortName: "Feridas",
+    description: "Desbridamento, irrigação e limpeza para feridas agudas e crônicas",
+    icon: "stethoscope",
+  },
+  {
+    id: "controle-dor",
+    slug: "controle-dor",
+    name: "Controle da Dor",
+    shortName: "Controle da Dor",
+    description: "Cânulas e introdutores para bloqueios, radiofrequência e rizotomia",
+    icon: "target",
   },
 ];
 
 export const catalogProducts: CatalogProduct[] = [
-  {
-    id: "easyust",
-    slug: "easyust-sistema-ultrassonico",
-    name: "easyUS™ Tesoura Multifunções",
-    category: "cirurgia-geral",
-    shortDescription:
-      "Previne o superaquecimento e proporciona velocidade de transecção mais rápida. Tecnologia LMT que reduz danos térmicos, mantém temperatura controlada da lâmina e reduz adesão dos tecidos.",
-    description:
-      "Previne o superaquecimento e proporciona velocidade de transecção mais rápida. Tecnologia LMT que reduz danos térmicos, mantém temperatura controlada da lâmina e reduz adesão dos tecidos.",
-    benefits: [],
-    indications: ["Cirurgias bariátricas, torácicas e colorretais"],
-    specs: [
-      { label: "Tecnologia", value: "Energia ultrassônica" },
-      { label: "Selagem vascular", value: "Até 5 mm" },
-      { label: "Rotação", value: "360°" },
-      {
-        label: "Aplicações",
-        value: "Bariátrica, torácica, colorretal e laparoscópica",
-      },
-    ],
-    imageKeys: ["easyus-tesoura", "easyus-ultrassonico"],
-    featured: true,
-  },
-  {
-    id: "easyendot",
-    slug: "easyendot-grampeador-universal",
-    name: "easyEndo™ Grampeador Universal de Corte Linear",
-    category: "cirurgia-geral",
-    shortDescription:
-      "Grampeador universal com mecanismo de preensão com uma mão. Design de segurança que facilita a liberação e garante segurança operacional. Tensão mínima nos tecidos-alvo e menor estresse nos tecidos circundantes.",
-    description:
-      "Grampeador universal com mecanismo de preensão com uma mão. Design de segurança que facilita a liberação e garante segurança operacional. Tensão mínima nos tecidos-alvo e menor estresse nos tecidos circundantes.",
-    benefits: [],
-    indications: ["Cirurgias gerais e bariátricas"],
-    specs: [
-      { label: "Comprimentos", value: "70 mm, 105 mm e 250 mm" },
-      { label: "Diâmetro", value: "12 mm" },
-      { label: "Articulação", value: "120°" },
-      { label: "Alturas de grampo", value: "2,5 / 3,8 / 4,5 / 6,0 mm" },
-    ],
-    imageKeys: ["easyendo-grampeador"],
-    featured: true,
-  },
-  {
-    id: "easycs",
-    slug: "easycs-grampeador-circular",
-    name: "easyCS Grampeador Circular",
-    category: "cirurgia-geral",
-    shortDescription:
-      "Grampeador circular para anastomoses com unidades de carga descartáveis.",
-    description:
-      "Instrumento para anastomoses circulares em cirurgias do aparelho digestivo, com unidades de carga de uso único e alturas de grampo variadas. Projetado para padronizar o grampeamento e facilitar o posicionamento.",
-    benefits: [],
-    indications: [
-      "Cirurgia bariátrica",
-      "Cirurgia gástrica",
-      "Cirurgia colorretal",
-      "Anastomoses do aparelho digestivo",
-    ],
-    specs: [
-      { label: "Tipo", value: "Grampeador circular" },
-      { label: "Uso", value: "Unidades de carga descartáveis" },
-      {
-        label: "Disponibilidade",
-        value: "Consulte diâmetros e alturas de grampo",
-      },
-    ],
-    imageKeys: ["easycs-grampeador-circular"],
-  },
   {
     id: "easylc",
     slug: "easylc-grampeador-linear-cortante",
@@ -258,7 +237,6 @@ export const catalogProducts: CatalogProduct[] = [
       { label: "Compatibilidade", value: "Cânulas de 5 mm" },
     ],
     imageKeys: ["easypass-dupla-sutura"],
-    featured: true,
   },
   {
     id: "easypass-joelho",
@@ -419,6 +397,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     imageKeys: ["betamix"],
   },
+  ...additionalCatalogProducts,
 ];
 
 export function getCatalogProduct(slug: string) {

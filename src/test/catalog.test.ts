@@ -10,8 +10,23 @@ import { breadcrumbJsonLd, productJsonLd } from "@/lib/seo";
 
 describe("catálogo", () => {
   it("tem categorias e produtos", () => {
-    expect(catalogCategories.length).toBeGreaterThan(0);
-    expect(catalogProducts.length).toBeGreaterThanOrEqual(17);
+    expect(catalogCategories.length).toBeGreaterThanOrEqual(8);
+    expect(catalogProducts.length).toBeGreaterThanOrEqual(35);
+  });
+
+  it("não mantém os produtos descontinuados no catálogo", () => {
+    const slugs = catalogProducts.map((product) => product.slug);
+    expect(slugs).not.toContain("easyust-sistema-ultrassonico");
+    expect(slugs).not.toContain("easyendot-grampeador-universal");
+    expect(slugs).not.toContain("easycs-grampeador-circular");
+  });
+
+  it("associa o vídeo ao produto RapidLink", () => {
+    const rapidlink = catalogProducts.find(
+      (product) => product.slug === "rapidlink-sistema-reparo-meniscal",
+    );
+    expect(rapidlink?.video?.src).toBe("/video/rapidlink-meniscal-repair.mp4");
+    expect(rapidlink?.video?.poster).toContain("rapidlink-sistema-reparo-meniscal");
   });
 
   it("usa slugs únicos", () => {

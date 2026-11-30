@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, PlayCircle } from "lucide-react";
 import type { Product } from "@/data/products";
 import { getCategoryById } from "@/data/products";
 import { trackProductSelect } from "@/lib/analytics";
@@ -39,6 +39,12 @@ const ProductCard = ({ product, priority = false, className }: ProductCardProps)
         {category && (
           <span className="absolute left-3 top-3 rounded-sm border border-border bg-white/90 px-2 py-1 font-mono text-[0.6rem] uppercase tracking-[0.14em] text-muted-foreground">
             {category.shortName}
+          </span>
+        )}
+        {product.video && (
+          <span className="absolute right-3 top-3 inline-flex items-center gap-1 rounded-sm border border-navy-950/10 bg-navy-950 px-2 py-1 font-mono text-[0.58rem] uppercase tracking-[0.12em] text-white">
+            <PlayCircle className="h-3 w-3" aria-hidden="true" />
+            Vídeo
           </span>
         )}
       </div>

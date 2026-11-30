@@ -5,9 +5,13 @@ import { categories, products } from "@/data/products";
 
 const representativeProducts: Record<string, string> = {
   ortopedia: "cimentos-subiton",
-  artroscopia: "easypass-dupla-sutura",
-  "cirurgia-geral": "easyendot",
-  "regeneracao-ossea": "aktibone",
+  artroscopia: "rapidlink",
+  "cirurgia-geral": "trocater",
+  "regeneracao-ossea": "adinizer-smart-kit",
+  traumatologia: "initial-a",
+  "coluna-neuro": "kit-vertebroplastia",
+  "tratamento-feridas": "cleanup",
+  "controle-dor": "canulas-inovo",
 };
 
 const SpecialtiesSection = () => (

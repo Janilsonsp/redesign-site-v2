@@ -9,6 +9,21 @@ export function absoluteUrl(path: string) {
   return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
+export function videoJsonLd(product: Product) {
+  if (!product.video) return null;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: product.video.title,
+    description: product.video.description ?? product.shortDescription,
+    thumbnailUrl: [absoluteUrl(product.video.poster)],
+    contentUrl: absoluteUrl(product.video.src),
+    width: product.video.width,
+    height: product.video.height,
+  };
+}
+
 export function productJsonLd(product: Product) {
   const category = getCategoryById(product.category);
 

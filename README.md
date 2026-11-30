@@ -56,6 +56,7 @@ As imagens de produto são geradas a partir dos arquivos em `src/assets/products
 - O logo otimizado fica em `public/brand/logo-c3.png`.
 - O OG image fica em `public/og-image.jpg` (1200×630).
 - Fotografias de ambiente cirúrgico: `src/assets/medical` → `public/images/medical` (Unsplash License), sempre com legenda de imagem ilustrativa.
+- Vídeos ficam em `public/video` e são vinculados ao produto pelo campo `video` em `src/data/catalog.ts`, com poster, player nativo e JSON-LD `VideoObject`.
 
 Os PDFs de catálogo não são publicados no site. Eles servem apenas como referência interna de conteúdo e imagens.
 
@@ -106,6 +107,7 @@ Com `VITE_ALLOW_INDEXING=false`, o build gera `robots.txt` com `Disallow: /` e a
 - Os prompts estão prontos para uso com uma API de IA, mas nenhuma API externa de IA está conectada no momento.
 - As fichas foram resumidas a partir dos catálogos PDF fornecidos e das informações do catálogo C3. Os PDFs não são publicados no site.
 - Registros regulatórios e certificações não são respondidos pelo assistente; esses temas são direcionados ao atendimento.
+- Produtos com vídeo exibem um selo no card, um atalho **Assistir vídeo** e uma seção própria na página do produto.
 
 ## Formulário e contato
 
@@ -120,7 +122,7 @@ O rodapé mantém o crédito do desenvolvedor com o WhatsApp `(11) 96642-0960`.
 - Consentimento de cookies: `src/components/CookieConsent.tsx`.
 - Sitemap e robots: `scripts/generate-seo.ts`.
 - HTML prerenderizado com title, description, canonical, OG e JSON-LD por rota.
-- Schemas: `Organization`, `LocalBusiness`, `Product`, `BreadcrumbList` e `FAQPage`.
+- Schemas: `Organization`, `LocalBusiness`, `Product`, `BreadcrumbList` e `VideoObject`.
 
 ## Segurança e dados
 

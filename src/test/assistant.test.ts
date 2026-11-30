@@ -51,54 +51,53 @@ describe("base de conhecimento dos produtos", () => {
 });
 
 describe("assistente da ficha técnica", () => {
-  const easyust = productKnowledge["easyust-sistema-ultrassonico"];
-  const easycs = productKnowledge["easycs-grampeador-circular"];
+  const rapidlink = productKnowledge["rapidlink-sistema-reparo-meniscal"];
 
   it("responde perguntas cobertas pela ficha", () => {
-    const answer = answerProductQuestion("Qual é a frequência da peça de mão?", easyust);
+    const answer = answerProductQuestion("Quais modelos de ponta estão disponíveis?", rapidlink);
     expect(answer.matched).toBe(true);
     expect(answer.routeToSupport).toBe(false);
     expect(answer.intent).toBe("technical");
-    expect(answer.answer).toContain("55,5");
+    expect(answer.answer).toContain("800100400");
   });
 
   it("responde contraindicações quando estão descritas no material", () => {
-    const answer = answerProductQuestion("Quais contraindicações são descritas no material?", easycs);
+    const answer = answerProductQuestion("Quais contraindicações são descritas no material?", rapidlink);
     expect(answer.matched).toBe(true);
     expect(answer.routeToSupport).toBe(false);
-    expect(answer.answer.toLowerCase()).toContain("edema");
+    expect(answer.answer.toLowerCase()).toContain("hipersensibilidade");
   });
 
   it("encaminha preço e disponibilidade ao atendimento", () => {
-    const answer = answerProductQuestion("Qual é o preço e a disponibilidade?", easyust);
+    const answer = answerProductQuestion("Qual é o preço e a disponibilidade?", rapidlink);
     expect(answer.routeToSupport).toBe(true);
     expect(answer.intent).toBe("commercial");
     expect(answer.answer).toBe(COMMERCIAL_ANSWER);
   });
 
   it("encaminha perguntas regulatórias ao atendimento", () => {
-    const answer = answerProductQuestion("Tem registro ANVISA?", easyust);
+    const answer = answerProductQuestion("Tem registro ANVISA?", rapidlink);
     expect(answer.routeToSupport).toBe(true);
     expect(answer.intent).toBe("regulatory");
     expect(answer.answer).toBe(REGULATORY_ANSWER);
   });
 
   it("não dá orientação clínica individual", () => {
-    const answer = answerProductQuestion("Posso usar em paciente com edema?", easycs);
+    const answer = answerProductQuestion("Posso usar em paciente com edema?", rapidlink);
     expect(answer.routeToSupport).toBe(true);
     expect(answer.intent).toBe("medical");
     expect(answer.answer).toBe(MEDICAL_ANSWER);
   });
 
   it("usa fallback para perguntas fora da base", () => {
-    const answer = answerProductQuestion("Qual a cor da embalagem?", easyust);
+    const answer = answerProductQuestion("Qual a cor da embalagem?", rapidlink);
     expect(answer.routeToSupport).toBe(true);
     expect(answer.intent).toBe("fallback");
     expect(answer.answer).toBe(FALLBACK_ANSWER);
   });
 
   it("responde resumo a partir dos fatos cadastrados", () => {
-    const answer = answerProductQuestion("Faça um resumo do produto", easyust);
+    const answer = answerProductQuestion("Faça um resumo do produto", rapidlink);
     expect(answer.matched).toBe(true);
     expect(answer.routeToSupport).toBe(false);
     expect(answer.intent).toBe("summary");

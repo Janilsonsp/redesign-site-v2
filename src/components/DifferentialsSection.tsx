@@ -32,7 +32,7 @@ const items = [
 ];
 
 const DifferentialsSection = () => {
-  const showcase = products.find((product) => product.id === "easycs");
+  const showcase = products.find((product) => product.id === "adinizer-smart-kit");
   const image = showcase?.images[0];
 
   return (
@@ -52,10 +52,10 @@ const DifferentialsSection = () => {
             >
               <div className="flex items-center justify-between gap-4">
                 <p className="font-mono text-[0.6rem] uppercase tracking-[0.16em] text-primary">
-                  Linha easyCS
+                  Medicina regenerativa
                 </p>
                 <p className="font-mono text-[0.56rem] uppercase tracking-[0.12em] text-muted-foreground">
-                  Grampeador circular
+                  Adinizer Smart Kit
                 </p>
               </div>
               <div className="relative mt-4 aspect-[4/3] border border-border bg-white">

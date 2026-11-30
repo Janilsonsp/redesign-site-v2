@@ -26,7 +26,15 @@ const Products = () => {
         !term ||
         product.name.toLowerCase().includes(term) ||
         product.shortDescription.toLowerCase().includes(term) ||
-        product.indications.some((indication) => indication.toLowerCase().includes(term));
+        product.description.toLowerCase().includes(term) ||
+        product.indications.some((indication) => indication.toLowerCase().includes(term)) ||
+        product.specs.some(
+          (spec) =>
+            spec.label.toLowerCase().includes(term) ||
+            spec.value.toLowerCase().includes(term),
+        ) ||
+        product.benefits.some((benefit) => benefit.toLowerCase().includes(term)) ||
+        Boolean(product.video?.title.toLowerCase().includes(term));
 
       return matchesCategory && matchesQuery;
     });

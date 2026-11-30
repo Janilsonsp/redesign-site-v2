@@ -3,7 +3,7 @@ export const siteConfig = {
   shortName: "C3 Surgical",
   url: "https://c3surgicalmarket.com.br",
   description:
-    "Distribuidora de instrumentais, implantes e biomateriais cirúrgicos para ortopedia, artroscopia e cirurgia geral.",
+    "Distribuidora de instrumentais, implantes e biomateriais cirúrgicos para ortopedia, artroscopia, cirurgia geral, traumatologia, coluna e regeneração tecidual.",
   whatsapp: {
     number: "5511985109056",
     display: "(11) 98510-9056",

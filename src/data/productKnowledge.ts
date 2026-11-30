@@ -89,302 +89,8 @@ function knowledge(
 }
 
 export const productKnowledge: Record<string, ProductKnowledge> = {
-  "easyust-sistema-ultrassonico": knowledge({
-    slug: "easyust-sistema-ultrassonico",
-    sourceNote: "Resumo baseado no catálogo easyUS e no material técnico do produto.",
-    summary: [
-      {
-        title: "O que é",
-        items: [
-          "Sistema cirúrgico ultrassônico composto por gerador, peça de mão e tesouras multifunções.",
-          "Utiliza energia ultrassônica para corte e coagulação de tecidos.",
-        ],
-      },
-      {
-        title: "Tecnologia e benefícios",
-        items: [
-          "Tecnologia LMT: mantém a temperatura da lâmina e reduz o dano térmico.",
-          "Tesouras multifunções com velocidade de transecção mais rápida.",
-          "Rotação de 360° para posicionamento ergonômico.",
-          "Selagem de vasos de até 5 mm de diâmetro.",
-          "Menor emissão de fumaça e redução da adesão dos tecidos.",
-        ],
-      },
-      {
-        title: "Componentes e códigos",
-        items: [
-          "Gerador easyUS (ES01).",
-          "Peça de mão 55,5 kHz (eHP01).",
-          "Pedal (FSU01).",
-          "Hastes com lâmina curva: 14 cm (SHC14A), 23 cm (SHC23A), 36 cm (SHC36A) e 45 cm (SHC45A).",
-        ],
-      },
-      {
-        title: "Aplicações citadas no material",
-        items: [
-          "Cirurgias bariátricas.",
-          "Cirurgias torácicas.",
-          "Cirurgias colorretais.",
-          "Procedimentos laparoscópicos.",
-        ],
-      },
-    ],
-    entries: [
-      {
-        id: "easyust-resumo",
-        question: "O que é o easyUS™ e para que serve?",
-        answer:
-          "O easyUS™ é um sistema cirúrgico ultrassônico com gerador, peça de mão e tesouras multifunções. Ele é usado para corte e coagulação de tecidos em procedimentos como cirurgias bariátricas, torácicas, colorretais e laparoscópicas.",
-        keywords: ["o que e", "para que serve", "easyus", "easyust", "sistema ultrassonico", "resumo"],
-        suggested: true,
-      },
-      {
-        id: "easyust-beneficios",
-        question: "Quais são os principais benefícios do easyUS™?",
-        answer:
-          "O material destaca controle de temperatura com tecnologia LMT, menor dano térmico, selagem de vasos até 5 mm, rotação de 360°, menor emissão de fumaça e redução da adesão dos tecidos.",
-        keywords: ["beneficios", "vantagens", "menor dano termico", "fumaca", "adesao"],
-        suggested: true,
-      },
-      {
-        id: "easyust-frequencia",
-        question: "Qual é a frequência da peça de mão?",
-        answer: "A peça de mão easyUS opera em 55,5 kHz, conforme o catálogo do produto.",
-        keywords: ["frequencia", "khz", "peca de mao", "55,5"],
-      },
-      {
-        id: "easyust-hastes",
-        question: "Quais comprimentos de haste estão disponíveis?",
-        answer:
-          "O catálogo lista hastes com lâmina curva de 14 cm, 23 cm, 36 cm e 45 cm, com os códigos SHC14A, SHC23A, SHC36A e SHC45A.",
-        keywords: ["haste", "comprimento", "14 cm", "23 cm", "36 cm", "45 cm", "shc"],
-        suggested: true,
-      },
-      {
-        id: "easyust-selagem",
-        question: "Qual é o diâmetro de vaso indicado para selagem?",
-        answer:
-          "O material informa selagem de vasos de até 5 mm de diâmetro. A indicação de uso deve seguir as instruções do fabricante e a avaliação do cirurgião.",
-        keywords: ["selagem", "vaso", "5 mm", "coagulacao"],
-      },
-      {
-        id: "easyust-rotacao",
-        question: "A peça de mão possui rotação?",
-        answer: "Sim. O material descreve rotação de 360° para posicionamento ergonômico.",
-        keywords: ["rotacao", "360", "posicionamento", "ergonomia"],
-      },
-      {
-        id: "easyust-aplicacoes",
-        question: "Quais são as aplicações do easyUS™?",
-        answer:
-          "O material cita cirurgias bariátricas, torácicas, colorretais e procedimentos laparoscópicos. Para avaliar um procedimento específico, consulte o atendimento técnico.",
-        keywords: ["aplicacoes", "indicacoes", "bariatrica", "toracica", "colorretal", "laparoscopica"],
-        suggested: true,
-      },
-      {
-        id: "easyust-lmt",
-        question: "O que é a tecnologia LMT?",
-        answer:
-          "A tecnologia LMT mantém a temperatura da lâmina quando a energia é ativada por tempo prolongado, com o objetivo de reduzir danos térmicos aos tecidos.",
-        keywords: ["lmt", "temperatura", "lamina", "dano termico"],
-      },
-    ],
-  }),
 
-  "easyendot-grampeador-universal": knowledge({
-    slug: "easyendot-grampeador-universal",
-    sourceNote: "Resumo baseado no catálogo Universal Bariatric e no material técnico do produto.",
-    summary: [
-      {
-        title: "O que é",
-        items: [
-          "Grampeador universal de corte linear com unidades de carga de uso único.",
-          "Indicado para cirurgia endoscópica e bariátrica.",
-        ],
-      },
-      {
-        title: "Características",
-        items: [
-          "Verdadeiro mecanismo de preensão com uma mão.",
-          "Design de segurança que facilita a liberação do grampeador.",
-          "Tensão mínima nos tecidos-alvo e menor estresse nos tecidos circundantes.",
-          "Articulação de 120°.",
-          "Tecnologia ITASB, com bigorna triangular para estruturação dos grampos.",
-          "Ponta curva disponível para bypass e áreas de difícil acesso.",
-        ],
-      },
-      {
-        title: "Especificações",
-        items: [
-          "Comprimentos: 70 mm, 105 mm e 250 mm.",
-          "Diâmetro: 12 mm.",
-          "Alturas de grampo: 2,5 mm, 3,8 mm, 4,5 mm e 6,0 mm.",
-          "Cores das cargas: branca, azul, amarela e verde.",
-        ],
-      },
-      {
-        title: "Aplicações citadas no material",
-        items: [
-          "Cirurgia bariátrica.",
-          "Gastrectomia vertical.",
-          "Bypass gástrico.",
-          "Ressecções gástricas.",
-          "Procedimentos laparoscópicos.",
-        ],
-      },
-    ],
-    entries: [
-      {
-        id: "easyendot-resumo",
-        question: "O que é o easyEndo™?",
-        answer:
-          "O easyEndo™ é um grampeador universal de corte linear com unidades de carga de uso único, indicado para cirurgia endoscópica e bariátrica.",
-        keywords: ["o que e", "easyendo", "easyendot", "grampeador", "corte linear", "resumo"],
-        suggested: true,
-      },
-      {
-        id: "easyendot-articulacao",
-        question: "Qual é a articulação do easyEndo™?",
-        answer: "O material informa articulação de 120°.",
-        keywords: ["articulacao", "120", "graus"],
-        suggested: true,
-      },
-      {
-        id: "easyendot-grampos",
-        question: "Quais alturas de grampo estão disponíveis?",
-        answer:
-          "O material lista alturas de 2,5 mm, 3,8 mm, 4,5 mm e 6,0 mm, com cargas nas cores branca, azul, amarela e verde.",
-        keywords: ["altura", "grampo", "2,5", "3,8", "4,5", "6,0", "cor", "carga"],
-        suggested: true,
-      },
-      {
-        id: "easyendot-comprimentos",
-        question: "Quais comprimentos e diâmetro estão disponíveis?",
-        answer:
-          "O grampeador está disponível em comprimentos de 70 mm, 105 mm e 250 mm, com diâmetro de 12 mm.",
-        keywords: ["comprimento", "70", "105", "250", "diametro", "12 mm"],
-      },
-      {
-        id: "easyendot-itasb",
-        question: "O que é a tecnologia ITASB?",
-        answer:
-          "ITASB é a tecnologia de bigorna triangular descrita no material, associada à estruturação dos grampos em forma de B e à orientação da área de recepção dos grampos.",
-        keywords: ["itasb", "bigorna", "triangular", "grampo em b", "b-shaped"],
-      },
-      {
-        id: "easyendot-preensao",
-        question: "Como funciona a preensão do grampeador?",
-        answer:
-          "O material descreve um mecanismo de preensão com uma mão e design de segurança para facilitar a liberação do grampeador, com tensão mínima nos tecidos.",
-        keywords: ["preensao", "uma mao", "seguranca", "liberacao", "tensao"],
-      },
-      {
-        id: "easyendot-aplicacoes",
-        question: "Quais são as aplicações do easyEndo™?",
-        answer:
-          "O material cita cirurgia bariátrica, gastrectomia vertical, bypass gástrico, ressecções gástricas e procedimentos laparoscópicos.",
-        keywords: ["aplicacoes", "indicacoes", "bariatrica", "gastrectomia", "bypass", "laparoscopica"],
-      },
-    ],
-  }),
 
-  "easycs-grampeador-circular": knowledge({
-    slug: "easycs-grampeador-circular",
-    sourceNote: "Resumo baseado no material técnico de introdução do easyCS.",
-    summary: [
-      {
-        title: "O que é",
-        items: [
-          "Grampeador circular para anastomoses em cirurgia aberta e endoscópica.",
-          "Aplicável em anastomoses término-terminal, término-lateral e látero-lateral.",
-        ],
-      },
-      {
-        title: "Modelos e dimensões",
-        items: [
-          "CS2135/48: cartucho 21, altura 3,5/4,8 mm.",
-          "CS2535/48: cartucho 25, altura 3,5/4,8 mm.",
-          "CS2935/48: cartucho 29, altura 3,5/4,8 mm.",
-          "CS3148: cartucho 31, altura 4,8 mm.",
-          "CS3348: cartucho 33, altura 4,8 mm.",
-          "Comprimento de trabalho: 18 cm.",
-        ],
-      },
-      {
-        title: "Tecnologia e segurança",
-        items: [
-          "Tecnologia PCT (controle preciso do tecido).",
-          "Tecnologia DST.",
-          "Lábio de anastomose descrito como 1,9 mm.",
-          "Formação dos grampos em formato de B.",
-          "Indicador visual de compressão e trava de segurança.",
-          "O material orienta esperar 15 segundos após o disparo para confirmar a formação dos grampos.",
-        ],
-      },
-      {
-        title: "Aplicações citadas",
-        items: [
-          "Gastroduodenostomia, esofagogastrostomia, ileocolostomia, esofagojejunostomia, colocolostomia, colorretostomia e gastrojejunostomia.",
-          "Billroth I, Billroth II, Roux-en-Y, ressecção de cólon direito e cirurgia de Whipple.",
-        ],
-      },
-      {
-        title: "Contraindicações descritas no material",
-        items: [
-          "Edema da mucosa gastrointestinal, camadas musculares espessas e baixa capacidade de cicatrização.",
-          "Lúmen menor, pelo risco de laceração da parede do trato alimentar.",
-          "Suspeita de câncer residual ou lesões graves nas bordas da incisão.",
-        ],
-      },
-    ],
-    entries: [
-      {
-        id: "easycs-resumo",
-        question: "O que é o easyCS?",
-        answer:
-          "O easyCS é um grampeador circular para anastomoses em cirurgia aberta e endoscópica, incluindo anastomoses término-terminal, término-lateral e látero-lateral.",
-        keywords: ["o que e", "easycs", "grampeador circular", "anastomose", "resumo"],
-        suggested: true,
-      },
-      {
-        id: "easycs-modelos",
-        question: "Quais modelos e tamanhos estão disponíveis?",
-        answer:
-          "O material lista CS2135/48, CS2535/48, CS2935/48, CS3148 e CS3348, com comprimento de trabalho de 18 cm e alturas de 3,5/4,8 mm ou 4,8 mm conforme o modelo.",
-        keywords: ["modelos", "tamanhos", "cs21", "cs25", "cs29", "cs31", "cs33", "18 cm"],
-        suggested: true,
-      },
-      {
-        id: "easycs-aplicacoes",
-        question: "Quais são as aplicações do easyCS?",
-        answer:
-          "O material cita gastroduodenostomia, esofagogastrostomia, ileocolostomia, esofagojejunostomia, colocolostomia, colorretostomia, gastrojejunostomia, Billroth I/II, Roux-en-Y, ressecção de cólon direito e cirurgia de Whipple.",
-        keywords: ["aplicacoes", "indicacoes", "billroth", "roux", "whipple", "colorretal"],
-        suggested: true,
-      },
-      {
-        id: "easycs-contraindicacoes",
-        question: "Quais contraindicações são descritas no material?",
-        answer:
-          "O material descreve contraindicação em casos de edema da mucosa gastrointestinal, camadas musculares espessas e baixa cicatrização, lúmen menor e suspeita de câncer residual ou lesões graves nas bordas da incisão. A avaliação final é do cirurgião responsável.",
-        keywords: ["contraindicacao", "contraindicacoes", "edema", "lumen", "cancer residual"],
-      },
-      {
-        id: "easycs-tecnologia",
-        question: "Quais tecnologias o easyCS utiliza?",
-        answer:
-          "O material cita as tecnologias PCT e DST, formação dos grampos em B, lábio de anastomose de 1,9 mm, indicador visual de compressão e trava de segurança.",
-        keywords: ["tecnologia", "pct", "dst", "grampo em b", "labio", "indicador"],
-      },
-      {
-        id: "easycs-operacao",
-        question: "Como é o processo de preparo e disparo?",
-        answer:
-          "O material descreve preparo, posicionamento, compressão do tecido, disparo e desmontagem conforme as instruções do fabricante. Antes do disparo, o indicador deve estar na faixa segura; após o disparo, o material orienta aguardar 15 segundos. Para treinamento e uso, fale com o atendimento técnico.",
-        keywords: ["como usar", "preparo", "disparo", "operacao", "15 segundos", "seguranca"],
-      },
-    ],
-  }),
 
   "easylc-grampeador-linear-cortante": knowledge({
     slug: "easylc-grampeador-linear-cortante",
@@ -1127,8 +833,7 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
 
   "aktibone-substituto-osseo": knowledge({
     slug: "aktibone-substituto-osseo",
-    sourceNote: "Resumo baseado nas informações disponíveis do produto. A ficha detalhada deve ser confirmada com o atendimento técnico.",
-    limited: true,
+    sourceNote: "Resumo baseado no material técnico do AktiBone e no catálogo C3.",
     summary: [
       {
         title: "O que é",
@@ -1138,11 +843,20 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
         ],
       },
       {
-        title: "Apresentações e características",
+        title: "Composição e apresentações",
         items: [
+          "O vidro bioativo é composto de silício, cálcio, sódio e fósforo.",
           "Disponível em grânulos e putty injetável.",
-          "Estimula a regeneração óssea.",
-          "A descrição do produto cita efeito bactericida comprovado.",
+          "Os grânulos podem ser misturados com soro ou sangue para formar uma massa consistente.",
+          "O putty injetável é apresentado pronto para uso.",
+        ],
+      },
+      {
+        title: "Mecanismo descrito",
+        items: [
+          "O material descreve troca iônica, formação de camada mineral, ativação de osteoblastos e regeneração óssea ao longo das semanas.",
+          "O vidro bioativo é descrito como mais reativo que materiais inertes, como hidroxiapatita ou fosfato de cálcio.",
+          "O material relata efeito bactericida in vitro do biovidro 45S5.",
         ],
       },
       {
@@ -1150,14 +864,8 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
         items: [
           "Cirurgia ortopédica.",
           "Cirurgia de coluna.",
-          "Buco-maxilo-facial.",
+          "Cirurgia de cabeça e pescoço e bucomaxilofacial.",
           "Preenchimento de defeitos ósseos e cavidades tumorais.",
-        ],
-      },
-      {
-        title: "Observação",
-        items: [
-          "Apresentações, volumes e modo de uso devem ser confirmados com o atendimento técnico.",
         ],
       },
     ],
@@ -1174,17 +882,32 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
         id: "aktibone-apresentacoes",
         question: "Quais apresentações estão disponíveis?",
         answer:
-          "A descrição do produto cita grânulos e putty injetável. Para volumes e apresentações específicas, consulte o atendimento técnico.",
-        keywords: ["apresentacoes", "granulos", "putty", "injetavel"],
+          "O AktiBone está disponível em grânulos e putty injetável. Os grânulos podem ser misturados com soro ou sangue; o putty é pronto para uso.",
+        keywords: ["apresentacoes", "granulos", "putty", "injetavel", "soro", "sangue"],
+        suggested: true,
+      },
+      {
+        id: "aktibone-composicao",
+        question: "Qual é a composição do AktiBone?",
+        answer:
+          "O material informa que o AktiBone é feito de vidro bioativo, composto de silício, cálcio, sódio e fósforo, minerais naturalmente presentes no corpo humano.",
+        keywords: ["composicao", "vidro bioativo", "silicio", "calcio", "sodio", "fosforo"],
         suggested: true,
       },
       {
         id: "aktibone-indicacoes",
         question: "Quais são as indicações do AktiBone?",
         answer:
-          "As informações disponíveis citam cirurgia ortopédica, cirurgia de coluna, buco-maxilo-facial e preenchimento de defeitos ósseos e cavidades tumorais.",
+          "As informações disponíveis citam cirurgia ortopédica, cirurgia de coluna, cirurgia de cabeça e pescoço, bucomaxilofacial, preenchimento de defeitos ósseos e cavidades tumorais.",
         keywords: ["indicacoes", "aplicacoes", "ortopedia", "coluna", "buco", "tumoral"],
         suggested: true,
+      },
+      {
+        id: "aktibone-bactericida",
+        question: "O material cita efeito bactericida?",
+        answer:
+          "Sim. O material relata testes in vitro com efeito bactericida do biovidro 45S5. Para indicações e uso clínico, consulte o atendimento técnico e as instruções do fabricante.",
+        keywords: ["bactericida", "in vitro", "45s5", "bacteria", "antibacteriano"],
       },
     ],
   }),
@@ -1319,6 +1042,1209 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
         question: "O produto é compatível com ressonância magnética?",
         answer: "Sim. A descrição do produto informa compatibilidade com ressonância magnética.",
         keywords: ["ressonancia", "rm", "compativel", "magnetica"],
+      },
+    ],
+  }),
+
+  "adinizer-smart-kit": knowledge({
+    slug: "adinizer-smart-kit",
+    sourceNote: "Resumo baseado na apresentação Adinizer Smart Kit 2025.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Sistema para micronização mecânica de tecido adiposo em circuito fechado.",
+          "Os discos são de uso único e possuem bordas afiadas nos orifícios.",
+        ],
+      },
+      {
+        title: "Como funciona",
+        items: [
+          "A gordura passa pelos discos e é homogeneizada em nanogordura, microgordura ou gel fino, sem emulsificação.",
+          "O processo é mecânico e não enzimático, com duração de 5 a 15 minutos.",
+          "Preserva adipócitos jovens e células estromais, conforme o material.",
+        ],
+      },
+      {
+        title: "Apresentações e aplicações",
+        items: [
+          "Discos de 4000, 2400, 1200, 600 e 400 µm.",
+          "Aplicações citadas em joelho, quadril, ombro, tornozelo e pé, coluna e feridas.",
+          "Também é descrito o uso em enxertos de tecido adiposo e técnicas ARAT e MEST.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "adinizer-resumo",
+        question: "O que é o Adinizer Smart Kit?",
+        answer:
+          "O Adinizer Smart Kit é um sistema fechado para micronização mecânica de tecido adiposo. Ele processa a gordura em diferentes tamanhos, sem enzimas, para aplicações regenerativas.",
+        keywords: ["o que e", "adinizer", "smart kit", "gordura", "tecido adiposo", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "adinizer-discos",
+        question: "Quais tamanhos de disco estão disponíveis?",
+        answer:
+          "Os discos são de uso único e estão disponíveis em 4000, 2400, 1200, 600 e 400 µm.",
+        keywords: ["discos", "tamanhos", "4000", "2400", "1200", "600", "400", "microns"],
+        suggested: true,
+      },
+      {
+        id: "adinizer-processo",
+        question: "O processo usa enzimas?",
+        answer:
+          "Não. O material descreve um processo totalmente mecânico e não enzimático, em sistema fechado, com duração de 5 a 15 minutos.",
+        keywords: ["enzima", "mecanico", "nao enzimatico", "sistema fechado", "tempo"],
+        suggested: true,
+      },
+      {
+        id: "adinizer-aplicacoes",
+        question: "Quais são as aplicações citadas para o Adinizer?",
+        answer:
+          "O material cita aplicações em ortopedia regenerativa, joelho, quadril, ombro, tornozelo e pé, coluna e tratamento de feridas.",
+        keywords: ["aplicacoes", "indicacoes", "joelho", "quadril", "ombro", "coluna", "feridas"],
+      },
+    ],
+  }),
+
+  "initial-a-kit-fibula-tornozelo": knowledge({
+    slug: "initial-a-kit-fibula-tornozelo",
+    sourceNote: "Resumo baseado no catálogo Initial A da X-tremities.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Kit estéril e de uso único com implantes e instrumentais para cirurgia do tornozelo e fíbula.",
+          "Destinado à fixação de fraturas, osteotomias e pseudartroses em adultos.",
+        ],
+      },
+      {
+        title: "Indicações",
+        items: [
+          "Fíbula distal e diafisária.",
+          "Tíbia distal.",
+          "Reparação sindesmótica.",
+        ],
+      },
+      {
+        title: "Características",
+        items: [
+          "Placas padrão e simétricas em liga de titânio.",
+          "Parafusos de Ø2,8 mm, Ø3,5 mm e Ø4,0 mm.",
+          "Bloqueio monoaxial e poliaxial de ±10°.",
+          "Instrumentais estéreis incluídos no kit.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "initial-a-resumo",
+        question: "O que é o Initial A?",
+        answer:
+          "O Initial A é um kit estéril de uso único para fixação de fraturas, osteotomias e pseudartroses da fíbula distal e diafisária, tíbia distal e reparação sindesmótica em adultos.",
+        keywords: ["o que e", "initial a", "kit", "fibula", "tornozelo", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "initial-a-indicacoes",
+        question: "Quais fraturas o Initial A trata?",
+        answer:
+          "O catálogo indica fraturas da fíbula distal e diafisária, fraturas da tíbia distal, osteotomias, pseudartroses e reparação sindesmótica.",
+        keywords: ["indicacoes", "fratura", "fibula", "tibia", "sindesmose", "pseudartrose"],
+        suggested: true,
+      },
+      {
+        id: "initial-a-kits",
+        question: "Quais kits compõem a linha?",
+        answer:
+          "A linha possui o Kit Fíbula e o Kit Syndesmosis, com placas padrão ou simétricas e instrumentais específicos para cada configuração.",
+        keywords: ["kits", "kit fibula", "kit syndesmosis", "sindesmose", "placas"],
+        suggested: true,
+      },
+      {
+        id: "initial-a-fixacao",
+        question: "Qual é o sistema de fixação?",
+        answer:
+          "O sistema combina bloqueio monoaxial e poliaxial de ±10°, com parafusos de Ø2,8 mm, Ø3,5 mm e Ø4,0 mm em liga de titânio.",
+        keywords: ["fixacao", "bloqueio", "monoaxial", "poliaxial", "parafusos", "titânio"],
+      },
+    ],
+  }),
+
+  "initial-r-xpert-2-4-kit-mao-punho": knowledge({
+    slug: "initial-r-xpert-2-4-kit-mao-punho",
+    sourceNote: "Resumo baseado no catálogo Initial R Xpert 2.4 da X-tremities.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Kit estéril de uso único para cirurgias da mão e do punho.",
+          "Indicado para fixação de fraturas, osteotomias e artrodeses em adultos.",
+        ],
+      },
+      {
+        title: "Placas e parafusos",
+        items: [
+          "13 tipos de placas, incluindo placas de borda volar.",
+          "5 comprimentos, 3 larguras e modelos para lado esquerdo e direito.",
+          "Parafusos bloqueados e não bloqueados de Ø2,4 mm.",
+        ],
+      },
+      {
+        title: "Fixação",
+        items: [
+          "Bloqueio monoaxial e poliaxial de ±10°.",
+          "Implantes em titânio e instrumentais estéreis no kit.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "initial-r-resumo",
+        question: "O que é o Initial R Xpert 2.4?",
+        answer:
+          "O Initial R Xpert 2.4 é um kit estéril de uso único para fixação de fraturas da mão e do antebraço, osteotomias e artrodeses em adultos.",
+        keywords: ["o que e", "initial r", "xpert", "mao", "punho", "radio distal", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "initial-r-indicacoes",
+        question: "Quais são as indicações do Initial R Xpert 2.4?",
+        answer:
+          "O catálogo indica fixação de fraturas da mão e do antebraço, incluindo rádio distal, osteotomias e artrodeses em adultos.",
+        keywords: ["indicacoes", "fratura", "mao", "antebraco", "radio", "artrodese"],
+        suggested: true,
+      },
+      {
+        id: "initial-r-placas",
+        question: "Quantos tipos de placas estão disponíveis?",
+        answer:
+          "A linha possui 13 tipos de placas, com 5 comprimentos, 3 larguras e placas de borda volar dedicadas para os lados esquerdo e direito.",
+        keywords: ["placas", "13", "comprimentos", "larguras", "borda volar"],
+        suggested: true,
+      },
+      {
+        id: "initial-r-parafusos",
+        question: "Qual o diâmetro dos parafusos?",
+        answer:
+          "Os parafusos são de Ø2,4 mm, nas versões bloqueada e não bloqueada, com bloqueio poliaxial de ±10°.",
+        keywords: ["parafusos", "2,4", "bloqueado", "nao bloqueado", "poliaxial"],
+      },
+    ],
+  }),
+
+  "kemis-h1-h3-laminas-ultrassom": knowledge({
+    slug: "kemis-h1-h3-laminas-ultrassom",
+    sourceNote: "Resumo baseado no catálogo Kemis da Newclip Technics.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Lâminas sonovisíveis de uso único para cortar tecidos moles.",
+          "Indicadas em compressões de nervos, tendões, músculos ou ligamentos.",
+        ],
+      },
+      {
+        title: "Modelos",
+        items: [
+          "Kemis H1: incisão de 3 a 5 mm.",
+          "Kemis H3: incisão de 7 a 15 mm.",
+        ],
+      },
+      {
+        title: "Aplicações citadas",
+        items: [
+          "Síndrome do túnel do carpo e dedo em gatilho.",
+          "Tenossinovite de De Quervain e epicondilite.",
+          "Síndrome do pronador e síndrome compartimental.",
+          "Procedimento pode ser guiado por ultrassom.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "kemis-resumo",
+        question: "O que é o Kemis?",
+        answer:
+          "O Kemis é uma linha de lâminas sonovisíveis de uso único para secção de tecidos moles em compressões de nervos, tendões, músculos ou ligamentos.",
+        keywords: ["o que e", "kemis", "lamina", "sonovisivel", "tecidos moles", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "kemis-modelos",
+        question: "Qual a diferença entre Kemis H1 e H3?",
+        answer:
+          "O Kemis H1 é indicado para incisões de 3 a 5 mm e o Kemis H3 para incisões de 7 a 15 mm, com lâminas de desenhos específicos.",
+        keywords: ["h1", "h3", "modelos", "incisao", "3 a 5", "7 a 15"],
+        suggested: true,
+      },
+      {
+        id: "kemis-indicacoes",
+        question: "Quais condições podem ser tratadas com o Kemis?",
+        answer:
+          "O material cita túnel do carpo, dedo em gatilho, De Quervain, epicondilite, síndrome do pronador e síndrome compartimental.",
+        keywords: ["indicacoes", "tunel do carpo", "gatilho", "de quervain", "epicondilite", "pronador"],
+        suggested: true,
+      },
+      {
+        id: "kemis-ultrassom",
+        question: "O procedimento pode ser guiado por ultrassom?",
+        answer:
+          "Sim. O material informa que o procedimento pode ser guiado por ultrassom e que as lâminas são sonovisíveis.",
+        keywords: ["ultrassom", "usg", "guiado", "sonovisivel"],
+      },
+    ],
+  }),
+
+  "sistema-lavagem-pulsatil-dafa": knowledge({
+    slug: "sistema-lavagem-pulsatil-dafa",
+    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Sistema portátil de lavagem pulsátil para limpeza e desbridamento de tecidos.",
+          "Fornecido em estojo de PVC e embalagem cirúrgica.",
+        ],
+      },
+      {
+        title: "Características",
+        items: [
+          "Bateria interna e uso portátil.",
+          "Duas velocidades de pulso: rápida e lenta.",
+          "Clipe de parada de água.",
+          "Pontas de pulverização em leque para áreas extensas.",
+        ],
+      },
+      {
+        title: "Indicações",
+        items: [
+          "Cirurgias ortopédicas.",
+          "Feridas crônicas e lesões traumáticas.",
+          "Queimaduras e infecções em áreas cirúrgicas.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "lavagem-pulsatil-resumo",
+        question: "O que é o Sistema de Lavagem Pulsátil?",
+        answer:
+          "É um sistema portátil com bateria interna para limpeza e desbridamento de tecidos, com duas velocidades de pulso e pontas de pulverização em leque.",
+        keywords: ["o que e", "lavagem pulsatil", "pulsatil", "desbridamento", "portatil", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "lavagem-pulsatil-indicacoes",
+        question: "Para que o sistema é indicado?",
+        answer:
+          "O catálogo indica limpeza e desbridamento em cirurgias ortopédicas, feridas crônicas, lesões traumáticas, queimaduras e infecções em áreas cirúrgicas.",
+        keywords: ["indicacoes", "ortopedia", "feridas", "queimaduras", "trauma"],
+        suggested: true,
+      },
+      {
+        id: "lavagem-pulsatil-controle",
+        question: "Como é o controle de fluxo?",
+        answer:
+          "O sistema possui duas velocidades de pulso, rápida e lenta, além de um clipe de parada de água para maior controle durante o procedimento.",
+        keywords: ["controle", "fluxo", "velocidade", "pulso", "clipe"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "cleanup-desbridador-irrigador-feridas": knowledge({
+    slug: "cleanup-desbridador-irrigador-feridas",
+    sourceNote: "Resumo baseado no material explicativo CleanUp da Luniv.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Desbridador e irrigador de feridas por micro pulverização.",
+          "Converte soro fisiológico em microgotas com oxigênio hospitalar.",
+        ],
+      },
+      {
+        title: "Características",
+        items: [
+          "Microgotas de 5 a 100 µm e velocidade de até 200 m/s.",
+          "Pressão ajustável de 4 a 15 psi.",
+          "Consumo de cerca de 5 ml de soro fisiológico por minuto.",
+          "Jato frio, portátil e sem necessidade de energia fixa.",
+        ],
+      },
+      {
+        title: "Aplicações",
+        items: [
+          "Queimaduras, feridas infectadas e pós-operatórias.",
+          "Úlcera do pé diabético, por pressão, venosa ou arterial.",
+          "Fasciíte necrosante e abscesso perianal.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "cleanup-resumo",
+        question: "O que é o CleanUp?",
+        answer:
+          "O CleanUp é um desbridador e irrigador de feridas que converte soro fisiológico em microgotas para limpeza e remoção de tecido necrótico e resíduos.",
+        keywords: ["o que e", "cleanup", "desbridador", "irrigador", "feridas", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "cleanup-pressao",
+        question: "Qual a pressão de trabalho do CleanUp?",
+        answer:
+          "A pressão pode ser ajustada de 4 a 15 psi, conforme o tipo de ferida e o objetivo do procedimento.",
+        keywords: ["pressao", "psi", "4 a 15", "ajustavel"],
+        suggested: true,
+      },
+      {
+        id: "cleanup-indicacoes",
+        question: "Quais feridas podem ser tratadas?",
+        answer:
+          "O material cita queimaduras, feridas infectadas e pós-operatórias, úlceras do pé diabético, por pressão, venosas e arteriais, fasciíte necrosante e abscesso perianal.",
+        keywords: ["indicacoes", "queimadura", "ulcera", "diabetico", "pressao", "fasciite"],
+        suggested: true,
+      },
+      {
+        id: "cleanup-uso",
+        question: "Como o jato deve ser aplicado?",
+        answer:
+          "O material orienta manter o jato a 90° da superfície e a cerca de 4 mm de distância, cobrindo de 2 a 3 cm² por minuto.",
+        keywords: ["uso", "angulo", "90", "distancia", "4 mm", "aplicacao"],
+      },
+    ],
+  }),
+
+  "osteovac-desbridamento-osseo": knowledge({
+    slug: "osteovac-desbridamento-osseo",
+    sourceNote: "Resumo baseado no material OsteoVac da Luniv.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Dispositivo estéril e descartável para desbridamento ósseo com aspiração.",
+          "Projetado para remoção controlada de osso esponjoso comprometido.",
+        ],
+      },
+      {
+        title: "Características",
+        items: [
+          "Câmara translúcida com janela de visualização em tempo real.",
+          "Haste de desobstrução para manter a aspiração.",
+          "Compatível com sistemas de vácuo hospitalar padrão.",
+          "Diâmetros de 5 mm, 6 mm, 8 mm e 9 mm.",
+        ],
+      },
+      {
+        title: "Indicações",
+        items: [
+          "Osteomielite aguda ou crônica.",
+          "Necrose e infecção óssea.",
+          "Desbridamento de fraturas e traumas.",
+          "Apoio a cirurgias ortopédicas e de prótese.",
+          "Curetagem e biópsia de tumores e cistos.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "osteovac-resumo",
+        question: "O que é o OsteoVac?",
+        answer:
+          "O OsteoVac é um sistema estéril e descartável para desbridamento ósseo com aspiração, indicado para remoção de osso infectado ou necrótico.",
+        keywords: ["o que e", "osteovac", "desbridamento", "osseo", "aspiracao", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "osteovac-diametros",
+        question: "Quais diâmetros estão disponíveis?",
+        answer: "O sistema está disponível em 5 mm, 6 mm, 8 mm e 9 mm.",
+        keywords: ["diametros", "5 mm", "6 mm", "8 mm", "9 mm", "tamanhos"],
+        suggested: true,
+      },
+      {
+        id: "osteovac-indicacoes",
+        question: "Quais são as indicações do OsteoVac?",
+        answer:
+          "O material indica osteomielite, necrose e infecção óssea, desbridamento de fraturas e traumas, apoio a cirurgias ortopédicas e de prótese, além de curetagem e biópsia.",
+        keywords: ["indicacoes", "osteomielite", "necrose", "infeccao", "fratura", "biopsia"],
+        suggested: true,
+      },
+      {
+        id: "osteovac-componentes",
+        question: "Quais são os componentes do sistema?",
+        answer:
+          "O sistema inclui cânula de aspiração óssea com extensão para vácuo e haste de desobstrução para limpeza da câmara durante o procedimento.",
+        keywords: ["componentes", "canula", "extensao", "vacuo", "haste", "desobstrucao"],
+      },
+    ],
+  }),
+
+  "rapidlink-sistema-reparo-meniscal": knowledge({
+    slug: "rapidlink-sistema-reparo-meniscal",
+    sourceNote: "Resumo baseado no folheto e na técnica cirúrgica do RapidLink.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Sistema all-inside para reparo meniscal.",
+          "Utiliza implantes de PEEK e fio WilSuture Ultra #2-0.",
+        ],
+      },
+      {
+        title: "Características",
+        items: [
+          "Nó deslizante pré-amarrado, sem nós intra-articulares.",
+          "Ponteiras reta, curva 17° e curva reversa 5°.",
+          "Tubo limitador de profundidade e cursor de ativação T2.",
+          "Implantação passiva T1 e ativa T2.",
+        ],
+      },
+      {
+        title: "Indicações",
+        items: [
+          "Reparo de menisco.",
+          "Procedimentos de transplante de aloenxerto.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "rapidlink-resumo",
+        question: "O que é o RapidLink?",
+        answer:
+          "O RapidLink é um sistema all-inside para reparo meniscal, com implantes de PEEK, sutura WilSuture Ultra #2-0 e nó deslizante pré-amarrado.",
+        keywords: ["o que e", "rapidlink", "menisco", "meniscal", "all inside", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "rapidlink-modelos",
+        question: "Quais modelos de ponta estão disponíveis?",
+        answer:
+          "O sistema está disponível com ponta reta, curva 17° e curva reversa 5°, com os códigos 800100400, 800100500 e 800100600.",
+        keywords: ["modelos", "ponta", "reta", "curva", "reversa", "800100400", "800100500", "800100600"],
+        suggested: true,
+      },
+      {
+        id: "rapidlink-tecnica",
+        question: "Como funciona a implantação T1 e T2?",
+        answer:
+          "O material descreve implantação passiva T1 e ativa T2. O limitador de profundidade é ajustado após a medição da lesão, e o cursor ativa o implante T2.",
+        keywords: ["t1", "t2", "tecnica", "implantacao", "limitador", "profundidade"],
+        suggested: true,
+      },
+      {
+        id: "rapidlink-contraindicacoes",
+        question: "Quais contraindicações são descritas no material?",
+        answer:
+          "O material cita condições patológicas nos tecidos moles que impeçam a fixação segura do dispositivo e hipersensibilidade conhecida ao material do implante.",
+        keywords: ["contraindicacao", "contraindicacoes", "tecidos moles", "hipersensibilidade", "implante"],
+      },
+      {
+        id: "rapidlink-video",
+        question: "Existe vídeo do RapidLink?",
+        answer:
+          "Sim. A página do produto RapidLink inclui um vídeo demonstrativo do sistema, além do folheto e da técnica cirúrgica.",
+        keywords: ["video", "demonstrativo", "assistir", "rapidlink"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "twinaccord-empurrador-cortador-sutura": knowledge({
+    slug: "twinaccord-empurrador-cortador-sutura",
+    sourceNote: "Resumo baseado no folheto RapidLink e TwinAccord.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Empurrador de nó e cortador de sutura descartável.",
+          "Usado em conjunto com o sistema de reparo meniscal.",
+        ],
+      },
+      {
+        title: "Características",
+        items: [
+          "Borda em arco para eficiência de corte.",
+          "Revestimento de nitreto de titânio.",
+          "Adequado para suturas #2-0 e #0.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "twinaccord-resumo",
+        question: "O que é o TwinAccord?",
+        answer:
+          "O TwinAccord é um empurrador de nó e cortador de sutura descartável, com borda em arco e revestimento de nitreto de titânio.",
+        keywords: ["o que e", "twinaccord", "empurrador", "cortador", "sutura", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "twinaccord-suturas",
+        question: "Quais suturas o TwinAccord corta?",
+        answer: "O instrumento é adequado para o corte de suturas #2-0 e #0.",
+        keywords: ["suturas", "2-0", "0", "corte"],
+        suggested: true,
+      },
+      {
+        id: "twinaccord-codigo",
+        question: "Qual é o código do TwinAccord?",
+        answer: "O código informado no material é 810600200.",
+        keywords: ["codigo", "810600200", "referencia"],
+      },
+    ],
+  }),
+
+  "equipo-irrigacao-flosteady-aequ10": knowledge({
+    slug: "equipo-irrigacao-flosteady-aequ10",
+    sourceNote: "Resumo baseado no catálogo Volmed, página 28.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Equipo de irrigação para uso com bomba de infusão.",
+          "Compatível com Stryker Flosteady.",
+        ],
+      },
+      {
+        title: "Aplicação",
+        items: [
+          "Cirurgias artroscópicas e histeroscópicas.",
+          "Proporciona distensão da articulação e irrigação.",
+          "Auxilia na visibilidade e na manipulação dos instrumentais.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "flosteady-resumo",
+        question: "O que é o Equipo de Irrigação Flosteady?",
+        answer:
+          "É um equipo de irrigação compatível com Stryker Flosteady, utilizado com bomba de infusão em cirurgias artroscópicas e histeroscópicas.",
+        keywords: ["o que e", "flosteady", "equipo", "irrigacao", "artroscopia", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "flosteady-compatibilidade",
+        question: "Com qual sistema o equipo é compatível?",
+        answer: "O equipo é compatível com Stryker Flosteady e tem o código AEQU10.",
+        keywords: ["compatibilidade", "stryker", "flosteady", "aequ10", "codigo"],
+        suggested: true,
+      },
+      {
+        id: "flosteady-uso",
+        question: "Em quais cirurgias o equipo é utilizado?",
+        answer:
+          "O material indica uso em cirurgias artroscópicas e histeroscópicas, em conjunto com a bomba de infusão.",
+        keywords: ["uso", "cirurgias", "artroscopicas", "histeroscopicas", "bomba"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "neuragen-guia-de-nervo": knowledge({
+    slug: "neuragen-guia-de-nervo",
+    sourceNote: "Resumo baseado no guia NeuraGen e NeuraWrap da Integra.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Guia de nervo de colágeno tipo I absorvível.",
+          "Cria um conduto para o crescimento axonal em lacunas nervosas.",
+        ],
+      },
+      {
+        title: "Características",
+        items: [
+          "Colágeno tipo I altamente purificado.",
+          "Estrutura porosa e membrana semipermeável.",
+          "Completamente absorvível.",
+        ],
+      },
+      {
+        title: "Tamanhos",
+        items: [
+          "Diâmetros de 1,5 mm a 7 mm.",
+          "Comprimentos de 2 cm e 3 cm.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "neuragen-resumo",
+        question: "O que é o NeuraGen?",
+        answer:
+          "O NeuraGen é um guia de nervo de colágeno absorvível que cria um conduto para o crescimento axonal em lacunas de nervos periféricos.",
+        keywords: ["o que e", "neuragen", "guia de nervo", "colageno", "nervo periferico", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "neuragen-tamanhos",
+        question: "Quais tamanhos estão disponíveis?",
+        answer:
+          "O guia está disponível com diâmetros de 1,5 mm a 7 mm e comprimentos de 2 cm e 3 cm.",
+        keywords: ["tamanhos", "diametros", "1,5", "7 mm", "2 cm", "3 cm"],
+        suggested: true,
+      },
+      {
+        id: "neuragen-material",
+        question: "Qual é o material do NeuraGen?",
+        answer:
+          "O NeuraGen é feito de colágeno tipo I altamente purificado, com estrutura porosa e membrana semipermeável, e é completamente absorvível.",
+        keywords: ["material", "colageno", "tipo i", "absorvivel", "poroso"],
+        suggested: true,
+      },
+      {
+        id: "neuragen-indicacoes",
+        question: "Para que o NeuraGen é indicado?",
+        answer:
+          "O material indica o guia para reparo de nervos periféricos e para substituir o enxerto de nervo em lacunas de curto intervalo.",
+        keywords: ["indicacoes", "reparo", "nervo", "enxerto", "lacuna"],
+      },
+    ],
+  }),
+
+  "neurawrap-protetor-de-nervo": knowledge({
+    slug: "neurawrap-protetor-de-nervo",
+    sourceNote: "Resumo baseado no guia NeuraGen e NeuraWrap da Integra.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Protetor de nervo de colágeno absorvível.",
+          "Possui fenda longitudinal para facilitar a colocação sobre o nervo.",
+        ],
+      },
+      {
+        title: "Características",
+        items: [
+          "Invólucro não constritivo e resistente à compressão.",
+          "Membrana semipermeável.",
+          "Completamente absorvível.",
+        ],
+      },
+      {
+        title: "Tamanhos",
+        items: [
+          "Diâmetros de 3 mm, 5 mm, 7 mm e 10 mm.",
+          "Comprimentos de 2 cm e 4 cm.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "neurawrap-resumo",
+        question: "O que é o NeuraWrap?",
+        answer:
+          "O NeuraWrap é um protetor de nervo de colágeno absorvível que envolve nervos periféricos lesionados, com fenda longitudinal para facilitar a colocação.",
+        keywords: ["o que e", "neurawrap", "protetor", "nervo", "colageno", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "neurawrap-tamanhos",
+        question: "Quais tamanhos estão disponíveis?",
+        answer:
+          "O protetor está disponível com diâmetros de 3 mm, 5 mm, 7 mm e 10 mm, nos comprimentos de 2 cm e 4 cm.",
+        keywords: ["tamanhos", "diametros", "3 mm", "5 mm", "7 mm", "10 mm", "2 cm", "4 cm"],
+        suggested: true,
+      },
+      {
+        id: "neurawrap-indicacoes",
+        question: "Para que o NeuraWrap é indicado?",
+        answer:
+          "O material indica proteção de nervos periféricos lesionados, neurólise e prevenção de aderências e formação de neuroma.",
+        keywords: ["indicacoes", "protecao", "neuro", "neurolise", "neuroma", "aderencia"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "kit-vertebroplastia-dafa": knowledge({
+    slug: "kit-vertebroplastia-dafa",
+    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Kit para vertebroplastia com componentes para preparo e injeção do cimento.",
+          "Inclui cânula, agulha para biópsia, seringa de alta pressão, tubo de conexão, cuba, espátula e conector Luer Lock.",
+        ],
+      },
+      {
+        title: "Modelos",
+        items: [
+          "Kit para Vertebroplastia Unilateral 9G/15 cm.",
+          "Kit para Vertebroplastia Bilateral 9G/15 cm.",
+        ],
+      },
+      {
+        title: "Características",
+        items: [
+          "Aço inoxidável AISI 304.",
+          "Produto de uso único, apirogênico e livre de látex.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "vertebroplastia-resumo",
+        question: "O que é o Kit para Vertebroplastia?",
+        answer:
+          "É um kit estéril para vertebroplastia com cânula, agulha de biópsia, seringa de alta pressão, tubo de conexão, cuba, espátula e conector Luer Lock.",
+        keywords: ["o que e", "vertebroplastia", "kit", "coluna", "cimento", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "vertebroplastia-modelos",
+        question: "Quais modelos estão disponíveis?",
+        answer:
+          "O catálogo lista os modelos unilateral e bilateral, ambos 9G/15 cm.",
+        keywords: ["modelos", "unilateral", "bilateral", "9g", "15 cm"],
+        suggested: true,
+      },
+      {
+        id: "vertebroplastia-indicacoes",
+        question: "Qual é a indicação do kit?",
+        answer: "O kit é indicado para o tratamento de fraturas por compressão vertebral.",
+        keywords: ["indicacao", "fratura", "compressao", "vertebral"],
+      },
+    ],
+  }),
+
+  "kit-discografia-exact-disk-dafa": knowledge({
+    slug: "kit-discografia-exact-disk-dafa",
+    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Kit para discografia com cânula guia, cânula introdutora e insuflador mecânico de alta pressão.",
+          "Inclui torneira de 3 vias e conector Luer Lock.",
+        ],
+      },
+      {
+        title: "Aplicação",
+        items: [
+          "Avaliação de doenças degenerativas e danos estruturais nos discos intervertebrais.",
+          "Diferenciação de discos sintomáticos e assintomáticos por meio do escape de contraste.",
+          "Indicação de procedimentos minimamente invasivos intradiscais.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "discografia-resumo",
+        question: "O que é o Kit de Discografia Exact Disk?",
+        answer:
+          "É um kit com cânulas, insuflador de alta pressão, torneira de 3 vias e conector Luer Lock para avaliação intradiscal.",
+        keywords: ["o que e", "discografia", "exact disk", "disco", "coluna", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "discografia-componentes",
+        question: "Quais componentes acompanham o kit?",
+        answer:
+          "O kit inclui cânula guia, cânula introdutora, insuflador mecânico de alta pressão com sistema de leitura, torneira de 3 vias e conector Luer Lock.",
+        keywords: ["componentes", "canula guia", "introdutora", "insuflador", "luer"],
+        suggested: true,
+      },
+      {
+        id: "discografia-indicacoes",
+        question: "Para que serve a discografia?",
+        answer:
+          "O material indica avaliação de discos intervertebrais e apoio à indicação de procedimentos minimamente invasivos intradiscais, como a discoanalgesia.",
+        keywords: ["indicacoes", "discoanalgesia", "diagnostico", "disco", "contraste"],
+      },
+    ],
+  }),
+
+  "cimento-osseo-subiton-vtp": knowledge({
+    slug: "cimento-osseo-subiton-vtp",
+    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Cimento ósseo acrílico para vertebroplastia.",
+          "Apresenta baixa temperatura de polimerização e alta radiopacidade.",
+        ],
+      },
+      {
+        title: "Composição e manuseio",
+        items: [
+          "40% de sulfato de bário.",
+          "Baixa viscosidade inicial.",
+          "Longo tempo de trabalho.",
+        ],
+      },
+      {
+        title: "Indicações",
+        items: [
+          "Preenchimento de corpos vertebrais com osteoporose.",
+          "Infiltrações tumorais benignas ou malignas.",
+          "Malformações vasculares e casos selecionados de trauma.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "subiton-vtp-resumo",
+        question: "O que é o Subiton VTP?",
+        answer:
+          "O Subiton VTP é um cimento ósseo acrílico para vertebroplastia, com baixa temperatura de polimerização, alta radiopacidade e 40% de sulfato de bário.",
+        keywords: ["o que e", "subiton", "vtp", "cimento", "vertebroplastia", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "subiton-vtp-composicao",
+        question: "Qual a composição do Subiton VTP?",
+        answer:
+          "O material informa 40% de sulfato de bário, baixa viscosidade inicial e longo tempo de trabalho.",
+        keywords: ["composicao", "sulfato de bario", "40", "viscosidade", "tempo de trabalho"],
+        suggested: true,
+      },
+      {
+        id: "subiton-vtp-indicacoes",
+        question: "Quais são as indicações do Subiton VTP?",
+        answer:
+          "O cimento é indicado para preenchimento de corpos vertebrais com osteoporose, infiltrações tumorais, malformações vasculares e casos selecionados de trauma.",
+        keywords: ["indicacoes", "osteoporose", "tumor", "malformacao", "trauma"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "kit-cifoplastia-dafa": knowledge({
+    slug: "kit-cifoplastia-dafa",
+    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Sistema para cifoplastia com balões, manômetros, cânulas e seringa de vácuo.",
+          "Auxilia na estabilização de fraturas vertebrais e na restauração da altura do corpo vertebral.",
+        ],
+      },
+      {
+        title: "Composição",
+        items: [
+          "Dois manômetros analógicos e dois balões de alta resistência.",
+          "Cânulas de acesso, fios guia, agulha para biópsia e mandril.",
+          "Seringa de vácuo com travamento automático.",
+        ],
+      },
+      {
+        title: "Modelos",
+        items: ["Cifoplastia 10 mm e Cifoplastia 15 mm."],
+      },
+    ],
+    entries: [
+      {
+        id: "cifoplastia-resumo",
+        question: "O que é o Kit de Cifoplastia?",
+        answer:
+          "É um sistema com balões, manômetros, cânulas e seringa de vácuo para estabilização de fraturas vertebrais e restauração da altura do corpo vertebral.",
+        keywords: ["o que e", "cifoplastia", "kit", "vertebra", "balao", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "cifoplastia-composicao",
+        question: "Quais componentes acompanham o kit?",
+        answer:
+          "O kit inclui dois manômetros, dois balões, cânulas de acesso e dilatadoras, fios guia, agulha para biópsia, mandril e seringa de vácuo.",
+        keywords: ["componentes", "manometros", "baloes", "canulas", "seringa", "vacuo"],
+        suggested: true,
+      },
+      {
+        id: "cifoplastia-indicacoes",
+        question: "Para que a cifoplastia é indicada?",
+        answer:
+          "O material indica correção de deformidades e restauração da altura do corpo vertebral.",
+        keywords: ["indicacoes", "deformidade", "altura", "vertebra"],
+      },
+    ],
+  }),
+
+  "kit-biopsia-vertebral-dafa": knowledge({
+    slug: "kit-biopsia-vertebral-dafa",
+    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Kit para coleta de tecido ósseo ou medular em pacientes com tumor ou infecção vertebral.",
+          "Utiliza cânula ETR para abordagem minimamente invasiva.",
+        ],
+      },
+      {
+        title: "Aplicação",
+        items: [
+          "Avaliação citológica e histológica.",
+          "Coleta rápida e minimamente invasiva.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "biopsia-vertebral-resumo",
+        question: "O que é o Kit de Biópsia Vertebral?",
+        answer:
+          "É um kit com cânula ETR para coleta de tecido ósseo ou medular em pacientes com tumor ou infecção vertebral.",
+        keywords: ["o que e", "biopsia", "vertebral", "canula etr", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "biopsia-vertebral-indicacoes",
+        question: "Para que o kit é indicado?",
+        answer:
+          "O kit é indicado para coleta de amostras de tecido ósseo ou medular para avaliação citológica e histológica.",
+        keywords: ["indicacoes", "coleta", "tecido", "citologia", "histologia"],
+        suggested: true,
+      },
+      {
+        id: "biopsia-vertebral-vantagem",
+        question: "Qual a vantagem da cânula ETR?",
+        answer:
+          "O material descreve coleta rápida e minimamente invasiva, sem operação de desvio dolorosa.",
+        keywords: ["vantagem", "etr", "rapida", "minimamente invasiva"],
+      },
+    ],
+  }),
+
+  "kit-aspiracao-irrigacao-cirurgica-dafa": knowledge({
+    slug: "kit-aspiracao-irrigacao-cirurgica-dafa",
+    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Kit descartável de aspiração cirúrgica com sistema de irrigação.",
+          "Possui sonda interna auto-limpante.",
+        ],
+      },
+      {
+        title: "Características",
+        items: [
+          "Tubo flexível e versátil.",
+          "Produto apirogênico, de uso único e livre de látex.",
+          "Modelos 2,0 x 130 mm e 4,0 x 130 mm.",
+        ],
+      },
+      {
+        title: "Indicações",
+        items: ["Cirurgias de crânio, coluna e hipófise."],
+      },
+    ],
+    entries: [
+      {
+        id: "aspiracao-irrigacao-resumo",
+        question: "O que é o Kit de Aspiração e Irrigação?",
+        answer:
+          "É um dispositivo descartável de aspiração auto-limpante com sistema de irrigação, usado em cirurgias de crânio, coluna e hipófise.",
+        keywords: ["o que e", "aspiracao", "irrigacao", "cirurgica", "auto limpante", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "aspiracao-irrigacao-modelos",
+        question: "Quais modelos estão disponíveis?",
+        answer: "O catálogo lista os modelos 2,0 x 130 mm e 4,0 x 130 mm.",
+        keywords: ["modelos", "2,0", "4,0", "130 mm", "tamanhos"],
+        suggested: true,
+      },
+      {
+        id: "aspiracao-irrigacao-indicacoes",
+        question: "Em quais cirurgias o kit é indicado?",
+        answer: "O kit é indicado para cirurgias de crânio, coluna e hipófise.",
+        keywords: ["indicacoes", "cranio", "coluna", "hipofise"],
+      },
+    ],
+  }),
+
+  "lamina-pro-cut-dafa": knowledge({
+    slug: "lamina-pro-cut-dafa",
+    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Lâmina descartável para cortes precisos em cirurgia aberta e endoscópica da base do crânio.",
+          "Disponível nas versões reta e angulada de 3,2 mm.",
+        ],
+      },
+      {
+        title: "Características",
+        items: [
+          "Aço inoxidável de alto padrão.",
+          "Esterilizada por radiação gama.",
+          "Produto de uso único e apirogênico.",
+        ],
+      },
+      {
+        title: "Indicações",
+        items: [
+          "Microcirurgias neurológicas.",
+          "Discectomias e ressecção de tumores.",
+          "Aneurismas, AVMs e descompressões microvasculares.",
+          "Dissecção de nervos e vasos.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "pro-cut-resumo",
+        question: "O que é a Lâmina Pró-Cut?",
+        answer:
+          "É uma lâmina descartável de aço inoxidável para cortes precisos em cirurgia aberta e endoscópica da base do crânio, disponível reta e angulada.",
+        keywords: ["o que e", "pro cut", "lamina", "cranio", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "pro-cut-modelos",
+        question: "Quais modelos estão disponíveis?",
+        answer: "A lâmina está disponível em 3,2 mm reta e 3,2 mm angulada.",
+        keywords: ["modelos", "3,2", "reta", "angulada"],
+        suggested: true,
+      },
+      {
+        id: "pro-cut-indicacoes",
+        question: "Quais são as indicações da Lâmina Pró-Cut?",
+        answer:
+          "O material cita microcirurgias neurológicas, discectomias, ressecção de tumores, aneurismas, AVMs, descompressões microvasculares e dissecção de nervos e vasos.",
+        keywords: ["indicacoes", "neurologia", "discectomia", "tumor", "aneurisma", "avm"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "pontas-de-piezo-volmed": knowledge({
+    slug: "pontas-de-piezo-volmed",
+    sourceNote: "Resumo baseado no manual das Pontas de Piezo Volmed.",
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Família de insertos para aparelhos de micro vibração ultrassônica.",
+          "Destinados a cortar, perfurar, descascar e polir ossos e tecidos rígidos.",
+        ],
+      },
+      {
+        title: "Características",
+        items: [
+          "Aço inoxidável AISI 420B.",
+          "Compatíveis com MECTRON, NSK, Woodpecker e SATELEC.",
+          "Estéreis por óxido de etileno e recomendadas para uso único.",
+        ],
+      },
+      {
+        title: "Modelos",
+        items: [
+          "US1, US1L, US1R, US2, US5, US6, US6L, US6R.",
+          "USN3, USN4, USN7, USN8, BS1, UL1, UL2, UL3, UL4, UP6 e US9.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "piezo-resumo",
+        question: "O que são as Pontas de Piezo Volmed?",
+        answer:
+          "São insertos de aço inoxidável para aparelhos de micro vibração ultrassônica, usados para cortar, perfurar, descascar e polir ossos e tecidos rígidos.",
+        keywords: ["o que e", "ponta de piezo", "piezo", "ultrassom", "osso", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "piezo-compatibilidade",
+        question: "Com quais equipamentos as pontas são compatíveis?",
+        answer:
+          "O manual informa compatibilidade com equipamentos MECTRON, NSK, Woodpecker e SATELEC.",
+        keywords: ["compatibilidade", "mectron", "nsk", "woodpecker", "satelec"],
+        suggested: true,
+      },
+      {
+        id: "piezo-modelos",
+        question: "Quais modelos de ponta existem?",
+        answer:
+          "A linha inclui modelos como US1, US1L, US1R, US2, US5, US6, US6L, US6R, USN3, USN4, BS1, UL1 a UL4, UP6, US9 e USN7/8.",
+        keywords: ["modelos", "us1", "us2", "us6", "ul1", "up6", "us9"],
+        suggested: true,
+      },
+      {
+        id: "piezo-indicacoes",
+        question: "Para que as pontas são indicadas?",
+        answer:
+          "O material indica cortes ósseos, osteotomias, cirurgia maxilofacial, otorrinolaringologia e extração de enxertos ósseos.",
+        keywords: ["indicacoes", "osteotomia", "maxilofacial", "otorrino", "enxerto"],
+      },
+    ],
+  }),
+
+  "canulas-inovo-bloqueio-radiofrequencia": knowledge({
+    slug: "canulas-inovo-bloqueio-radiofrequencia",
+    sourceNote: "Resumo baseado no portfólio de cânulas para bloqueio e radiofrequência.",
+    limited: true,
+    summary: [
+      {
+        title: "O que é",
+        items: [
+          "Linha de cânulas e introdutores para bloqueio de dor, radiofrequência, rizotomia e injeção.",
+          "Inclui modelos retos e curvos, com diferentes comprimentos e calibres.",
+        ],
+      },
+      {
+        title: "Modelos citados",
+        items: [
+          "Introdutores canulados XEPRF TOP de 60, 100 e 150 mm.",
+          "Kits Evo Human e Evo Plus.",
+          "Cânulas para radiofrequência retas e curvas.",
+          "Cânulas para rizotomia e injeção.",
+        ],
+      },
+      {
+        title: "Aplicações",
+        items: [
+          "Bloqueio de nervos periféricos e facetários.",
+          "Bloqueio transforaminal e injeção de anestésico.",
+          "Radiofrequência e rizotomia.",
+          "Procedimentos guiados por ultrassom ou fluoroscopia.",
+        ],
+      },
+    ],
+    entries: [
+      {
+        id: "canulas-inovo-resumo",
+        question: "O que é a linha de Cânulas Inovo?",
+        answer:
+          "É uma linha de cânulas e introdutores para bloqueio de dor, radiofrequência, rizotomia e injeção, com modelos retos e curvos.",
+        keywords: ["o que e", "canulas", "inovo", "bloqueio", "radiofrequencia", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "canulas-inovo-modelos",
+        question: "Quais modelos e medidas são citados?",
+        answer:
+          "O portfólio cita introdutores XEPRF TOP de 60, 100 e 150 mm, kits Evo Human e Evo Plus, além de cânulas para radiofrequência, rizotomia e injeção.",
+        keywords: ["modelos", "medidas", "xeprf", "60", "100", "150", "evo human", "evo plus"],
+        suggested: true,
+      },
+      {
+        id: "canulas-inovo-aplicacoes",
+        question: "Para quais procedimentos a linha é indicada?",
+        answer:
+          "O material indica bloqueios de nervos periféricos e facetários, bloqueio transforaminal, radiofrequência, rizotomia e injeção de anestésico.",
+        keywords: ["aplicacoes", "bloqueio", "nervo", "facetario", "transforaminal", "rizotomia"],
+        suggested: true,
+      },
+      {
+        id: "canulas-inovo-guia",
+        question: "Os procedimentos podem ser guiados por imagem?",
+        answer:
+          "Sim. O material cita procedimentos guiados por ultrassom ou fluoroscopia.",
+        keywords: ["ultrassom", "fluoroscopia", "guia", "imagem"],
       },
     ],
   }),

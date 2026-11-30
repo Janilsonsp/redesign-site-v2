@@ -1,9 +1,18 @@
 import { lazy, Suspense, useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowUpRight, Check, FileText, Maximize2, MessageCircle, X } from "lucide-react";
+import {
+  ArrowUpRight,
+  Check,
+  FileText,
+  Maximize2,
+  MessageCircle,
+  PlayCircle,
+  X,
+} from "lucide-react";
 import Seo from "@/components/Seo";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ProductCard from "@/components/ProductCard";
+import ProductVideo from "@/components/ProductVideo";
 import QuoteForm from "@/components/QuoteForm";
 const TechnicalSheetDialog = lazy(() => import("@/components/TechnicalSheetDialog"));
 import NotFound from "@/pages/NotFound";
@@ -12,8 +21,8 @@ import {
   getProduct,
   getRelatedProducts,
 } from "@/data/products";
-import { breadcrumbJsonLd, productJsonLd } from "@/lib/seo";
-import { trackProductView } from "@/lib/analytics";
+import { breadcrumbJsonLd, productJsonLd, videoJsonLd } from "@/lib/seo";
+import { trackEvent, trackProductView } from "@/lib/analytics";
 import { productWhatsappLink, siteConfig } from "@/config/site";
 
 const ProductDetail = () => {
@@ -75,7 +84,11 @@ const ProductDetail = () => {
         description={product.shortDescription}
         path={`/produtos/${product.slug}`}
         type="article"
-        jsonLd={[productJsonLd(product), breadcrumbJsonLd(breadcrumbItems)]}
+        jsonLd={[
+          productJsonLd(product),
+          breadcrumbJsonLd(breadcrumbItems),
+          ...(product.video ? [videoJsonLd(product)!] : []),
+        ]}
       />
 
       <section className="border-b border-border bg-paper pt-28 md:pt-36">
@@ -186,6 +199,15 @@ const ProductDetail = () => {
                   <FileText className="h-4 w-4" aria-hidden="true" />
                   Mostrar ficha técnica
                 </button>
+                {product.video && (
+                  <a
+                    href="#video-produto"
+                    className="inline-flex h-12 items-center justify-center gap-2 rounded-md border border-border bg-white px-5 text-sm font-semibold text-foreground transition-colors hover:border-gold/50 hover:bg-paper"
+                  >
+                    <PlayCircle className="h-4 w-4" aria-hidden="true" />
+                    Assistir vídeo
+                  </a>
+                )}
               </div>
 
               <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
@@ -237,6 +259,52 @@ const ProductDetail = () => {
           </aside>
         </div>
       </section>
+
+      {product.video && (
+        <section
+          id="video-produto"
+          className="border-y border-white/10 bg-navy-950 py-14 text-white md:py-20"
+        >
+          <div className="container-wide grid gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:items-center lg:gap-14">
+            <div>
+              <p className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-gold">
+                Vídeo do produto
+              </p>
+              <h2 className="mt-3 text-balance text-2xl font-semibold leading-tight md:text-3xl">
+                {product.video.title}
+              </h2>
+              <p className="mt-4 text-sm leading-relaxed text-silver/65 md:text-base">
+                {product.video.description ??
+                  "Assista à demonstração do produto e conheça seus principais componentes."}
+              </p>
+              <a
+                href={productWhatsappLink(product.name)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex h-11 items-center justify-center gap-2 rounded-md bg-[#25D366] px-4 text-sm font-semibold text-white transition-colors hover:bg-[#20BA5A]"
+              >
+                <MessageCircle
+                  className="h-4 w-4"
+                  fill="currentColor"
+                  strokeWidth={0}
+                  aria-hidden="true"
+                />
+                Tirar dúvidas com um especialista
+              </a>
+            </div>
+            <ProductVideo
+              video={product.video}
+              onPlay={() =>
+                trackEvent("product_video_play", {
+                  product_id: product.id,
+                  product_name: product.name,
+                  product_category: product.category,
+                })
+              }
+            />
+          </div>
+        </section>
+      )}
 
       {related.length > 0 && (
         <section className="border-t border-border bg-paper py-14 md:py-20">

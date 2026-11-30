@@ -5,13 +5,13 @@ import { products } from "@/data/products";
 import { whatsappLink } from "@/config/site";
 
 const HeroSection = () => {
-  const easyendo = products.find((product) => product.id === "easyendot");
-  const easycs = products.find((product) => product.id === "easycs");
-  const easypass = products.find((product) => product.id === "easypass-dupla-sutura");
+  const main = products.find((product) => product.id === "rapidlink");
+  const adinizer = products.find((product) => product.id === "adinizer-smart-kit");
+  const initialA = products.find((product) => product.id === "initial-a");
 
-  if (!easyendo || !easycs || !easypass) return null;
+  if (!main || !adinizer || !initialA) return null;
 
-  const mainImage = easyendo.images[0];
+  const mainImage = main.images[0];
 
   return (
     <section className="relative overflow-hidden border-b border-white/10 bg-navy-950 pt-28 text-white md:pt-36">
@@ -93,7 +93,7 @@ const HeroSection = () => {
           <div className="absolute -left-4 top-8 hidden h-24 w-px bg-gradient-to-b from-gold/60 to-transparent lg:block" />
 
           <Link
-            to={`/produtos/${easyendo.slug}`}
+            to={`/produtos/${main.slug}`}
             className="group relative block overflow-hidden rounded-md border border-border bg-white p-5 shadow-soft transition-colors hover:border-gold/50 sm:p-6"
           >
             <span className="pointer-events-none absolute left-0 top-0 h-5 w-5 border-l border-t border-gold/70" aria-hidden="true" />
@@ -102,14 +102,14 @@ const HeroSection = () => {
             <div className="flex items-start justify-between gap-4">
               <div>
                 <p className="font-mono text-[0.6rem] uppercase tracking-[0.16em] text-primary">
-                  Linha easyEndo™
+                  Artroscopia
                 </p>
                 <p className="mt-1 text-sm font-semibold text-foreground">
-                  Grampeador linear articulado
+                  RapidLink® Meniscal Repair
                 </p>
               </div>
               <span className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-muted-foreground">
-                Instrumental
+                All-inside
               </span>
             </div>
 
@@ -128,7 +128,7 @@ const HeroSection = () => {
             </div>
 
             <div className="mt-4 grid grid-cols-3 gap-3 border-t border-border pt-4">
-              {easyendo.specs.slice(0, 3).map((spec) => (
+              {main.specs.slice(0, 3).map((spec) => (
                 <div key={spec.label}>
                   <p className="font-mono text-[0.55rem] uppercase tracking-[0.12em] text-muted-foreground">
                     {spec.label}
@@ -150,7 +150,7 @@ const HeroSection = () => {
           </Link>
 
           <div className="mt-3 grid grid-cols-2 gap-3">
-            {[easycs, easypass].map((product) => {
+            {[adinizer, initialA].map((product) => {
               const image = product.images[0];
 
               return (
@@ -174,10 +174,12 @@ const HeroSection = () => {
                   </div>
                   <div className="min-w-0">
                     <p className="truncate text-xs font-semibold text-foreground">
-                      {product.id === "easycs" ? "easyCS" : "EasyPass"}
+                      {product.id === "adinizer-smart-kit" ? "Adinizer" : "Initial A"}
                     </p>
                     <p className="mt-0.5 font-mono text-[0.55rem] uppercase tracking-[0.1em] text-muted-foreground">
-                      {product.id === "easycs" ? "Grampeador circular" : "Dupla sutura"}
+                      {product.id === "adinizer-smart-kit"
+                        ? "Micronização de gordura"
+                        : "Kit fíbula"}
                     </p>
                   </div>
                   <ArrowUpRight className="ml-auto h-3.5 w-3.5 shrink-0 text-muted-foreground transition-colors group-hover:text-gold" aria-hidden="true" />

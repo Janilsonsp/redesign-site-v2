@@ -6,10 +6,11 @@ import {
   type CatalogCategory,
   type CatalogProduct,
   type CategoryId,
+  type ProductVideo,
   type Spec,
 } from "./catalog";
 
-export type { CatalogCategory, CatalogProduct, CategoryId, Spec };
+export type { CatalogCategory, CatalogProduct, CategoryId, ProductVideo, Spec };
 
 export interface ProductImage {
   src: string;

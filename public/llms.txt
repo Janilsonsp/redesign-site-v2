@@ -1,6 +1,6 @@
 # C3 Surgical Market
 
-> Distribuidora brasileira de instrumentais, implantes e biomateriais cirúrgicos para ortopedia, artroscopia, cirurgia geral/bariátrica e regeneração óssea.
+> Distribuidora brasileira de instrumentais, implantes e biomateriais cirúrgicos para ortopedia, artroscopia, cirurgia geral, traumatologia, coluna e neurocirurgia, tratamento de feridas, controle da dor e regeneração óssea e tecidual.
 
 A C3 Surgical Market atende hospitais, clínicas e profissionais da saúde com um portfólio organizado por especialidade e atendimento consultivo. O site apresenta especificações técnicas, indicações de uso e canais de contato comercial.
 
@@ -8,17 +8,18 @@ A C3 Surgical Market atende hospitais, clínicas e profissionais da saúde com u
 
 - [Início](/): Apresentação da empresa, especialidades, produtos em destaque, diferenciais e contato.
 - [Catálogo](/produtos): Lista completa de produtos com filtro por categoria e busca.
-- [Ortopedia](/especialidades/ortopedia): Cimentos ósseos e espaçadores.
-- [Artroscopia](/especialidades/artroscopia): Instrumentais para joelho, ombro e reparos.
-- [Cirurgia Geral / Bariátrica](/especialidades/cirurgia-geral): Grampeadores, energia ultrassônica e acessos laparoscópicos.
-- [Regeneração Óssea](/especialidades/regeneracao-ossea): Biomateriais e barreiras.
+- [Ortopedia](/especialidades/ortopedia): Cimentos, espaçadores, instrumentais e soluções para cirurgia óssea.
+- [Artroscopia](/especialidades/artroscopia): Instrumentos de precisão, reparo meniscal e irrigação.
+- [Cirurgia Geral / Bariátrica](/especialidades/cirurgia-geral): Grampeadores e acessos laparoscópicos.
+- [Regeneração Óssea e Tecidual](/especialidades/regeneracao-ossea): Biomateriais, géis e tecnologia regenerativa.
+- [Traumatologia](/especialidades/traumatologia): Kits estéreis de fixação para fraturas, osteotomias e artrodeses.
+- [Coluna e Neurocirurgia](/especialidades/coluna-neuro): Soluções para coluna, crânio e regeneração de nervos periféricos.
+- [Tratamento de Feridas](/especialidades/tratamento-feridas): Desbridamento, irrigação e limpeza de feridas.
+- [Controle da Dor](/especialidades/controle-dor): Cânulas e introdutores para bloqueios, radiofrequência e rizotomia.
 - [Política de privacidade](/politica-de-privacidade): Tratamento de dados, cookies e contato.
 
 ## Produtos
 
-- [easyUS™ Tesoura Multifunções](/produtos/easyust-sistema-ultrassonico)
-- [easyEndo™ Grampeador Universal de Corte Linear](/produtos/easyendot-grampeador-universal)
-- [easyCS Grampeador Circular](/produtos/easycs-grampeador-circular)
 - [easyLC Grampeador Linear Cortante](/produtos/easylc-grampeador-linear-cortante)
 - [Trocater Articulado](/produtos/trocater-articulado)
 - [Broca Retrógrada](/produtos/broca-retrograda)
@@ -33,6 +34,27 @@ A C3 Surgical Market atende hospitais, clínicas e profissionais da saúde com u
 - [AktiBone™ Substituto Ósseo Bioativo](/produtos/aktibone-substituto-osseo)
 - [NANOGEL® Substituto Ósseo Injetável](/produtos/nanogel-substituto-osseo-injetavel)
 - [Betamix® Gel Barreira de Adesão](/produtos/betamix-gel-barreira-adesao)
+- [Adinizer® Smart Kit](/produtos/adinizer-smart-kit)
+- [Initial A™ — Kit Fíbula e Sindesmose](/produtos/initial-a-kit-fibula-tornozelo)
+- [Initial R™ Xpert 2.4 — Kit Mão e Punho](/produtos/initial-r-xpert-2-4-kit-mao-punho)
+- [Kemis® H1 e H3 — Lâminas para Liberação Guiada por Ultrassom](/produtos/kemis-h1-h3-laminas-ultrassom)
+- [Sistema de Lavagem Pulsátil DAFA](/produtos/sistema-lavagem-pulsatil-dafa)
+- [CleanUp — Desbridador e Irrigador de Feridas](/produtos/cleanup-desbridador-irrigador-feridas)
+- [OsteoVac — Sistema de Desbridamento Ósseo](/produtos/osteovac-desbridamento-osseo)
+- [RapidLink® — Sistema de Reparo Meniscal All-Inside](/produtos/rapidlink-sistema-reparo-meniscal) — inclui vídeo demonstrativo
+- [TwinAccord® — Empurrador de Nó e Cortador de Sutura](/produtos/twinaccord-empurrador-cortador-sutura)
+- [Equipo de Irrigação Flosteady — AEQU10](/produtos/equipo-irrigacao-flosteady-aequ10)
+- [NeuraGen® — Guia de Nervo](/produtos/neuragen-guia-de-nervo)
+- [NeuraWrap™ — Protetor de Nervo](/produtos/neurawrap-protetor-de-nervo)
+- [Kit para Vertebroplastia DAFA](/produtos/kit-vertebroplastia-dafa)
+- [Kit de Discografia Exact Disk DAFA](/produtos/kit-discografia-exact-disk-dafa)
+- [Cimento Ósseo Subiton VTP](/produtos/cimento-osseo-subiton-vtp)
+- [Kit de Cifoplastia DAFA](/produtos/kit-cifoplastia-dafa)
+- [Kit de Biópsia Vertebral DAFA](/produtos/kit-biopsia-vertebral-dafa)
+- [Kit de Aspiração e Irrigação Cirúrgica DAFA](/produtos/kit-aspiracao-irrigacao-cirurgica-dafa)
+- [Lâmina Pró-Cut DAFA](/produtos/lamina-pro-cut-dafa)
+- [Pontas de Piezo Volmed](/produtos/pontas-de-piezo-volmed)
+- [Cânulas Inovo para Bloqueio e Radiofrequência](/produtos/canulas-inovo-bloqueio-radiofrequencia)
 
 ## Contato
 
