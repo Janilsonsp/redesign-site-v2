@@ -21,12 +21,17 @@ describe("catálogo", () => {
     expect(slugs).not.toContain("easycs-grampeador-circular");
   });
 
-  it("associa o vídeo ao produto RapidLink", () => {
+  it("associa o vídeo aos produtos RapidLink e TwinAccord", () => {
     const rapidlink = catalogProducts.find(
       (product) => product.slug === "rapidlink-sistema-reparo-meniscal",
     );
+    const twinaccord = catalogProducts.find(
+      (product) => product.slug === "twinaccord-empurrador-cortador-sutura",
+    );
     expect(rapidlink?.video?.src).toBe("/video/rapidlink-meniscal-repair.mp4");
     expect(rapidlink?.video?.poster).toContain("rapidlink-sistema-reparo-meniscal");
+    expect(twinaccord?.video?.src).toBe("/video/rapidlink-meniscal-repair.mp4");
+    expect(twinaccord?.video?.poster).toContain("twinaccord-empurrador-cortador-sutura");
   });
 
   it("usa slugs únicos", () => {

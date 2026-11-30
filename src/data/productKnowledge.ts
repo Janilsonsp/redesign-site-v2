@@ -1597,6 +1597,14 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
         answer: "O código informado no material é 810600200.",
         keywords: ["codigo", "810600200", "referencia"],
       },
+      {
+        id: "twinaccord-video",
+        question: "Existe vídeo do RapidLink e TwinAccord?",
+        answer:
+          "Sim. A página do TwinAccord inclui o vídeo demonstrativo do sistema RapidLink, utilizado com o apoio do TwinAccord no reparo meniscal.",
+        keywords: ["video", "demonstrativo", "rapidlink", "twinaccord", "assistir"],
+        suggested: true,
+      },
     ],
   }),
 
