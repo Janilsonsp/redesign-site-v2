@@ -106,8 +106,8 @@ export const additionalCatalogProducts: CatalogProduct[] = [
   },
   {
     id: "lavagem-pulsatil",
-    slug: "sistema-lavagem-pulsatil-dafa",
-    name: "Sistema de Lavagem Pulsátil DAFA",
+    slug: "sistema-lavagem-pulsatil",
+    name: "Sistema de Lavagem Pulsátil",
     category: "tratamento-feridas",
     shortDescription:
       "Sistema portátil com bateria interna e duas velocidades de pulso para limpeza e desbridamento de tecidos em cirurgias ortopédicas, feridas crônicas, traumas, queimaduras e infecções.",
@@ -208,7 +208,7 @@ export const additionalCatalogProducts: CatalogProduct[] = [
     ],
     video: {
       src: "/video/rapidlink-meniscal-repair.mp4",
-      poster: "/images/products/rapidlink-sistema-reparo-meniscal-1200.webp?v=20261130b",
+      poster: "/images/products/rapidlink-sistema-reparo-meniscal-1200.webp?v=20261130c",
       title: "RapidLink® — Sistema de Reparo Meniscal All-Inside",
       description:
         "Vídeo demonstrativo do sistema RapidLink para reparo meniscal all-inside.",
@@ -242,7 +242,7 @@ export const additionalCatalogProducts: CatalogProduct[] = [
     imageKeys: ["twinaccord-empurrador-cortador-sutura"],
     video: {
       src: "/video/rapidlink-meniscal-repair.mp4",
-      poster: "/images/products/twinaccord-empurrador-cortador-sutura-1200.webp?v=20261130b",
+      poster: "/images/products/twinaccord-empurrador-cortador-sutura-1200.webp?v=20261130c",
       title: "RapidLink® e TwinAccord® no reparo meniscal",
       description:
         "Vídeo demonstrativo do sistema RapidLink, utilizado com o apoio do TwinAccord no reparo meniscal.",
@@ -322,8 +322,8 @@ export const additionalCatalogProducts: CatalogProduct[] = [
   },
   {
     id: "kit-vertebroplastia",
-    slug: "kit-vertebroplastia-dafa",
-    name: "Kit para Vertebroplastia DAFA",
+    slug: "kit-vertebroplastia",
+    name: "Kit para Vertebroplastia",
     category: "coluna-neuro",
     shortDescription:
       "Kit estéril para vertebroplastia com cânula, agulha de biópsia, seringa de alta pressão, tubo de conexão, cuba, espátula e conector Luer Lock.",
@@ -341,8 +341,8 @@ export const additionalCatalogProducts: CatalogProduct[] = [
   },
   {
     id: "kit-discografia",
-    slug: "kit-discografia-exact-disk-dafa",
-    name: "Kit de Discografia Exact Disk DAFA",
+    slug: "kit-discografia-exact-disk",
+    name: "Kit de Discografia Exact Disk",
     category: "coluna-neuro",
     shortDescription:
       "Kit com cânula guia, introdutora, insuflador mecânico de alta pressão, torneira de 3 vias e conector Luer Lock para avaliação intradiscal.",
@@ -389,8 +389,8 @@ export const additionalCatalogProducts: CatalogProduct[] = [
   },
   {
     id: "kit-cifoplastia",
-    slug: "kit-cifoplastia-dafa",
-    name: "Kit de Cifoplastia DAFA",
+    slug: "kit-cifoplastia",
+    name: "Kit de Cifoplastia",
     category: "coluna-neuro",
     shortDescription:
       "Sistema com balões, manômetros, cânulas e seringa de vácuo para estabilização de fraturas vertebrais e restauração da altura do corpo vertebral.",
@@ -411,8 +411,8 @@ export const additionalCatalogProducts: CatalogProduct[] = [
   },
   {
     id: "kit-biopsia-vertebral",
-    slug: "kit-biopsia-vertebral-dafa",
-    name: "Kit de Biópsia Vertebral DAFA",
+    slug: "kit-biopsia-vertebral",
+    name: "Kit de Biópsia Vertebral",
     category: "coluna-neuro",
     shortDescription:
       "Kit com cânula ETR para coleta de tecido ósseo ou medular em pacientes com tumor ou infecção vertebral, para avaliação citológica e histológica.",
@@ -429,8 +429,8 @@ export const additionalCatalogProducts: CatalogProduct[] = [
   },
   {
     id: "kit-aspiracao-irrigacao",
-    slug: "kit-aspiracao-irrigacao-cirurgica-dafa",
-    name: "Kit de Aspiração e Irrigação Cirúrgica DAFA",
+    slug: "kit-aspiracao-irrigacao-cirurgica",
+    name: "Kit de Aspiração e Irrigação Cirúrgica",
     category: "coluna-neuro",
     shortDescription:
       "Sistema descartável auto-limpante com sonda interna para aspiração e irrigação em cirurgias de crânio, coluna e hipófise.",
@@ -450,8 +450,8 @@ export const additionalCatalogProducts: CatalogProduct[] = [
   },
   {
     id: "lamina-pro-cut",
-    slug: "lamina-pro-cut-dafa",
-    name: "Lâmina Pró-Cut DAFA",
+    slug: "lamina-pro-cut",
+    name: "Lâmina Pró-Cut",
     category: "coluna-neuro",
     shortDescription:
       "Lâmina descartável de aço inoxidável para cortes precisos em cirurgia aberta e endoscópica da base do crânio, disponível reta e angulada.",
@@ -475,13 +475,13 @@ export const additionalCatalogProducts: CatalogProduct[] = [
   },
   {
     id: "pontas-piezo-volmed",
-    slug: "pontas-de-piezo-volmed",
-    name: "Pontas de Piezo Volmed",
+    slug: "pontas-de-piezo",
+    name: "Pontas de Piezo",
     category: "ortopedia",
     shortDescription:
       "Família de insertos de aço inoxidável para aparelhos de micro vibração ultrassônica, destinados a cortar, perfurar, descascar e polir ossos e tecidos rígidos.",
     description:
-      "As Pontas de Piezo Volmed são insertos utilizados com aparelhos de micro vibração ultrassônica. São fornecidas estéreis por óxido de etileno, recomendadas para uso único e compatíveis com equipamentos Mectron, NSK, Woodpecker e SATELEC.",
+      "As Pontas de Piezo são insertos utilizados com aparelhos de micro vibração ultrassônica. São fornecidas estéreis por óxido de etileno, recomendadas para uso único e compatíveis com equipamentos Mectron, NSK, Woodpecker e SATELEC.",
     benefits: [],
     indications: [
       "Osteotomias e cortes ósseos",

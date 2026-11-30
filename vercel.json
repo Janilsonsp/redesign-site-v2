@@ -21,6 +21,46 @@
       "status": 301,
       "headers": { "Location": "/especialidades/cirurgia-geral" }
     },
+    {
+      "src": "/produtos/kit-vertebroplastia-dafa/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/coluna-neuro" }
+    },
+    {
+      "src": "/produtos/kit-discografia-exact-disk-dafa/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/coluna-neuro" }
+    },
+    {
+      "src": "/produtos/kit-cifoplastia-dafa/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/coluna-neuro" }
+    },
+    {
+      "src": "/produtos/kit-biopsia-vertebral-dafa/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/coluna-neuro" }
+    },
+    {
+      "src": "/produtos/kit-aspiracao-irrigacao-cirurgica-dafa/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/coluna-neuro" }
+    },
+    {
+      "src": "/produtos/lamina-pro-cut-dafa/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/coluna-neuro" }
+    },
+    {
+      "src": "/produtos/sistema-lavagem-pulsatil-dafa/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/tratamento-feridas" }
+    },
+    {
+      "src": "/produtos/pontas-de-piezo-volmed/?",
+      "status": 301,
+      "headers": { "Location": "/especialidades/ortopedia" }
+    },
     { "handle": "filesystem" },
     { "src": "/(.*)", "dest": "/index.html" }
   ],

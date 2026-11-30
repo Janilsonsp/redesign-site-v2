@@ -11,7 +11,17 @@ import { breadcrumbJsonLd, productJsonLd } from "@/lib/seo";
 describe("catálogo", () => {
   it("tem categorias e produtos", () => {
     expect(catalogCategories.length).toBeGreaterThanOrEqual(8);
-    expect(catalogProducts.length).toBeGreaterThanOrEqual(35);
+    expect(catalogProducts.length).toBeGreaterThanOrEqual(74);
+  });
+
+  it("não expõe nomes de fornecedores ou importadores", () => {
+    const text = catalogProducts
+      .map((product) => `${product.name} ${product.description} ${product.shortDescription}`)
+      .join(" ")
+      .toLowerCase();
+    expect(text).not.toContain("dafa");
+    expect(text).not.toContain("volmed");
+    expect(text).not.toContain("setfree");
   });
 
   it("não mantém os produtos descontinuados no catálogo", () => {

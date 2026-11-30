@@ -1298,9 +1298,9 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
     ],
   }),
 
-  "sistema-lavagem-pulsatil-dafa": knowledge({
-    slug: "sistema-lavagem-pulsatil-dafa",
-    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+  "sistema-lavagem-pulsatil": knowledge({
+    slug: "sistema-lavagem-pulsatil",
+    sourceNote: "Resumo baseado no material técnico do produto.",
     summary: [
       {
         title: "O que é",
@@ -1610,7 +1610,7 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
 
   "equipo-irrigacao-flosteady-aequ10": knowledge({
     slug: "equipo-irrigacao-flosteady-aequ10",
-    sourceNote: "Resumo baseado no catálogo Volmed, página 28.",
+    sourceNote: "Resumo baseado no material técnico do produto.",
     summary: [
       {
         title: "O que é",
@@ -1772,9 +1772,9 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
     ],
   }),
 
-  "kit-vertebroplastia-dafa": knowledge({
-    slug: "kit-vertebroplastia-dafa",
-    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+  "kit-vertebroplastia": knowledge({
+    slug: "kit-vertebroplastia",
+    sourceNote: "Resumo baseado no material técnico do produto.",
     summary: [
       {
         title: "O que é",
@@ -1824,9 +1824,9 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
     ],
   }),
 
-  "kit-discografia-exact-disk-dafa": knowledge({
-    slug: "kit-discografia-exact-disk-dafa",
-    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+  "kit-discografia-exact-disk": knowledge({
+    slug: "kit-discografia-exact-disk",
+    sourceNote: "Resumo baseado no material técnico do produto.",
     summary: [
       {
         title: "O que é",
@@ -1873,7 +1873,7 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
 
   "cimento-osseo-subiton-vtp": knowledge({
     slug: "cimento-osseo-subiton-vtp",
-    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+    sourceNote: "Resumo baseado no material técnico do produto.",
     summary: [
       {
         title: "O que é",
@@ -1927,9 +1927,9 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
     ],
   }),
 
-  "kit-cifoplastia-dafa": knowledge({
-    slug: "kit-cifoplastia-dafa",
-    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+  "kit-cifoplastia": knowledge({
+    slug: "kit-cifoplastia",
+    sourceNote: "Resumo baseado no material técnico do produto.",
     summary: [
       {
         title: "O que é",
@@ -1978,9 +1978,9 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
     ],
   }),
 
-  "kit-biopsia-vertebral-dafa": knowledge({
-    slug: "kit-biopsia-vertebral-dafa",
-    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+  "kit-biopsia-vertebral": knowledge({
+    slug: "kit-biopsia-vertebral",
+    sourceNote: "Resumo baseado no material técnico do produto.",
     summary: [
       {
         title: "O que é",
@@ -2024,9 +2024,9 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
     ],
   }),
 
-  "kit-aspiracao-irrigacao-cirurgica-dafa": knowledge({
-    slug: "kit-aspiracao-irrigacao-cirurgica-dafa",
-    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+  "kit-aspiracao-irrigacao-cirurgica": knowledge({
+    slug: "kit-aspiracao-irrigacao-cirurgica",
+    sourceNote: "Resumo baseado no material técnico do produto.",
     summary: [
       {
         title: "O que é",
@@ -2073,9 +2073,9 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
     ],
   }),
 
-  "lamina-pro-cut-dafa": knowledge({
-    slug: "lamina-pro-cut-dafa",
-    sourceNote: "Resumo baseado no catálogo DAFA Surgical.",
+  "lamina-pro-cut": knowledge({
+    slug: "lamina-pro-cut",
+    sourceNote: "Resumo baseado no material técnico do produto.",
     summary: [
       {
         title: "O que é",
@@ -2129,9 +2129,9 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
     ],
   }),
 
-  "pontas-de-piezo-volmed": knowledge({
-    slug: "pontas-de-piezo-volmed",
-    sourceNote: "Resumo baseado no manual das Pontas de Piezo Volmed.",
+  "pontas-de-piezo": knowledge({
+    slug: "pontas-de-piezo",
+    sourceNote: "Resumo baseado no manual das Pontas de Piezo.",
     summary: [
       {
         title: "O que é",
@@ -2159,7 +2159,7 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
     entries: [
       {
         id: "piezo-resumo",
-        question: "O que são as Pontas de Piezo Volmed?",
+        question: "O que são as Pontas de Piezo?",
         answer:
           "São insertos de aço inoxidável para aparelhos de micro vibração ultrassônica, usados para cortar, perfurar, descascar e polir ossos e tecidos rígidos.",
         keywords: ["o que e", "ponta de piezo", "piezo", "ultrassom", "osso", "resumo"],
@@ -2256,6 +2256,1722 @@ export const productKnowledge: Record<string, ProductKnowledge> = {
       },
     ],
   }),
+
+  "broca-cortante-esferica": knowledge({
+    slug: "broca-cortante-esferica",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca descartável para desbaste agressivo de ossos e cartilagens, remoção de tumores osteocartilaginosos e descompressões de estruturas nervosas ou vasculares.",
+      ] },
+      { title: "Indicações", items: [
+        "Neurocirurgia",
+        "Cirurgia ortopédica e de coluna",
+        "Descompressão óssea",
+        "Preparo para implantes",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 0,6 mm a 7,0 mm",
+        "Material: Aço inoxidável",
+        "Esterilização: Óxido de etileno",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-cortante-esferica-resumo",
+        question: "O que é o Broca Cortante Esférica?",
+        answer: "Broca descartável para desbaste agressivo de ossos e cartilagens, remoção de tumores osteocartilaginosos e descompressões de estruturas nervosas ou vasculares.",
+        keywords: ["broca", "cortante", "esf", "rica", "broca cortante esferica", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-esferica-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Cortante Esférica?",
+        answer: "As especificações informadas no material são: Diâmetros 0,6 mm a 7,0 mm; Material Aço inoxidável; Esterilização Óxido de etileno; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "cortante", "esf", "rica"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-esferica-indicacoes",
+        question: "Para que o Broca Cortante Esférica é indicado?",
+        answer: "O material indica: Neurocirurgia; Cirurgia ortopédica e de coluna; Descompressão óssea; Preparo para implantes.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "cortante", "esf", "rica"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-diamantada-esferica": knowledge({
+    slug: "broca-diamantada-esferica",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca diamantada para desbaste delicado, polimento e acabamento ósseo, inclusive em descompressões próximas a estruturas nervosas ou vasculares.",
+      ] },
+      { title: "Indicações", items: [
+        "Acabamento ósseo",
+        "Descompressão de estruturas nervosas ou vasculares",
+        "Neurocirurgia",
+        "Coluna",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 0,6 mm a 7,0 mm",
+        "Material: Aço inoxidável",
+        "Esterilização: Óxido de etileno",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-diamantada-esferica-resumo",
+        question: "O que é o Broca Diamantada Esférica?",
+        answer: "Broca diamantada para desbaste delicado, polimento e acabamento ósseo, inclusive em descompressões próximas a estruturas nervosas ou vasculares.",
+        keywords: ["broca", "diamantada", "esf", "rica", "broca diamantada esferica", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-diamantada-esferica-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Diamantada Esférica?",
+        answer: "As especificações informadas no material são: Diâmetros 0,6 mm a 7,0 mm; Material Aço inoxidável; Esterilização Óxido de etileno; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "diamantada", "esf", "rica"],
+        suggested: true,
+      },
+      {
+        id: "broca-diamantada-esferica-indicacoes",
+        question: "Para que o Broca Diamantada Esférica é indicado?",
+        answer: "O material indica: Acabamento ósseo; Descompressão de estruturas nervosas ou vasculares; Neurocirurgia; Coluna.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "diamantada", "esf", "rica"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-cortante-acorn": knowledge({
+    slug: "broca-cortante-acorn",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca de formato Acorn para desbaste ósseo preciso, com menos vibração e corte suave em neurocirurgia, ortopedia e coluna.",
+      ] },
+      { title: "Indicações", items: [
+        "Neurocirurgia",
+        "Cirurgia ortopédica",
+        "Cirurgia de coluna",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 5,0 mm e 6,0 mm",
+        "Material: Aço inoxidável",
+        "Esterilização: Óxido de etileno",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-cortante-acorn-resumo",
+        question: "O que é o Broca Cortante Acorn?",
+        answer: "Broca de formato Acorn para desbaste ósseo preciso, com menos vibração e corte suave em neurocirurgia, ortopedia e coluna.",
+        keywords: ["broca", "cortante", "acorn", "broca cortante acorn", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-acorn-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Cortante Acorn?",
+        answer: "As especificações informadas no material são: Diâmetros 5,0 mm e 6,0 mm; Material Aço inoxidável; Esterilização Óxido de etileno; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "cortante", "acorn", "broca cortante acorn"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-acorn-indicacoes",
+        question: "Para que o Broca Cortante Acorn é indicado?",
+        answer: "O material indica: Neurocirurgia; Cirurgia ortopédica; Cirurgia de coluna.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "cortante", "acorn", "broca cortante acorn"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-cortante-cabeca-fosforo": knowledge({
+    slug: "broca-cortante-cabeca-fosforo",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca para remoções precisas de tecidos osteocartilaginosos em procedimentos minimamente invasivos da coluna, foraminotomias, craniotomias e base do crânio.",
+      ] },
+      { title: "Indicações", items: [
+        "Coluna minimamente invasiva",
+        "Foraminotomia",
+        "Craniotomia Keyhole",
+        "Base do crânio",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 1,8 mm a 4,0 mm",
+        "Material: Aço inoxidável",
+        "Esterilização: Óxido de etileno",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-cortante-cabeca-fosforo-resumo",
+        question: "O que é o Broca Cortante Cabeça de Fósforo?",
+        answer: "Broca para remoções precisas de tecidos osteocartilaginosos em procedimentos minimamente invasivos da coluna, foraminotomias, craniotomias e base do crânio.",
+        keywords: ["broca", "cortante", "cabe", "a", "de", "f", "broca cortante cabeca fosforo", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-cabeca-fosforo-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Cortante Cabeça de Fósforo?",
+        answer: "As especificações informadas no material são: Diâmetros 1,8 mm a 4,0 mm; Material Aço inoxidável; Esterilização Óxido de etileno; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "cortante", "cabe", "a"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-cabeca-fosforo-indicacoes",
+        question: "Para que o Broca Cortante Cabeça de Fósforo é indicado?",
+        answer: "O material indica: Coluna minimamente invasiva; Foraminotomia; Craniotomia Keyhole; Base do crânio.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "cortante", "cabe", "a"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-diamantada-cabeca-fosforo": knowledge({
+    slug: "broca-diamantada-cabeca-fosforo",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca diamantada de cabeça de fósforo para desbaste e acabamento em procedimentos minimamente invasivos da coluna e base do crânio.",
+      ] },
+      { title: "Indicações", items: [
+        "Coluna minimamente invasiva",
+        "Foraminotomia",
+        "Craniotomia",
+        "Acabamento ósseo",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 1,8 mm a 4,0 mm",
+        "Material: Aço inoxidável",
+        "Diamantação: Super agressiva (DSA)",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-diamantada-cabeca-fosforo-resumo",
+        question: "O que é o Broca Diamantada Cabeça de Fósforo?",
+        answer: "Broca diamantada de cabeça de fósforo para desbaste e acabamento em procedimentos minimamente invasivos da coluna e base do crânio.",
+        keywords: ["broca", "diamantada", "cabe", "a", "de", "f", "broca diamantada cabeca fosforo", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-diamantada-cabeca-fosforo-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Diamantada Cabeça de Fósforo?",
+        answer: "As especificações informadas no material são: Diâmetros 1,8 mm a 4,0 mm; Material Aço inoxidável; Diamantação Super agressiva (DSA); Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "diamantada", "cabe", "a"],
+        suggested: true,
+      },
+      {
+        id: "broca-diamantada-cabeca-fosforo-indicacoes",
+        question: "Para que o Broca Diamantada Cabeça de Fósforo é indicado?",
+        answer: "O material indica: Coluna minimamente invasiva; Foraminotomia; Craniotomia; Acabamento ósseo.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "diamantada", "cabe", "a"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-cortante-flexivel-skb": knowledge({
+    slug: "broca-cortante-flexivel-skb",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca cortante flexível para desbaste ósseo agressivo e acesso à base do crânio e à hipófise.",
+      ] },
+      { title: "Indicações", items: [
+        "Ressecção de base do crânio",
+        "Procedimentos da hipófise",
+        "Desbaste ósseo",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 1,5 mm a 5,0 mm",
+        "Material: Aço inoxidável",
+        "Esterilização: Óxido de etileno",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-cortante-flexivel-skb-resumo",
+        question: "O que é o Broca Cortante Flexível SKB?",
+        answer: "Broca cortante flexível para desbaste ósseo agressivo e acesso à base do crânio e à hipófise.",
+        keywords: ["broca", "cortante", "flex", "vel", "skb", "broca cortante flexivel skb", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-flexivel-skb-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Cortante Flexível SKB?",
+        answer: "As especificações informadas no material são: Diâmetros 1,5 mm a 5,0 mm; Material Aço inoxidável; Esterilização Óxido de etileno; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "cortante", "flex", "vel"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-flexivel-skb-indicacoes",
+        question: "Para que o Broca Cortante Flexível SKB é indicado?",
+        answer: "O material indica: Ressecção de base do crânio; Procedimentos da hipófise; Desbaste ósseo.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "cortante", "flex", "vel"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-cortante-flexivel-cabeca-fosforo-skb": knowledge({
+    slug: "broca-cortante-flexivel-cabeca-fosforo-skb",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca flexível de cabeça de fósforo para desbaste ósseo com precisão no acesso à base do crânio e à hipófise.",
+      ] },
+      { title: "Indicações", items: [
+        "Base do crânio",
+        "Hipófise",
+        "Desbaste ósseo de precisão",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 1,5 mm a 5,0 mm",
+        "Material: Aço inoxidável",
+        "Esterilização: Óxido de etileno",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-cortante-flexivel-cabeca-fosforo-skb-resumo",
+        question: "O que é o Broca Cortante Flexível Cabeça de Fósforo SKB?",
+        answer: "Broca flexível de cabeça de fósforo para desbaste ósseo com precisão no acesso à base do crânio e à hipófise.",
+        keywords: ["broca", "cortante", "flex", "vel", "cabe", "a", "broca cortante flexivel cabeca fosforo skb", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-flexivel-cabeca-fosforo-skb-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Cortante Flexível Cabeça de Fósforo SKB?",
+        answer: "As especificações informadas no material são: Diâmetros 1,5 mm a 5,0 mm; Material Aço inoxidável; Esterilização Óxido de etileno; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "cortante", "flex", "vel"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-flexivel-cabeca-fosforo-skb-indicacoes",
+        question: "Para que o Broca Cortante Flexível Cabeça de Fósforo SKB é indicado?",
+        answer: "O material indica: Base do crânio; Hipófise; Desbaste ósseo de precisão.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "cortante", "flex", "vel"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-diamantada-flexivel-skb": knowledge({
+    slug: "broca-diamantada-flexivel-skb",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca diamantada flexível para abrasão, remoção de espículas e acabamento ósseo em acessos transesfenoidais.",
+      ] },
+      { title: "Indicações", items: [
+        "Acabamento ósseo",
+        "Acessos transesfenoidais",
+        "Base do crânio",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 1,5 mm a 5,0 mm",
+        "Material: Aço inoxidável",
+        "Esterilização: Óxido de etileno",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-diamantada-flexivel-skb-resumo",
+        question: "O que é o Broca Diamantada Flexível SKB?",
+        answer: "Broca diamantada flexível para abrasão, remoção de espículas e acabamento ósseo em acessos transesfenoidais.",
+        keywords: ["broca", "diamantada", "flex", "vel", "skb", "broca diamantada flexivel skb", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-diamantada-flexivel-skb-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Diamantada Flexível SKB?",
+        answer: "As especificações informadas no material são: Diâmetros 1,5 mm a 5,0 mm; Material Aço inoxidável; Esterilização Óxido de etileno; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "diamantada", "flex", "vel"],
+        suggested: true,
+      },
+      {
+        id: "broca-diamantada-flexivel-skb-indicacoes",
+        question: "Para que o Broca Diamantada Flexível SKB é indicado?",
+        answer: "O material indica: Acabamento ósseo; Acessos transesfenoidais; Base do crânio.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "diamantada", "flex", "vel"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-diamantada-cabeca-fosforo-skb": knowledge({
+    slug: "broca-diamantada-cabeca-fosforo-skb",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca diamantada flexível de cabeça de fósforo para abrasão agressiva e acabamento ósseo em acessos transesfenoidais.",
+      ] },
+      { title: "Indicações", items: [
+        "Acessos transesfenoidais",
+        "Acabamento ósseo",
+        "Base do crânio",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 1,0 mm a 5,0 mm",
+        "Material: Aço inoxidável",
+        "Diamantação: Super agressiva (DSA)",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-diamantada-cabeca-fosforo-skb-resumo",
+        question: "O que é o Broca Diamantada Cabeça de Fósforo SKB?",
+        answer: "Broca diamantada flexível de cabeça de fósforo para abrasão agressiva e acabamento ósseo em acessos transesfenoidais.",
+        keywords: ["broca", "diamantada", "cabe", "a", "de", "f", "broca diamantada cabeca fosforo skb", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-diamantada-cabeca-fosforo-skb-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Diamantada Cabeça de Fósforo SKB?",
+        answer: "As especificações informadas no material são: Diâmetros 1,0 mm a 5,0 mm; Material Aço inoxidável; Diamantação Super agressiva (DSA); Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "diamantada", "cabe", "a"],
+        suggested: true,
+      },
+      {
+        id: "broca-diamantada-cabeca-fosforo-skb-indicacoes",
+        question: "Para que o Broca Diamantada Cabeça de Fósforo SKB é indicado?",
+        answer: "O material indica: Acessos transesfenoidais; Acabamento ósseo; Base do crânio.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "diamantada", "cabe", "a"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-cortante-bud": knowledge({
+    slug: "broca-cortante-bud",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca para remoção controlada e progressiva de ossos e cartilagens, ampliação de óstios sinusais, mastoidectomias e osteoplastias.",
+      ] },
+      { title: "Indicações", items: [
+        "Osteoplastia",
+        "Mastoidectomia",
+        "Ampliação de óstios sinusais",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 4,0 mm e 5,0 mm",
+        "Comprimento total: 45,0 / 55,0 / 70,0 mm",
+        "Material: Aço inoxidável",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-cortante-bud-resumo",
+        question: "O que é o Broca Cortante Bud?",
+        answer: "Broca para remoção controlada e progressiva de ossos e cartilagens, ampliação de óstios sinusais, mastoidectomias e osteoplastias.",
+        keywords: ["broca", "cortante", "bud", "broca cortante bud", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-bud-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Cortante Bud?",
+        answer: "As especificações informadas no material são: Diâmetros 4,0 mm e 5,0 mm; Comprimento total 45,0 / 55,0 / 70,0 mm; Material Aço inoxidável; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "cortante", "bud", "broca cortante bud"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-bud-indicacoes",
+        question: "Para que o Broca Cortante Bud é indicado?",
+        answer: "O material indica: Osteoplastia; Mastoidectomia; Ampliação de óstios sinusais.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "cortante", "bud", "broca cortante bud"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-cortante-cilindrica": knowledge({
+    slug: "broca-cortante-cilindrica",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca para remoção agressiva de tecido osteocartilaginoso em ressecções osteotumorais, grandes osteotomias e preparo de implantes.",
+      ] },
+      { title: "Indicações", items: [
+        "Ressecções osteotumorais",
+        "Osteotomias",
+        "Preparo de implantes",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 4,0 mm e 5,0 mm",
+        "Comprimento total: 45,0 / 55,0 / 70,0 mm",
+        "Material: Aço inoxidável",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-cortante-cilindrica-resumo",
+        question: "O que é o Broca Cortante Cilíndrica?",
+        answer: "Broca para remoção agressiva de tecido osteocartilaginoso em ressecções osteotumorais, grandes osteotomias e preparo de implantes.",
+        keywords: ["broca", "cortante", "cil", "ndrica", "broca cortante cilindrica", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-cilindrica-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Cortante Cilíndrica?",
+        answer: "As especificações informadas no material são: Diâmetros 4,0 mm e 5,0 mm; Comprimento total 45,0 / 55,0 / 70,0 mm; Material Aço inoxidável; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "cortante", "cil", "ndrica"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-cilindrica-indicacoes",
+        question: "Para que o Broca Cortante Cilíndrica é indicado?",
+        answer: "O material indica: Ressecções osteotumorais; Osteotomias; Preparo de implantes.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "cortante", "cil", "ndrica"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-cortante-oval": knowledge({
+    slug: "broca-cortante-oval",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca oval para remoção controlada de ossos e cartilagens, descompressões e preparo para fixadores ósseos e implantes.",
+      ] },
+      { title: "Indicações", items: [
+        "Descompressão",
+        "Preparo para implantes",
+        "Remoção óssea controlada",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 4,0 mm e 5,0 mm",
+        "Comprimento total: 45,0 / 55,0 / 70,0 mm",
+        "Material: Aço inoxidável",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-cortante-oval-resumo",
+        question: "O que é o Broca Cortante Oval (Egg)?",
+        answer: "Broca oval para remoção controlada de ossos e cartilagens, descompressões e preparo para fixadores ósseos e implantes.",
+        keywords: ["broca", "cortante", "oval", "egg", "broca cortante oval", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-oval-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Cortante Oval (Egg)?",
+        answer: "As especificações informadas no material são: Diâmetros 4,0 mm e 5,0 mm; Comprimento total 45,0 / 55,0 / 70,0 mm; Material Aço inoxidável; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "cortante", "oval", "egg"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-oval-indicacoes",
+        question: "Para que o Broca Cortante Oval (Egg) é indicado?",
+        answer: "O material indica: Descompressão; Preparo para implantes; Remoção óssea controlada.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "cortante", "oval", "egg"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-cortante-pera": knowledge({
+    slug: "broca-cortante-pera",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca em formato de pêra para remoção de tecido osteocartilaginoso com mínima vibração e geração de espículas.",
+      ] },
+      { title: "Indicações", items: [
+        "Osteoplastia",
+        "Preparo de implantes",
+        "Remoção óssea",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 4,0 mm e 5,0 mm",
+        "Comprimento total: 45,0 / 55,0 / 70,0 mm",
+        "Material: Aço inoxidável",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-cortante-pera-resumo",
+        question: "O que é o Broca Cortante Pêra?",
+        answer: "Broca em formato de pêra para remoção de tecido osteocartilaginoso com mínima vibração e geração de espículas.",
+        keywords: ["broca", "cortante", "p", "ra", "broca cortante pera", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-pera-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Cortante Pêra?",
+        answer: "As especificações informadas no material são: Diâmetros 4,0 mm e 5,0 mm; Comprimento total 45,0 / 55,0 / 70,0 mm; Material Aço inoxidável; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "cortante", "p", "ra"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-pera-indicacoes",
+        question: "Para que o Broca Cortante Pêra é indicado?",
+        answer: "O material indica: Osteoplastia; Preparo de implantes; Remoção óssea.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "cortante", "p", "ra"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-cortante-esferica-carbide": knowledge({
+    slug: "broca-cortante-esferica-carbide",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca esférica de carboneto de tungstênio para cortes precisos e duráveis em desbaste agressivo de ossos e cartilagens.",
+      ] },
+      { title: "Indicações", items: [
+        "Desbaste ósseo",
+        "Neurocirurgia",
+        "Coluna",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 0,8 mm a 5,0 mm",
+        "Material: Carboneto de tungstênio",
+        "Esterilização: Óxido de etileno",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-cortante-esferica-carbide-resumo",
+        question: "O que é o Broca Cortante Esférica (Carbide)?",
+        answer: "Broca esférica de carboneto de tungstênio para cortes precisos e duráveis em desbaste agressivo de ossos e cartilagens.",
+        keywords: ["broca", "cortante", "esf", "rica", "carbide", "broca cortante esferica carbide", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-esferica-carbide-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Cortante Esférica (Carbide)?",
+        answer: "As especificações informadas no material são: Diâmetros 0,8 mm a 5,0 mm; Material Carboneto de tungstênio; Esterilização Óxido de etileno; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "cortante", "esf", "rica"],
+        suggested: true,
+      },
+      {
+        id: "broca-cortante-esferica-carbide-indicacoes",
+        question: "Para que o Broca Cortante Esférica (Carbide) é indicado?",
+        answer: "O material indica: Desbaste ósseo; Neurocirurgia; Coluna.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "cortante", "esf", "rica"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-corte-lateral-tronco-conica-carbide": knowledge({
+    slug: "broca-corte-lateral-tronco-conica-carbide",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca tronco cônica de carboneto de tungstênio para perfurações, cortes precisos e osteotomias delicadas.",
+      ] },
+      { title: "Indicações", items: [
+        "Osteotomias delicadas",
+        "Perfuração óssea",
+        "Cirurgia maxilofacial",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 1,0 mm a 2,1 mm",
+        "Comprimento de corte: 4,6 / 5,1 / 7,6 mm",
+        "Material: Carboneto de tungstênio",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-corte-lateral-tronco-conica-carbide-resumo",
+        question: "O que é o Broca Corte Lateral Tronco Cônica (Carbide)?",
+        answer: "Broca tronco cônica de carboneto de tungstênio para perfurações, cortes precisos e osteotomias delicadas.",
+        keywords: ["broca", "corte", "lateral", "tronco", "c", "nica", "broca corte lateral tronco conica carbide", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-corte-lateral-tronco-conica-carbide-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Corte Lateral Tronco Cônica (Carbide)?",
+        answer: "As especificações informadas no material são: Diâmetros 1,0 mm a 2,1 mm; Comprimento de corte 4,6 / 5,1 / 7,6 mm; Material Carboneto de tungstênio; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "corte", "lateral", "tronco"],
+        suggested: true,
+      },
+      {
+        id: "broca-corte-lateral-tronco-conica-carbide-indicacoes",
+        question: "Para que o Broca Corte Lateral Tronco Cônica (Carbide) é indicado?",
+        answer: "O material indica: Osteotomias delicadas; Perfuração óssea; Cirurgia maxilofacial.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "corte", "lateral", "tronco"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "broca-corte-lateral-lindemann-carbide": knowledge({
+    slug: "broca-corte-lateral-lindemann-carbide",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Broca Lindemann de carboneto de tungstênio para osteotomias e corte de tecido cartilaginoso em locais de acesso restrito.",
+      ] },
+      { title: "Indicações", items: [
+        "Osteotomia",
+        "Corte de cartilagem",
+        "Acessos restritos",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 1,6 mm e 1,9 mm",
+        "Comprimento de corte: 9,0 / 15,2 mm",
+        "Material: Carboneto de tungstênio",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "broca-corte-lateral-lindemann-carbide-resumo",
+        question: "O que é o Broca Corte Lateral Lindemann (Carbide)?",
+        answer: "Broca Lindemann de carboneto de tungstênio para osteotomias e corte de tecido cartilaginoso em locais de acesso restrito.",
+        keywords: ["broca", "corte", "lateral", "lindemann", "carbide", "broca corte lateral lindemann carbide", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "broca-corte-lateral-lindemann-carbide-especificacoes",
+        question: "Quais são as especificações técnicas do Broca Corte Lateral Lindemann (Carbide)?",
+        answer: "As especificações informadas no material são: Diâmetros 1,6 mm e 1,9 mm; Comprimento de corte 9,0 / 15,2 mm; Material Carboneto de tungstênio; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "broca", "corte", "lateral", "lindemann"],
+        suggested: true,
+      },
+      {
+        id: "broca-corte-lateral-lindemann-carbide-indicacoes",
+        question: "Para que o Broca Corte Lateral Lindemann (Carbide) é indicado?",
+        answer: "O material indica: Osteotomia; Corte de cartilagem; Acessos restritos.",
+        keywords: ["indicacoes", "aplicacoes", "broca", "corte", "lateral", "lindemann"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "micro-lamina-reciprocante": knowledge({
+    slug: "micro-lamina-reciprocante",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Micro lâmina reciprocante para osteotomias com alta precisão em cirurgia bucomaxilofacial e pequenos fragmentos.",
+      ] },
+      { title: "Indicações", items: [
+        "Cirurgia bucomaxilofacial",
+        "Pequenos fragmentos",
+        "Osteotomia",
+      ] },
+      { title: "Especificações", items: [
+        "Modelos: BLR-01 e BLR-02",
+        "Espessura da lâmina: 0,3 mm e 0,4 mm",
+        "Comprimento de haste: 29,5 a 60,0 mm",
+        "Material: Aço inoxidável",
+      ] },
+    ],
+    entries: [
+      {
+        id: "micro-lamina-reciprocante-resumo",
+        question: "O que é o Micro Lâmina Reciprocante?",
+        answer: "Micro lâmina reciprocante para osteotomias com alta precisão em cirurgia bucomaxilofacial e pequenos fragmentos.",
+        keywords: ["micro", "l", "mina", "reciprocante", "micro lamina reciprocante", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "micro-lamina-reciprocante-especificacoes",
+        question: "Quais são as especificações técnicas do Micro Lâmina Reciprocante?",
+        answer: "As especificações informadas no material são: Modelos BLR-01 e BLR-02; Espessura da lâmina 0,3 mm e 0,4 mm; Comprimento de haste 29,5 a 60,0 mm; Material Aço inoxidável.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "micro", "l", "mina", "reciprocante"],
+        suggested: true,
+      },
+      {
+        id: "micro-lamina-reciprocante-indicacoes",
+        question: "Para que o Micro Lâmina Reciprocante é indicado?",
+        answer: "O material indica: Cirurgia bucomaxilofacial; Pequenos fragmentos; Osteotomia.",
+        keywords: ["indicacoes", "aplicacoes", "micro", "l", "mina", "reciprocante"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "micro-raspa-reciprocante": knowledge({
+    slug: "micro-raspa-reciprocante",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Micro raspa reciprocante para remoção precisa de tecido ósseo em osteotomias, enxertos e cirurgias ortognáticas.",
+      ] },
+      { title: "Indicações", items: [
+        "Osteotomia",
+        "Remoção de enxertos",
+        "Cirurgia ortognática",
+      ] },
+      { title: "Especificações", items: [
+        "Comprimento: 73,20 mm",
+        "Comprimento de corte: 11,0 / 14,0 mm",
+        "Largura de corte: 5,0 / 7,0 mm",
+        "Material: Aço inoxidável",
+      ] },
+    ],
+    entries: [
+      {
+        id: "micro-raspa-reciprocante-resumo",
+        question: "O que é o Micro Raspa Reciprocante?",
+        answer: "Micro raspa reciprocante para remoção precisa de tecido ósseo em osteotomias, enxertos e cirurgias ortognáticas.",
+        keywords: ["micro", "raspa", "reciprocante", "micro raspa reciprocante", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "micro-raspa-reciprocante-especificacoes",
+        question: "Quais são as especificações técnicas do Micro Raspa Reciprocante?",
+        answer: "As especificações informadas no material são: Comprimento 73,20 mm; Comprimento de corte 11,0 / 14,0 mm; Largura de corte 5,0 / 7,0 mm; Material Aço inoxidável.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "micro", "raspa", "reciprocante", "micro raspa reciprocante"],
+        suggested: true,
+      },
+      {
+        id: "micro-raspa-reciprocante-indicacoes",
+        question: "Para que o Micro Raspa Reciprocante é indicado?",
+        answer: "O material indica: Osteotomia; Remoção de enxertos; Cirurgia ortognática.",
+        keywords: ["indicacoes", "aplicacoes", "micro", "raspa", "reciprocante", "micro raspa reciprocante"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "fresa-percutanea": knowledge({
+    slug: "fresa-percutanea",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Fresa para procedimentos minimamente invasivos em pequenos fragmentos: perfurações, cortes, desbaste, acabamento e raspagem óssea.",
+      ] },
+      { title: "Indicações", items: [
+        "Osteotomia percutânea",
+        "Pequenos fragmentos",
+        "Raspagem óssea",
+      ] },
+      { title: "Especificações", items: [
+        "Modelos: Retas lineares e helicoidais; cônicas de raspagem",
+        "Dimensões: 2,0 a 5,0 mm",
+        "Material: Aço inoxidável",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "fresa-percutanea-resumo",
+        question: "O que é o Fresa Osteotomia Percutânea?",
+        answer: "Fresa para procedimentos minimamente invasivos em pequenos fragmentos: perfurações, cortes, desbaste, acabamento e raspagem óssea.",
+        keywords: ["fresa", "osteotomia", "percut", "nea", "fresa percutanea", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "fresa-percutanea-especificacoes",
+        question: "Quais são as especificações técnicas do Fresa Osteotomia Percutânea?",
+        answer: "As especificações informadas no material são: Modelos Retas lineares e helicoidais; cônicas de raspagem; Dimensões 2,0 a 5,0 mm; Material Aço inoxidável; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "fresa", "osteotomia", "percut", "nea"],
+        suggested: true,
+      },
+      {
+        id: "fresa-percutanea-indicacoes",
+        question: "Para que o Fresa Osteotomia Percutânea é indicado?",
+        answer: "O material indica: Osteotomia percutânea; Pequenos fragmentos; Raspagem óssea.",
+        keywords: ["indicacoes", "aplicacoes", "fresa", "osteotomia", "percut", "nea"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "fastfit-anchor": knowledge({
+    slug: "fastfit-anchor",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Âncora de sutura para reinserção de tecidos moles ao osso, com fios UHMWPE e reduzida remoção óssea.",
+      ] },
+      { title: "Indicações", items: [
+        "Reparo de tecidos moles",
+        "Artroscopia",
+        "Estabilização ao osso",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 1,5 / 1,6 / 2,0 / 2,5 mm",
+        "Sutura: UHMWPE, fios ou fitas",
+        "Modelos: Adjustable, Mini e padrão",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "fastfit-anchor-resumo",
+        question: "O que é o FastFit® Anchor?",
+        answer: "Âncora de sutura para reinserção de tecidos moles ao osso, com fios UHMWPE e reduzida remoção óssea.",
+        keywords: ["fastfit", "anchor", "fastfit anchor", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "fastfit-anchor-especificacoes",
+        question: "Quais são as especificações técnicas do FastFit® Anchor?",
+        answer: "As especificações informadas no material são: Diâmetros 1,5 / 1,6 / 2,0 / 2,5 mm; Sutura UHMWPE, fios ou fitas; Modelos Adjustable, Mini e padrão; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "fastfit", "anchor", "fastfit anchor"],
+        suggested: true,
+      },
+      {
+        id: "fastfit-anchor-indicacoes",
+        question: "Para que o FastFit® Anchor é indicado?",
+        answer: "O material indica: Reparo de tecidos moles; Artroscopia; Estabilização ao osso.",
+        keywords: ["indicacoes", "aplicacoes", "fastfit", "anchor", "fastfit anchor"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "fastfit-suspensao": knowledge({
+    slug: "fastfit-suspensao",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Implante de fixação por suspensão com âncora flexível, placa cortical e sutura ajustável para estabilização entre estruturas ósseas.",
+      ] },
+      { title: "Indicações", items: [
+        "Reaproximação óssea",
+        "Estabilização",
+        "Cirurgia artroscópica",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 1,5 mm e 2,5 mm",
+        "Placa cortical: STD e DMB",
+        "Sutura: UHMWPE",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "fastfit-suspensao-resumo",
+        question: "O que é o FastFit® — Fixação por Suspensão?",
+        answer: "Implante de fixação por suspensão com âncora flexível, placa cortical e sutura ajustável para estabilização entre estruturas ósseas.",
+        keywords: ["fastfit", "fixa", "o", "por", "suspens", "fastfit suspensao", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "fastfit-suspensao-especificacoes",
+        question: "Quais são as especificações técnicas do FastFit® — Fixação por Suspensão?",
+        answer: "As especificações informadas no material são: Diâmetros 1,5 mm e 2,5 mm; Placa cortical STD e DMB; Sutura UHMWPE; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "fastfit", "fixa", "o", "por"],
+        suggested: true,
+      },
+      {
+        id: "fastfit-suspensao-indicacoes",
+        question: "Para que o FastFit® — Fixação por Suspensão é indicado?",
+        answer: "O material indica: Reaproximação óssea; Estabilização; Cirurgia artroscópica.",
+        keywords: ["indicacoes", "aplicacoes", "fastfit", "fixa", "o", "por"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "fastfit-knotless": knowledge({
+    slug: "fastfit-knotless",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Âncoras knotless de fixação por suspensão para reinserção de tecidos moles ao osso, estabilização, reparo e reconstrução.",
+      ] },
+      { title: "Indicações", items: [
+        "Reinserção de tecidos moles",
+        "Reparo e reconstrução",
+        "Tendão de Aquiles",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 2,9 / 3,5 / 4,5 mm",
+        "Técnica: Knotless (sem nós)",
+        "Sutura: UHMWPE",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "fastfit-knotless-resumo",
+        question: "O que é o FastFit® Knotless?",
+        answer: "Âncoras knotless de fixação por suspensão para reinserção de tecidos moles ao osso, estabilização, reparo e reconstrução.",
+        keywords: ["fastfit", "knotless", "fastfit knotless", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "fastfit-knotless-especificacoes",
+        question: "Quais são as especificações técnicas do FastFit® Knotless?",
+        answer: "As especificações informadas no material são: Diâmetros 2,9 / 3,5 / 4,5 mm; Técnica Knotless (sem nós); Sutura UHMWPE; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "fastfit", "knotless", "fastfit knotless"],
+        suggested: true,
+      },
+      {
+        id: "fastfit-knotless-indicacoes",
+        question: "Para que o FastFit® Knotless é indicado?",
+        answer: "O material indica: Reinserção de tecidos moles; Reparo e reconstrução; Tendão de Aquiles.",
+        keywords: ["indicacoes", "aplicacoes", "fastfit", "knotless", "fastfit knotless"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "suturas-fastfit": knowledge({
+    slug: "suturas-fastfit",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Fios e fitas de polietileno de ultra-alto peso molecular (UHMWPE) para utilizações combinadas em reparos cirúrgicos.",
+      ] },
+      { title: "Indicações", items: [
+        "Reparo do manguito rotador",
+        "Reparo de LCA",
+        "Suturas de alta resistência",
+      ] },
+      { title: "Especificações", items: [
+        "Material: UHMWPE (fios e fitas)",
+        "Modelos: 1 e 2 agulhas",
+        "Cores: Combinações para uso simultâneo",
+        "Apresentação: Estéril",
+      ] },
+    ],
+    entries: [
+      {
+        id: "suturas-fastfit-resumo",
+        question: "O que é o Suturas FastFit®?",
+        answer: "Fios e fitas de polietileno de ultra-alto peso molecular (UHMWPE) para utilizações combinadas em reparos cirúrgicos.",
+        keywords: ["suturas", "fastfit", "suturas fastfit", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "suturas-fastfit-especificacoes",
+        question: "Quais são as especificações técnicas do Suturas FastFit®?",
+        answer: "As especificações informadas no material são: Material UHMWPE (fios e fitas); Modelos 1 e 2 agulhas; Cores Combinações para uso simultâneo; Apresentação Estéril.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "suturas", "fastfit", "suturas fastfit"],
+        suggested: true,
+      },
+      {
+        id: "suturas-fastfit-indicacoes",
+        question: "Para que o Suturas FastFit® é indicado?",
+        answer: "O material indica: Reparo do manguito rotador; Reparo de LCA; Suturas de alta resistência.",
+        keywords: ["indicacoes", "aplicacoes", "suturas", "fastfit", "suturas fastfit"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "canula-artroscopia": knowledge({
+    slug: "canula-artroscopia",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Cânula rosqueada com obturador para criação e manutenção de vias de acesso em procedimentos artroscópicos.",
+      ] },
+      { title: "Indicações", items: [
+        "Artroscopia",
+        "Acesso articular",
+        "Inserção de instrumentais",
+      ] },
+      { title: "Especificações", items: [
+        "Modelos: 8,5 x 70/90/110 mm e 6,5 x 70 mm",
+        "Vedação: Tripla membrana",
+        "Válvula: Controle de fluxo",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "canula-artroscopia-resumo",
+        question: "O que é o Cânula para Artroscopia?",
+        answer: "Cânula rosqueada com obturador para criação e manutenção de vias de acesso em procedimentos artroscópicos.",
+        keywords: ["c", "nula", "para", "artroscopia", "canula artroscopia", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "canula-artroscopia-especificacoes",
+        question: "Quais são as especificações técnicas do Cânula para Artroscopia?",
+        answer: "As especificações informadas no material são: Modelos 8,5 x 70/90/110 mm e 6,5 x 70 mm; Vedação Tripla membrana; Válvula Controle de fluxo; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "c", "nula", "para", "artroscopia"],
+        suggested: true,
+      },
+      {
+        id: "canula-artroscopia-indicacoes",
+        question: "Para que o Cânula para Artroscopia é indicado?",
+        answer: "O material indica: Artroscopia; Acesso articular; Inserção de instrumentais.",
+        keywords: ["indicacoes", "aplicacoes", "c", "nula", "para", "artroscopia"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "gancho-compressao-sutura": knowledge({
+    slug: "gancho-compressao-sutura",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Dispositivo descartável para manipulação da sutura através do tecido mole em procedimentos artroscópicos.",
+      ] },
+      { title: "Indicações", items: [
+        "Manipulação de sutura",
+        "Artroscopia",
+        "Reparo de tecidos moles",
+      ] },
+      { title: "Especificações", items: [
+        "Modelos: SCP, EXS, STS, SCM, LIN, BIP, FP, FS, entre outros",
+        "Códigos: 741960000 a 742660000",
+        "Apresentação: Descartável",
+      ] },
+    ],
+    entries: [
+      {
+        id: "gancho-compressao-sutura-resumo",
+        question: "O que é o Gancho de Compressão para Sutura?",
+        answer: "Dispositivo descartável para manipulação da sutura através do tecido mole em procedimentos artroscópicos.",
+        keywords: ["gancho", "de", "compress", "o", "para", "sutura", "gancho compressao sutura", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "gancho-compressao-sutura-especificacoes",
+        question: "Quais são as especificações técnicas do Gancho de Compressão para Sutura?",
+        answer: "As especificações informadas no material são: Modelos SCP, EXS, STS, SCM, LIN, BIP, FP, FS, entre outros; Códigos 741960000 a 742660000; Apresentação Descartável.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "gancho", "de", "compress", "o"],
+        suggested: true,
+      },
+      {
+        id: "gancho-compressao-sutura-indicacoes",
+        question: "Para que o Gancho de Compressão para Sutura é indicado?",
+        answer: "O material indica: Manipulação de sutura; Artroscopia; Reparo de tecidos moles.",
+        keywords: ["indicacoes", "aplicacoes", "gancho", "de", "compress", "o"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "fitpass": knowledge({
+    slug: "fitpass",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Instrumental para passagem precisa da sutura no reparo do manguito rotador, com fácil captura e recuperação da sutura.",
+      ] },
+      { title: "Indicações", items: [
+        "Reparo do manguito rotador",
+        "Passagem de sutura",
+        "Artroscopia",
+      ] },
+      { title: "Especificações", items: [
+        "Ponta: Suture Passer de 4,8 mm",
+        "Comprimento: 170 mm",
+        "Compatibilidade: Cânulas de 7,5 mm ou maiores",
+        "Código: 742464100",
+      ] },
+    ],
+    entries: [
+      {
+        id: "fitpass-resumo",
+        question: "O que é o Passador de Sutura FitPass?",
+        answer: "Instrumental para passagem precisa da sutura no reparo do manguito rotador, com fácil captura e recuperação da sutura.",
+        keywords: ["passador", "de", "sutura", "fitpass", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "fitpass-especificacoes",
+        question: "Quais são as especificações técnicas do Passador de Sutura FitPass?",
+        answer: "As especificações informadas no material são: Ponta Suture Passer de 4,8 mm; Comprimento 170 mm; Compatibilidade Cânulas de 7,5 mm ou maiores; Código 742464100.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "passador", "de", "sutura", "fitpass"],
+        suggested: true,
+      },
+      {
+        id: "fitpass-indicacoes",
+        question: "Para que o Passador de Sutura FitPass é indicado?",
+        answer: "O material indica: Reparo do manguito rotador; Passagem de sutura; Artroscopia.",
+        keywords: ["indicacoes", "aplicacoes", "passador", "de", "sutura", "fitpass"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "tcasys": knowledge({
+    slug: "tcasys",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Kit descartável para transplante autólogo osteocondral (mosaicoplastia) sem necessidade de instrumentais permanentes.",
+      ] },
+      { title: "Indicações", items: [
+        "Mosaicoplastia",
+        "Lesões condrais e osteocondrais",
+        "Transplante autólogo osteocondral",
+      ] },
+      { title: "Especificações", items: [
+        "Diâmetros: 4, 6, 8 e 10 mm",
+        "Componentes: Tubos doador/receptor, êmbolo, alinhador, tamponador",
+        "Apresentação: Kit descartável",
+      ] },
+    ],
+    entries: [
+      {
+        id: "tcasys-resumo",
+        question: "O que é o TCASys® — Mosaicoplastia?",
+        answer: "Kit descartável para transplante autólogo osteocondral (mosaicoplastia) sem necessidade de instrumentais permanentes.",
+        keywords: ["tcasys", "mosaicoplastia", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "tcasys-especificacoes",
+        question: "Quais são as especificações técnicas do TCASys® — Mosaicoplastia?",
+        answer: "As especificações informadas no material são: Diâmetros 4, 6, 8 e 10 mm; Componentes Tubos doador/receptor, êmbolo, alinhador, tamponador; Apresentação Kit descartável.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "tcasys", "mosaicoplastia"],
+        suggested: true,
+      },
+      {
+        id: "tcasys-indicacoes",
+        question: "Para que o TCASys® — Mosaicoplastia é indicado?",
+        answer: "O material indica: Mosaicoplastia; Lesões condrais e osteocondrais; Transplante autólogo osteocondral.",
+        keywords: ["indicacoes", "aplicacoes", "tcasys", "mosaicoplastia"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "microft": knowledge({
+    slug: "microft",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Dispositivo descartável para nanofratura artroscópica com perfuração controlada por stop (1 mm de diâmetro e 9 mm de profundidade).",
+      ] },
+      { title: "Indicações", items: [
+        "Nanofratura",
+        "Lesões de cartilagem",
+        "Estimulação da medula óssea",
+      ] },
+      { title: "Especificações", items: [
+        "Versões: 0° e 30°",
+        "Perfuração: 1 mm x 9 mm (com stop)",
+        "Códigos: 742580100 e 742580200",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "microft-resumo",
+        question: "O que é o MicroFT® — Nanofratura?",
+        answer: "Dispositivo descartável para nanofratura artroscópica com perfuração controlada por stop (1 mm de diâmetro e 9 mm de profundidade).",
+        keywords: ["microft", "nanofratura", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "microft-especificacoes",
+        question: "Quais são as especificações técnicas do MicroFT® — Nanofratura?",
+        answer: "As especificações informadas no material são: Versões 0° e 30°; Perfuração 1 mm x 9 mm (com stop); Códigos 742580100 e 742580200; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "microft", "nanofratura"],
+        suggested: true,
+      },
+      {
+        id: "microft-indicacoes",
+        question: "Para que o MicroFT® — Nanofratura é indicado?",
+        answer: "O material indica: Nanofratura; Lesões de cartilagem; Estimulação da medula óssea.",
+        keywords: ["indicacoes", "aplicacoes", "microft", "nanofratura"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "fastfit-button": knowledge({
+    slug: "fastfit-button",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Implante para reconstrução ligamentar com fixação cortical, laço de sutura ajustável e tamanho ajustável.",
+      ] },
+      { title: "Indicações", items: [
+        "Reconstrução de LCA/LCP",
+        "Reinserção de tecidos moles",
+        "Fixação cortical",
+      ] },
+      { title: "Especificações", items: [
+        "Modelos: SRT e STD",
+        "Placa cortical: Liga de titânio F136",
+        "Sutura: UHMWPE e poliéster",
+        "Códigos: 500120005 e 500120010",
+      ] },
+    ],
+    entries: [
+      {
+        id: "fastfit-button-resumo",
+        question: "O que é o FastFit® Button?",
+        answer: "Implante para reconstrução ligamentar com fixação cortical, laço de sutura ajustável e tamanho ajustável.",
+        keywords: ["fastfit", "button", "fastfit button", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "fastfit-button-especificacoes",
+        question: "Quais são as especificações técnicas do FastFit® Button?",
+        answer: "As especificações informadas no material são: Modelos SRT e STD; Placa cortical Liga de titânio F136; Sutura UHMWPE e poliéster; Códigos 500120005 e 500120010.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "fastfit", "button", "fastfit button"],
+        suggested: true,
+      },
+      {
+        id: "fastfit-button-indicacoes",
+        question: "Para que o FastFit® Button é indicado?",
+        answer: "O material indica: Reconstrução de LCA/LCP; Reinserção de tecidos moles; Fixação cortical.",
+        keywords: ["indicacoes", "aplicacoes", "fastfit", "button", "fastfit button"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "ponteira-flush": knowledge({
+    slug: "ponteira-flush",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Ponteira monopolar com irrigação e sucção integradas para ablação, coagulação, corte e cauterização de tecidos.",
+      ] },
+      { title: "Indicações", items: [
+        "Artroscopia",
+        "Ablação e coagulação",
+        "Corte e dissecção",
+      ] },
+      { title: "Especificações", items: [
+        "Modelos: Flush Cut Reto, 45°, Curva 45°, Split e Probe",
+        "Comprimentos: 45 a 188 mm",
+        "Mangueira: 3 metros",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "ponteira-flush-resumo",
+        question: "O que é o Ponteira Flush?",
+        answer: "Ponteira monopolar com irrigação e sucção integradas para ablação, coagulação, corte e cauterização de tecidos.",
+        keywords: ["ponteira", "flush", "ponteira flush", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "ponteira-flush-especificacoes",
+        question: "Quais são as especificações técnicas do Ponteira Flush?",
+        answer: "As especificações informadas no material são: Modelos Flush Cut Reto, 45°, Curva 45°, Split e Probe; Comprimentos 45 a 188 mm; Mangueira 3 metros; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "ponteira", "flush", "ponteira flush"],
+        suggested: true,
+      },
+      {
+        id: "ponteira-flush-indicacoes",
+        question: "Para que o Ponteira Flush é indicado?",
+        answer: "O material indica: Artroscopia; Ablação e coagulação; Corte e dissecção.",
+        keywords: ["indicacoes", "aplicacoes", "ponteira", "flush", "ponteira flush"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "canula-microdebridacao": knowledge({
+    slug: "canula-microdebridacao",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Cânulas e lâminas para microdebridação utilizadas com shaver em cirurgias minimamente invasivas.",
+      ] },
+      { title: "Indicações", items: [
+        "Microdebridação",
+        "Artroscopia",
+        "Cirurgia minimamente invasiva",
+      ] },
+      { title: "Especificações", items: [
+        "Uso: Com equipamento shaver",
+        "Material: Aço inoxidável",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "canula-microdebridacao-resumo",
+        question: "O que é o Cânula de Microdebridação?",
+        answer: "Cânulas e lâminas para microdebridação utilizadas com shaver em cirurgias minimamente invasivas.",
+        keywords: ["c", "nula", "de", "microdebrida", "o", "canula microdebridacao", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "canula-microdebridacao-especificacoes",
+        question: "Quais são as especificações técnicas do Cânula de Microdebridação?",
+        answer: "As especificações informadas no material são: Uso Com equipamento shaver; Material Aço inoxidável; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "c", "nula", "de", "microdebrida"],
+        suggested: true,
+      },
+      {
+        id: "canula-microdebridacao-indicacoes",
+        question: "Para que o Cânula de Microdebridação é indicado?",
+        answer: "O material indica: Microdebridação; Artroscopia; Cirurgia minimamente invasiva.",
+        keywords: ["indicacoes", "aplicacoes", "c", "nula", "de", "microdebrida"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "fresas-percutaneas": knowledge({
+    slug: "fresas-percutaneas",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Fresas para osteotomia percutânea em pequenos fragmentos, com cortes lineares e helicoidais.",
+      ] },
+      { title: "Indicações", items: [
+        "Osteotomia percutânea",
+        "Pequenos fragmentos",
+        "Raspagem óssea",
+      ] },
+      { title: "Especificações", items: [
+        "Cortes: Lineares e helicoidais",
+        "Material: Aço inoxidável",
+        "Apresentação: Uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "fresas-percutaneas-resumo",
+        question: "O que é o Fresas Percutâneas?",
+        answer: "Fresas para osteotomia percutânea em pequenos fragmentos, com cortes lineares e helicoidais.",
+        keywords: ["fresas", "percut", "neas", "fresas percutaneas", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "fresas-percutaneas-especificacoes",
+        question: "Quais são as especificações técnicas do Fresas Percutâneas?",
+        answer: "As especificações informadas no material são: Cortes Lineares e helicoidais; Material Aço inoxidável; Apresentação Uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "fresas", "percut", "neas", "fresas percutaneas"],
+        suggested: true,
+      },
+      {
+        id: "fresas-percutaneas-indicacoes",
+        question: "Para que o Fresas Percutâneas é indicado?",
+        answer: "O material indica: Osteotomia percutânea; Pequenos fragmentos; Raspagem óssea.",
+        keywords: ["indicacoes", "aplicacoes", "fresas", "percut", "neas", "fresas percutaneas"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "quickclean": knowledge({
+    slug: "quickclean",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Dispositivo descartável de aspiração auto-limpante com sonda interna que remove resíduos e permite a continuidade do procedimento.",
+      ] },
+      { title: "Indicações", items: [
+        "Aspiração cirúrgica",
+        "Irrigação e limpeza",
+        "Cirurgia geral",
+      ] },
+      { title: "Especificações", items: [
+        "Sistema: Auto-limpante com sonda interna",
+        "Apresentação: Uso único",
+        "Esterilização: Óxido de etileno",
+      ] },
+    ],
+    entries: [
+      {
+        id: "quickclean-resumo",
+        question: "O que é o QuickClean® — Aspiração Auto-limpante?",
+        answer: "Dispositivo descartável de aspiração auto-limpante com sonda interna que remove resíduos e permite a continuidade do procedimento.",
+        keywords: ["quickclean", "aspira", "o", "auto", "limpante", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "quickclean-especificacoes",
+        question: "Quais são as especificações técnicas do QuickClean® — Aspiração Auto-limpante?",
+        answer: "As especificações informadas no material são: Sistema Auto-limpante com sonda interna; Apresentação Uso único; Esterilização Óxido de etileno.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "quickclean", "aspira", "o", "auto"],
+        suggested: true,
+      },
+      {
+        id: "quickclean-indicacoes",
+        question: "Para que o QuickClean® — Aspiração Auto-limpante é indicado?",
+        answer: "O material indica: Aspiração cirúrgica; Irrigação e limpeza; Cirurgia geral.",
+        keywords: ["indicacoes", "aplicacoes", "quickclean", "aspira", "o", "auto"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "singjoint": knowledge({
+    slug: "singjoint",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Gel de hialuronato de sódio em seringa pré-preenchida para viscossuplementação intra-articular na osteoartrite de joelho.",
+      ] },
+      { title: "Indicações", items: [
+        "Osteoartrite do joelho",
+        "Viscossuplementação",
+        "Dor articular",
+      ] },
+      { title: "Especificações", items: [
+        "Concentrações: 10, 12 e 20 mg/ml",
+        "Volumes: 1,0 a 3,0 ml",
+        "Origem: Biofermentação (não animal)",
+        "Apresentação: Seringa pré-preenchida estéril",
+      ] },
+    ],
+    entries: [
+      {
+        id: "singjoint-resumo",
+        question: "O que é o SingJoint® — Ácido Hialurônico?",
+        answer: "Gel de hialuronato de sódio em seringa pré-preenchida para viscossuplementação intra-articular na osteoartrite de joelho.",
+        keywords: ["singjoint", "cido", "hialur", "nico", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "singjoint-especificacoes",
+        question: "Quais são as especificações técnicas do SingJoint® — Ácido Hialurônico?",
+        answer: "As especificações informadas no material são: Concentrações 10, 12 e 20 mg/ml; Volumes 1,0 a 3,0 ml; Origem Biofermentação (não animal); Apresentação Seringa pré-preenchida estéril.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "singjoint", "cido", "hialur", "nico"],
+        suggested: true,
+      },
+      {
+        id: "singjoint-indicacoes",
+        question: "Para que o SingJoint® — Ácido Hialurônico é indicado?",
+        answer: "O material indica: Osteoartrite do joelho; Viscossuplementação; Dor articular.",
+        keywords: ["indicacoes", "aplicacoes", "singjoint", "cido", "hialur", "nico"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "membrana-plenum-tissue": knowledge({
+    slug: "membrana-plenum-tissue",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Membrana sintética reabsorvível em polidioxanona (PDO) para regeneração tecidual guiada em ortopedia e crânio.",
+      ] },
+      { title: "Indicações", items: [
+        "Regeneração óssea guiada",
+        "Proteção de enxertos",
+        "Ortopedia e bucomaxilofacial",
+      ] },
+      { title: "Especificações", items: [
+        "Material: Polidioxanona (PDO)",
+        "Espessuras: 0,25 mm e 0,5 mm",
+        "Modelos: Tissue Ortho e Tissue Cranium",
+        "Apresentação: Estéril, uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "membrana-plenum-tissue-resumo",
+        question: "O que é o Membrana Plenum® Tissue (PDO)?",
+        answer: "Membrana sintética reabsorvível em polidioxanona (PDO) para regeneração tecidual guiada em ortopedia e crânio.",
+        keywords: ["membrana", "plenum", "tissue", "pdo", "membrana plenum tissue", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "membrana-plenum-tissue-especificacoes",
+        question: "Quais são as especificações técnicas do Membrana Plenum® Tissue (PDO)?",
+        answer: "As especificações informadas no material são: Material Polidioxanona (PDO); Espessuras 0,25 mm e 0,5 mm; Modelos Tissue Ortho e Tissue Cranium; Apresentação Estéril, uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "membrana", "plenum", "tissue", "pdo"],
+        suggested: true,
+      },
+      {
+        id: "membrana-plenum-tissue-indicacoes",
+        question: "Para que o Membrana Plenum® Tissue (PDO) é indicado?",
+        answer: "O material indica: Regeneração óssea guiada; Proteção de enxertos; Ortopedia e bucomaxilofacial.",
+        keywords: ["indicacoes", "aplicacoes", "membrana", "plenum", "tissue", "pdo"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "enxerto-plenum-oss-3d": knowledge({
+    slug: "enxerto-plenum-oss-3d",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Blocos, cilindros e cunhas ósseos sintéticos impressos em 3D para regeneração guiada e adaptação ao defeito.",
+      ] },
+      { title: "Indicações", items: [
+        "Regeneração óssea guiada",
+        "Defeitos ósseos complexos",
+        "Ortopedia e bucomaxilofacial",
+      ] },
+      { title: "Especificações", items: [
+        "Formatos: Bloco, cilindro e cunha",
+        "Composição: Biocerâmica sintética porosa",
+        "Personalização: Blocos customizados sob demanda",
+        "Apresentação: Estéril",
+      ] },
+    ],
+    entries: [
+      {
+        id: "enxerto-plenum-oss-3d-resumo",
+        question: "O que é o Enxerto Ósseo Plenum® Oss 3Dß?",
+        answer: "Blocos, cilindros e cunhas ósseos sintéticos impressos em 3D para regeneração guiada e adaptação ao defeito.",
+        keywords: ["enxerto", "sseo", "plenum", "oss", "3d", "enxerto plenum oss 3d", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "enxerto-plenum-oss-3d-especificacoes",
+        question: "Quais são as especificações técnicas do Enxerto Ósseo Plenum® Oss 3Dß?",
+        answer: "As especificações informadas no material são: Formatos Bloco, cilindro e cunha; Composição Biocerâmica sintética porosa; Personalização Blocos customizados sob demanda; Apresentação Estéril.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "enxerto", "sseo", "plenum", "oss"],
+        suggested: true,
+      },
+      {
+        id: "enxerto-plenum-oss-3d-indicacoes",
+        question: "Para que o Enxerto Ósseo Plenum® Oss 3Dß é indicado?",
+        answer: "O material indica: Regeneração óssea guiada; Defeitos ósseos complexos; Ortopedia e bucomaxilofacial.",
+        keywords: ["indicacoes", "aplicacoes", "enxerto", "sseo", "plenum", "oss"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "enxerto-particulado-plenum": knowledge({
+    slug: "enxerto-particulado-plenum",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Enxerto ósseo sintético particulado em biocerâmica bifásica (70% HA + 30% ß-TCP) para regeneração óssea.",
+      ] },
+      { title: "Indicações", items: [
+        "Regeneração óssea",
+        "Preenchimento de defeitos",
+        "Ortopedia e bucomaxilofacial",
+      ] },
+      { title: "Especificações", items: [
+        "Composição: 70% HA + 30% ß-TCP",
+        "Granulometrias: 500-1000 µm e 1-4 mm",
+        "Modelos: Bone Cranium e Bone Ortho",
+        "Apresentação: Estéril",
+      ] },
+    ],
+    entries: [
+      {
+        id: "enxerto-particulado-plenum-resumo",
+        question: "O que é o Enxerto Particulado Plenum® Bone?",
+        answer: "Enxerto ósseo sintético particulado em biocerâmica bifásica (70% HA + 30% ß-TCP) para regeneração óssea.",
+        keywords: ["enxerto", "particulado", "plenum", "bone", "enxerto particulado plenum", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "enxerto-particulado-plenum-especificacoes",
+        question: "Quais são as especificações técnicas do Enxerto Particulado Plenum® Bone?",
+        answer: "As especificações informadas no material são: Composição 70% HA + 30% ß-TCP; Granulometrias 500-1000 µm e 1-4 mm; Modelos Bone Cranium e Bone Ortho; Apresentação Estéril.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "enxerto", "particulado", "plenum", "bone"],
+        suggested: true,
+      },
+      {
+        id: "enxerto-particulado-plenum-indicacoes",
+        question: "Para que o Enxerto Particulado Plenum® Bone é indicado?",
+        answer: "O material indica: Regeneração óssea; Preenchimento de defeitos; Ortopedia e bucomaxilofacial.",
+        keywords: ["indicacoes", "aplicacoes", "enxerto", "particulado", "plenum", "bone"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "reprobone": knowledge({
+    slug: "reprobone",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Substituto ósseo sintético reabsorvível em grânulos e blocos (60% hidroxiapatita + 40% ß-tricálcio fosfato).",
+      ] },
+      { title: "Indicações", items: [
+        "Defeitos de ossos longos e extremidades",
+        "Fusão intersomática da coluna",
+        "Preenchimento de defeitos ósseos",
+      ] },
+      { title: "Especificações", items: [
+        "Composição: 60% HA + 40% ß-TCP",
+        "Formatos: Grânulos, blocos, discos e cunhas",
+        "Porosidade: Acima de 80%",
+        "Apresentação: Estéril, uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "reprobone-resumo",
+        question: "O que é o ReproBone® — Substituto Ósseo Sintético?",
+        answer: "Substituto ósseo sintético reabsorvível em grânulos e blocos (60% hidroxiapatita + 40% ß-tricálcio fosfato).",
+        keywords: ["reprobone", "substituto", "sseo", "sint", "tico", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "reprobone-especificacoes",
+        question: "Quais são as especificações técnicas do ReproBone® — Substituto Ósseo Sintético?",
+        answer: "As especificações informadas no material são: Composição 60% HA + 40% ß-TCP; Formatos Grânulos, blocos, discos e cunhas; Porosidade Acima de 80%; Apresentação Estéril, uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "reprobone", "substituto", "sseo", "sint"],
+        suggested: true,
+      },
+      {
+        id: "reprobone-indicacoes",
+        question: "Para que o ReproBone® — Substituto Ósseo Sintético é indicado?",
+        answer: "O material indica: Defeitos de ossos longos e extremidades; Fusão intersomática da coluna; Preenchimento de defeitos ósseos.",
+        keywords: ["indicacoes", "aplicacoes", "reprobone", "substituto", "sseo", "sint"],
+        suggested: true,
+      },
+    ],
+  }),
+
+  "reprobone-novo": knowledge({
+    slug: "reprobone-novo",
+    sourceNote: "Resumo baseado no material técnico do produto.",
+    summary: [
+      { title: "O que é", items: [
+        "Enxerto ósseo sintético em pasta injetável, pronto para uso, para preenchimento de defeitos ósseos e cages de coluna.",
+      ] },
+      { title: "Indicações", items: [
+        "Preenchimento de defeitos ósseos",
+        "Preenchimento de cages de coluna",
+        "Fusão espinhal",
+      ] },
+      { title: "Especificações", items: [
+        "Apresentação: Pasta em aplicador, pronta para uso",
+        "Composição: Hidroxiapatita e ß-tricálcio fosfato",
+        "Aplicação: Direta no defeito",
+        "Apresentação: Estéril, uso único",
+      ] },
+    ],
+    entries: [
+      {
+        id: "reprobone-novo-resumo",
+        question: "O que é o ReproBone® novo — Pasta Injetável?",
+        answer: "Enxerto ósseo sintético em pasta injetável, pronto para uso, para preenchimento de defeitos ósseos e cages de coluna.",
+        keywords: ["reprobone", "novo", "pasta", "injet", "vel", "reprobone novo", "o que e", "resumo"],
+        suggested: true,
+      },
+      {
+        id: "reprobone-novo-especificacoes",
+        question: "Quais são as especificações técnicas do ReproBone® novo — Pasta Injetável?",
+        answer: "As especificações informadas no material são: Apresentação Pasta em aplicador, pronta para uso; Composição Hidroxiapatita e ß-tricálcio fosfato; Aplicação Direta no defeito; Apresentação Estéril, uso único.",
+        keywords: ["especificacoes", "medidas", "dimensoes", "material", "reprobone", "novo", "pasta", "injet"],
+        suggested: true,
+      },
+      {
+        id: "reprobone-novo-indicacoes",
+        question: "Para que o ReproBone® novo — Pasta Injetável é indicado?",
+        answer: "O material indica: Preenchimento de defeitos ósseos; Preenchimento de cages de coluna; Fusão espinhal.",
+        keywords: ["indicacoes", "aplicacoes", "reprobone", "novo", "pasta", "injet"],
+        suggested: true,
+      },
+    ],
+  }),
+
 };
 
 export function getProductKnowledge(slug: string): ProductKnowledge | undefined {

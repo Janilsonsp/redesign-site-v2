@@ -169,7 +169,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://c3surgicalmarket.com.br/produtos/sistema-lavagem-pulsatil-dafa</loc>
+    <loc>https://c3surgicalmarket.com.br/produtos/sistema-lavagem-pulsatil</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -217,13 +217,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://c3surgicalmarket.com.br/produtos/kit-vertebroplastia-dafa</loc>
+    <loc>https://c3surgicalmarket.com.br/produtos/kit-vertebroplastia</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://c3surgicalmarket.com.br/produtos/kit-discografia-exact-disk-dafa</loc>
+    <loc>https://c3surgicalmarket.com.br/produtos/kit-discografia-exact-disk</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -235,37 +235,271 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://c3surgicalmarket.com.br/produtos/kit-cifoplastia-dafa</loc>
+    <loc>https://c3surgicalmarket.com.br/produtos/kit-cifoplastia</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://c3surgicalmarket.com.br/produtos/kit-biopsia-vertebral-dafa</loc>
+    <loc>https://c3surgicalmarket.com.br/produtos/kit-biopsia-vertebral</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://c3surgicalmarket.com.br/produtos/kit-aspiracao-irrigacao-cirurgica-dafa</loc>
+    <loc>https://c3surgicalmarket.com.br/produtos/kit-aspiracao-irrigacao-cirurgica</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://c3surgicalmarket.com.br/produtos/lamina-pro-cut-dafa</loc>
+    <loc>https://c3surgicalmarket.com.br/produtos/lamina-pro-cut</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://c3surgicalmarket.com.br/produtos/pontas-de-piezo-volmed</loc>
+    <loc>https://c3surgicalmarket.com.br/produtos/pontas-de-piezo</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://c3surgicalmarket.com.br/produtos/canulas-inovo-bloqueio-radiofrequencia</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-cortante-esferica</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-diamantada-esferica</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-cortante-acorn</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-cortante-cabeca-fosforo</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-diamantada-cabeca-fosforo</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-cortante-flexivel-skb</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-cortante-flexivel-cabeca-fosforo-skb</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-diamantada-flexivel-skb</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-diamantada-cabeca-fosforo-skb</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-cortante-bud</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-cortante-cilindrica</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-cortante-oval</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-cortante-pera</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-cortante-esferica-carbide</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-corte-lateral-tronco-conica-carbide</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/broca-corte-lateral-lindemann-carbide</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/micro-lamina-reciprocante</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/micro-raspa-reciprocante</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/fresa-percutanea</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/fastfit-anchor</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/fastfit-suspensao</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/fastfit-knotless</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/suturas-fastfit</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/canula-artroscopia</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/gancho-compressao-sutura</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/fitpass</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/tcasys</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/microft</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/fastfit-button</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/ponteira-flush</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/canula-microdebridacao</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/fresas-percutaneas</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/quickclean</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/singjoint</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/membrana-plenum-tissue</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/enxerto-plenum-oss-3d</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/enxerto-particulado-plenum</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/reprobone</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://c3surgicalmarket.com.br/produtos/reprobone-novo</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

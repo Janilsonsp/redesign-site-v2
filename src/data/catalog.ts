@@ -1,4 +1,5 @@
 import { additionalCatalogProducts } from "./catalogAdditions";
+import { v2CatalogProducts } from "./catalogV2Additions";
 
 export type CategoryId =
   | "ortopedia"
@@ -398,6 +399,7 @@ export const catalogProducts: CatalogProduct[] = [
     imageKeys: ["betamix"],
   },
   ...additionalCatalogProducts,
+  ...v2CatalogProducts,
 ];
 
 export function getCatalogProduct(slug: string) {
