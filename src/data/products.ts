@@ -25,7 +25,7 @@ export interface Product extends CatalogProduct {
 }
 
 const WIDTHS = [400, 800, 1200];
-const ASSET_VERSION = "20261207a";
+const ASSET_VERSION = "20261207b";
 
 function productImageUrl(path: string) {
   return `${path}?v=${ASSET_VERSION}`;
